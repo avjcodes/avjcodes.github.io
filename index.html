@@ -3,181 +3,346 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Angel Valle Jr. · Apps, tools and games</title>
-<meta name="description" content="Angel Valle Jr. San Francisco developer. Apps, tools and games. Custom-built, tested and shipped start to finish.">
+<title>Angel Valle Jr. · Websites, tools, agents and games</title>
+<meta name="description" content="Developer in San Francisco. I build websites, tools and AI agents for small businesses, and games as lowpolysaint. Every build on the page is live.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://avjcodes.github.io/">
-<meta property="og:title" content="Angel Valle Jr. · Apps, tools and games">
-<meta property="og:description" content="San Francisco developer. Everything on this page runs: real builds, live, including two games that play in your browser.">
-<meta property="og:image" content="https://avjcodes.github.io/assets/og-runs.jpg">
+<meta property="og:title" content="Angel Valle Jr. · Websites, tools, agents and games">
+<meta property="og:description" content="Developer in San Francisco. Every build on the page is live: turn the wall, pick one and it opens.">
+<meta property="og:image" content="https://avjcodes.github.io/assets/og-wall.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23EFEBE1'/%3E%3Ccircle cx='50' cy='50' r='30' fill='%23FF4A1C'/%3E%3C/svg%3E">
-<link rel="preload" href="assets/fonts/Anybody-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/runs.css">
-<script>document.documentElement.classList.add("js");</script>
+<style>
+@font-face{font-family:"Gambarino";src:url("assets/fonts/Gambarino-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Sentient";src:url("assets/fonts/Sentient-Italic.woff2") format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Satoshi";src:url("assets/fonts/Satoshi-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Satoshi";src:url("assets/fonts/Satoshi-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --room:#0d0b09;            /* the dark room */
+  --paper:#efebe1;           /* warm paper, from the live site */
+  --ink:#131210;
+  --mut:#a9a293;
+  --rule:#3b3832;
+  --lamp:#e9ad5a;            /* the one light in the room */
+  --lamp-ink:#231708;
+  --gutter:clamp(20px,4.4vw,64px);
+  --ease:cubic-bezier(.16,1,.3,1);
+  --serif:"Gambarino",Georgia,serif;
+}
+@view-transition{navigation:auto}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--room);color-scheme:dark;overflow-x:clip;scroll-behavior:smooth}
+body{background:var(--room);color:var(--paper);font-family:"Satoshi",ui-sans-serif,system-ui,sans-serif;font-weight:500;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:4px;border-radius:4px}
+
+/* 1. running line across the top */
+.tape{overflow:hidden;border-bottom:1px solid var(--rule);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+.tape div{display:inline-flex;animation:tape 46s linear infinite}
+.tape span{padding:9px 0}
+.tape span::after{content:"✦";color:var(--lamp);margin:0 22px}
+@keyframes tape{to{transform:translateX(-50%)}}
+
+/* 2. header with the hanging tab */
+.top{position:relative;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:start;padding:0 var(--gutter)}
+.name{padding-top:20px;font-size:17px}
+.name b{font-weight:700}.name span{color:var(--mut)}
+.tab{position:relative;display:flex;gap:4px;background:var(--paper);color:var(--ink);padding:4px 14px 6px;border-radius:0 0 16px 16px}
+.tab::before,.tab::after{content:"";position:absolute;top:0;width:16px;height:16px;background:radial-gradient(circle at 0 100%,transparent 15.5px,var(--paper) 16px)}
+.tab::before{left:-16px}
+.tab::after{right:-16px;transform:scaleX(-1)}
+.tab a{padding:12px 14px;font-weight:700;font-size:15px;border-radius:8px;transition:background-color .18s var(--ease)}
+.tab a:hover{background:rgba(19,18,16,.08)}
+.side{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding-top:10px}
+.side a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:15px;color:var(--mut);transition:color .18s var(--ease)}
+.side a:hover{color:var(--paper)}
+.side a.pill{color:var(--ink);background:var(--paper);border-radius:6px;font-weight:700;transition:background-color .18s var(--ease)}
+.side a.pill:hover{background:#fff}
+
+/* 3. hero */
+.hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:clamp(12px,2.2vh,28px);padding-bottom:clamp(20px,3.6vh,44px);overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;top:-150px;width:min(1200px,130vw);height:760px;transform:translateX(-50%);pointer-events:none;
+  background:radial-gradient(closest-side,rgba(233,173,90,.20),rgba(233,173,90,.07) 46%,rgba(233,173,90,0) 72%)}
+h1{position:relative;z-index:2;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.6vw,82px);line-height:.98;letter-spacing:-.012em;max-width:13ch;text-wrap:balance}
+h1 em,.say em{font-family:"Sentient",Georgia,serif;font-style:italic;color:var(--lamp);letter-spacing:-.02em}
+
+.wall{position:relative;width:100%;margin-top:clamp(6px,1.4vh,16px);height:calc(var(--k,1)*380px);overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.wall:active{cursor:grabbing}
+.stage{position:absolute;left:50%;top:50%;width:0;height:0;transform:scale(var(--k,1));perspective:720px}
+.ring{position:absolute;left:0;top:0;transform-style:preserve-3d;transform:translateZ(720px) rotateY(0deg);will-change:transform}
+.card{position:absolute;left:-350px;top:-219px;width:700px;height:438px;border-radius:10px;overflow:hidden;background:#17140f;
+  box-shadow:0 0 0 1px rgba(239,235,225,.10), 0 40px 80px rgba(0,0,0,.55);backface-visibility:hidden}
+.card img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.wall::before,.wall::after{content:"";position:absolute;top:0;bottom:0;width:9%;z-index:2;pointer-events:none}
+.wall::before{left:0;background:linear-gradient(90deg,var(--room),rgba(13,11,9,0))}
+.wall::after{right:0;background:linear-gradient(270deg,var(--room),rgba(13,11,9,0))}
+
+.under{position:relative;z-index:2;margin-top:clamp(6px,1.2vh,14px);min-height:26px;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.under{display:inline-block;padding:6px 10px;border-radius:6px;transition:color .18s var(--ease)}
+.under:hover b{text-decoration:underline;text-underline-offset:4px}
+.under b{color:var(--paper);font-weight:700}
+.under::after{content:"\2192";margin-left:10px;color:var(--lamp)}
+.under i{font-style:normal;color:var(--lamp);margin-right:10px}
+.lede{position:relative;z-index:2;margin-top:clamp(8px,1.2vh,14px);font-size:clamp(17px,1.35vw,20px);line-height:1.45;color:#d9d3c5;max-width:74ch;padding:0 var(--gutter)}
+.cta{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:clamp(12px,1.8vh,20px);padding:0 var(--gutter)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:700;font-size:16px;border:1px solid var(--rule);transition:background-color .18s var(--ease),color .18s var(--ease),border-color .18s var(--ease)}
+.btn.lamp{background:var(--lamp);color:var(--lamp-ink);border-color:var(--lamp)}
+.btn.lamp:hover{background:#f2bd72}
+.btn.ghost:hover{border-color:var(--paper)}
+.btn.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.dark:hover{background:#2a2722}
+
+/* 4. the two big lines */
+.say{position:relative;padding:clamp(70px,13vh,150px) var(--gutter) clamp(30px,6vh,70px);font-family:var(--serif);font-size:clamp(52px,9.4vw,150px);line-height:1;letter-spacing:-.02em;overflow:hidden}
+.say p{will-change:transform}
+.say p + p{text-align:right;margin-top:.08em}
+
+/* 5. stacking sheets with a perforated edge */
+.stack{padding:0 var(--gutter) 6vh}
+.sheet{position:sticky;top:max(24px,9vh);display:grid;grid-template-columns:1.05fr 1fr 1.3fr;height:min(74vh,640px);margin-bottom:14vh;background:var(--room)}
+.sheet:last-child{margin-bottom:0}
+.perf{--t:18px;position:relative;overflow:hidden;
+  -webkit-mask:linear-gradient(#000 0 0) center/calc(100% - var(--t)) calc(100% - var(--t)) no-repeat,radial-gradient(circle calc(var(--t)/3.1),transparent 97%,#000) calc(var(--t)/-2) calc(var(--t)/-2)/var(--t) var(--t) round;
+          mask:linear-gradient(#000 0 0) center/calc(100% - var(--t)) calc(100% - var(--t)) no-repeat,radial-gradient(circle calc(var(--t)/3.1),transparent 97%,#000) calc(var(--t)/-2) calc(var(--t)/-2)/var(--t) var(--t) round}
+.pic{background:var(--lamp)}
+.pic img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.25) brightness(1.08);mix-blend-mode:multiply;transition:filter .5s var(--ease)}
+.pic:hover img{filter:none;mix-blend-mode:normal}
+/* screenshots sit on the lamp colour like a print, instead of filling the panel */
+.pic.inset{display:grid;place-items:center;padding:9%}
+.pic.inset .num{color:var(--lamp-ink);text-shadow:none}
+.pic.inset img{width:100%;height:auto;border-radius:6px;mix-blend-mode:normal;filter:grayscale(1) contrast(1.08);box-shadow:0 18px 40px rgba(35,23,8,.45),0 0 0 1px rgba(35,23,8,.25)}
+.num{position:absolute;left:26px;top:22px;z-index:2;font-size:22px;font-weight:700;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.words{background:var(--paper);color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,2.6vw,44px)}
+.words h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.1vw,48px);line-height:1.02;letter-spacing:-.01em}
+.words p{margin-top:14px;font-size:clamp(15px,1.06vw,17px);line-height:1.5;color:#3a362f;max-width:34ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:16px;font-size:14px;font-weight:700}
+.chips span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ink);margin-right:7px}
+.words .btn{align-self:flex-start;margin-top:22px;min-height:44px;font-size:15px}
+
+/* 6. the ask */
+.end{padding:clamp(60px,12vh,130px) var(--gutter) 40px;text-align:center}
+.end h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.6vw,84px);line-height:1;letter-spacing:-.012em}
+.end p{margin:18px auto 0;max-width:44ch;font-size:clamp(17px,1.3vw,20px);line-height:1.45;color:#d9d3c5}
+.end .cta{margin-top:26px}
+.addr{margin-top:14px;font-size:16px;color:var(--mut)}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 8px;margin-top:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--mut);transition:color .18s var(--ease)}
+.links a:hover{color:var(--paper)}
+button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;color:var(--paper);cursor:pointer}
+.fine{margin-top:clamp(50px,9vh,90px);padding-top:18px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--mut)}
+
+
+@media (max-width:860px){
+  .top{grid-template-columns:1fr auto}
+  .tab{display:none}
+  .name span{display:none}
+  .sheet{grid-template-columns:1fr;grid-template-rows:38% 1fr;height:min(80vh,640px);top:16px}
+  .sheet .pic:last-child{display:none}
+  .under{font-size:12.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .tape div{animation:none}
+  .btn,.tab a,.side a,.pic img{transition:none}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}
+</style>
 </head>
 <body>
-<a class="skip" href="#work">Skip to the work</a>
-<div class="cursor" aria-hidden="true"></div>
+
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<header class="top">
+  <a class="name" href="./"><b>Angel Valle Jr.</b><span>, developer</span></a>
+  <nav class="tab" aria-label="Main"><a href="#work">Work</a><a href="#games">Games</a><a href="https://avjcodes.github.io/lab.html">Lab</a></nav>
+  <div class="side"><a href="https://github.com/avjcodes">GitHub</a><a class="pill" href="#contact">Get in touch</a></div>
+</header>
 
 <main>
-  <section class="hero" aria-label="Introduction">
-    <canvas aria-hidden="true"></canvas>
-    <header class="mast">
-      <a class="who" href="./">Angel Valle Jr.</a>
-      <nav aria-label="Site"><a href="#work">Work</a><a href="games.html" data-img="assets/peeks/games.webp" data-tag="playable" data-name="Games">Games</a><a href="lab.html" data-img="assets/peeks/lab.webp" data-tag="live" data-name="The lab">Lab</a><a href="#contact">Contact</a></nav>
-    </header>
+<section class="hero">
+  <h1>Everything on this page <em>runs.</em></h1>
 
-    <h1 class="kin" aria-label="Everything on this page runs.">
-      <span class="line" aria-hidden="true">Everything</span>
-      <span class="line" aria-hidden="true">on this page</span>
-      <span class="line line--runs" aria-hidden="true">runs.</span>
-    </h1>
-
-    <div class="band">
-      <p class="band__say">I’m a developer in San Francisco. Nothing here is a screenshot: every build below is live, and so is this page. Drag your cursor through the ink.</p>
-      <div class="band__doors">
-        <a class="btn btn--ink" href="#work">For your business</a>
-        <a class="btn" href="https://github.com/avjcodes">For hiring managers</a>
-      </div>
-      <p class="band__meta">San Francisco <b data-clock>00:00</b><br>Page running for <b data-uptime>0:00</b></p>
-    </div>
-  </section>
-
-  <section class="reel" id="work" aria-labelledby="work-title">
-    <div class="reel__pin">
-      <div class="reel__head">
-        <h2 id="work-title">Six builds, all live.</h2>
-        <p>Keep scrolling. Each frame holds the real page, running.</p>
-      </div>
-      <div class="reel__track">
-        <article class="slide">
-          <div class="slide__meta">
-            <span class="num" aria-hidden="true">01</span>
-            <h3>The Brass Pelican</h3>
-            <p>A bar site that knows what’s on tonight.</p>
-            <a class="go" href="brass-pelican.html">Open it</a>
-          </div>
-          <div class="frame">
-            <div class="frame__bar"><b>The Brass Pelican</b><span class="live">live</span></div>
-            <div class="port" data-src="brass-pelican.html" data-title="The Brass Pelican, the live page"><img src="assets/cards/pelican.webp" alt="The Brass Pelican: a cocktail bar site with tonight's events" width="1152" height="720" loading="lazy"></div>
-          </div>
-        </article>
-        <article class="slide">
-          <div class="slide__meta">
-            <span class="num" aria-hidden="true">02</span>
-            <h3>Fog Line Cycles</h3>
-            <p>Both sides of the booking, from one dataset.</p>
-            <a class="go" href="fogline-cycles.html">Open it</a>
-          </div>
-          <div class="frame">
-            <div class="frame__bar"><b>Fog Line Cycles</b><span class="live">live</span></div>
-            <div class="port" data-src="fogline-cycles.html" data-title="Fog Line Cycles, the live page"><img src="assets/cards/fogline.webp" alt="Fog Line Cycles: the booking flow and the shop's schedule board" width="1152" height="720" loading="lazy"></div>
-          </div>
-        </article>
-        <article class="slide">
-          <div class="slide__meta">
-            <span class="num" aria-hidden="true">03</span>
-            <h3>Site Doctor</h3>
-            <p>It tries to break websites.</p>
-            <a class="go" href="site-doctor.html">Run it</a>
-          </div>
-          <div class="frame">
-            <div class="frame__bar"><b>Site Doctor</b><span class="live">live</span></div>
-            <div class="port" data-src="site-doctor.html" data-title="Site Doctor, the live page"><img src="assets/cards/site-doctor.webp" alt="Site Doctor: an autonomous QA loop inspecting a page" width="1152" height="720" loading="lazy"></div>
-          </div>
-        </article>
-        <article class="slide">
-          <div class="slide__meta">
-            <span class="num" aria-hidden="true">04</span>
-            <h3>Ninth Hill</h3>
-            <p>The Monday spreadsheet, replaced.</p>
-            <a class="go" href="ninthhill-dashboard.html">Open it</a>
-          </div>
-          <div class="frame">
-            <div class="frame__bar"><b>Ninth Hill Coffee Roasters</b><span class="live">live</span></div>
-            <div class="port" data-src="ninthhill-dashboard.html" data-title="Ninth Hill, the live dashboard"><img src="assets/cards/ninthhill.webp" alt="Ninth Hill: the dashboard that replaced a spreadsheet" width="1152" height="720" loading="lazy"></div>
-          </div>
-        </article>
-        <article class="slide">
-          <div class="slide__meta">
-            <span class="num" aria-hidden="true">05</span>
-            <h3>Countersign</h3>
-            <p>The agent drafts the quote; it can’t approve it.</p>
-            <a class="go" href="countersign/">Open it</a>
-          </div>
-          <div class="frame">
-            <div class="frame__bar"><b>Countersign</b><span class="live">live</span></div>
-            <div class="port" data-src="countersign/" data-title="Countersign, the live app"><img src="assets/cards/countersign.webp" alt="Countersign: a drafted quote held for approval" width="1152" height="720" loading="lazy"></div>
-          </div>
-        </article>
-        <article class="slide">
-          <div class="slide__meta">
-            <span class="num" aria-hidden="true">06</span>
-            <h3>Halfwatt</h3>
-            <p>One energy coach, two ways to run it. Every step logged.</p>
-            <a class="go" href="halfwatt/">Open it</a>
-          </div>
-          <div class="frame">
-            <div class="frame__bar"><b>Halfwatt</b><span class="live">live</span></div>
-            <div class="port" data-src="halfwatt/" data-title="Halfwatt, the live dashboard"><img src="assets/cards/halfwatt.webp" alt="Halfwatt: follow-through for a fixed workflow and an adaptive agent, side by side" width="1152" height="720" loading="lazy"></div>
-          </div>
-        </article>
-      </div>
-      <div class="reel__bar" aria-hidden="true"><i></i></div>
-    </div>
-  </section>
-
-  <div class="marq" aria-hidden="true">
-    <div class="marq__row">
-      <span>The Brass Pelican</span><span>Fog Line Cycles</span><span>Site Doctor</span><span>Ninth Hill</span><span>Countersign</span><span>Halfwatt</span><span>Kestrel</span><span>Night Shift Supply</span><span>Longshore</span>
-      <span>The Brass Pelican</span><span>Fog Line Cycles</span><span>Site Doctor</span><span>Ninth Hill</span><span>Countersign</span><span>Halfwatt</span><span>Kestrel</span><span>Night Shift Supply</span><span>Longshore</span>
-    </div>
+  <div class="wall" id="wall" tabindex="0" aria-label="Wall of live builds. Drag or use the arrow keys to turn it; the lit build opens from the link below.">
+    <div class="stage"><div class="ring" id="ring"></div></div>
   </div>
 
-  <section class="doors" aria-label="Two ways in">
-    <a class="door door--biz" href="#contact">
-      <span class="door__k">For your<br>business</span>
-      <span class="door__p">Booking sites, dashboards and small tools that do one job well.</span>
-    </a>
-    <a class="door door--eng" href="https://github.com/avjcodes">
-      <span class="door__k">For hiring<br>managers</span>
-      <span class="door__p">Agent systems with the brakes built in, and the code in the open.</span>
-    </a>
-  </section>
+  <a class="under" id="under" href="#"></a>
+  <p class="lede">These are working builds, not screenshots of ideas. Turn the wall, pick one and it opens.</p>
+  <div class="cta">
+    <a class="btn lamp" href="#work">For your business</a>
+    <a class="btn ghost" href="https://github.com/avjcodes">For hiring managers</a>
+  </div>
 
-  <section class="also" aria-labelledby="also-title">
-    <h2 id="also-title">Also running.</h2>
-    <ul class="list">
-      <li><a href="https://avjcodes.github.io/nightshift-supply/" data-img="assets/peeks/nightshift.webp" data-tag="live"><span class="nm">Night Shift Supply</span><span class="wt">A night workwear label; its home page is a punch clock.</span><span class="go">Open</span></a></li>
-      <li><a href="kestrel-assistant.html" data-img="assets/peeks/kestrel.webp" data-tag="live"><span class="nm">Kestrel</span><span class="wt">Document-grounded answers, live in your browser.</span><span class="go">Open</span></a></li>
-      <li><a href="meridian-article.html" data-img="assets/peeks/longshore.webp" data-tag="live"><span class="nm">Longshore</span><span class="wt">A feature, then a newsletter that survives Outlook.</span><span class="go">Open</span></a></li>
-      <li><a href="https://avjcodes.github.io/after-bedtime-film/" data-img="assets/peeks/afterbedtime.webp" data-tag="film"><span class="nm">After Bedtime</span><span class="wt">A product design case study, filmed.</span><span class="go">Watch</span></a></li>
-      <li><a href="https://github.com/avjcodes/proofloop" data-img="assets/peeks/proofloop.webp" data-tag="code"><span class="nm">Proofloop</span><span class="wt">Agents inside hard limits.</span><span class="go">Code</span></a></li>
-      <li><a href="lab.html" data-img="assets/peeks/lab.webp" data-tag="live"><span class="nm">The lab</span><span class="wt">Experiments and the ship log.</span><span class="go">Lab</span></a></li>
-      <li><a href="games.html" data-img="assets/peeks/games.webp" data-tag="playable"><span class="nm">Games</span><span class="wt">Published as lowpolysaint; two play in the browser.</span><span class="go">Play</span></a></li>
-    </ul>
-    <div class="peek" aria-hidden="true">
-      <div class="peek__bar"><b></b><span></span></div>
-      <div class="peek__port"><img alt=""></div>
+</section>
+
+<section class="say" id="say" aria-label="I build it. You run it.">
+  <p>I build it.</p>
+  <p>You <em>run</em> it.</p>
+</section>
+
+<section class="stack" id="work">
+  <article class="sheet">
+    <div class="perf pic"><span class="num">01</span><img src="assets/photo/bar-backbar.webp" alt="The back bar from the Brass Pelican site" loading="lazy"></div>
+    <div class="perf words">
+      <h2>Websites for your business</h2>
+      <p>A site that gets you calls. Built around your real photos and your real work, quick on a phone, and yours when it's done.</p>
+      <div class="chips"><span>The Brass Pelican</span><span>Fogline Cycles</span><span>TruHeat</span></div>
+      <a class="btn dark" href="https://avjcodes.github.io/brass-pelican.html">See a site</a>
     </div>
-  </section>
+    <div class="perf pic"><img src="assets/photo/fl-bench.webp" alt="The workbench from the Fogline Cycles site" loading="lazy"></div>
+  </article>
+
+  <article class="sheet">
+    <div class="perf pic inset"><span class="num">02</span><img src="assets/cards/ninthhill.webp" alt="The Ninth Hill Monday report" loading="lazy"></div>
+    <div class="perf words">
+      <h2>Tools and agents</h2>
+      <p>Small tools that take a weekly chore off your plate, and agents that check their own work before you ever see it.</p>
+      <div class="chips"><span>Countersign</span><span>Site Doctor</span><span>Ninth Hill</span></div>
+      <a class="btn dark" href="https://avjcodes.github.io/lab.html">See the tools</a>
+    </div>
+    <div class="perf pic inset"><img src="assets/cards/countersign.webp" alt="Countersign, an agent that drafts quotes" loading="lazy"></div>
+  </article>
+
+  <article class="sheet" id="games">
+    <div class="perf pic"><span class="num">03</span><img src="assets/03_pocket_adventurer.png" alt="Pocket Adventurer" loading="lazy"></div>
+    <div class="perf words">
+      <h2>Games</h2>
+      <p>I make games too. Open one and play it in your browser, or find Pocket Adventurer on Steam.</p>
+      <div class="chips"><span>Pocket Adventurer</span><span>Sleight of Claw</span><span>Just One Drop</span></div>
+      <a class="btn dark" href="https://avjcodes.github.io/games.html">Play one</a>
+    </div>
+    <div class="perf pic"><img src="assets/04_just_one_drop.jpg" alt="Just One Drop" loading="lazy"></div>
+  </article>
+</section>
+
+<section class="end" id="contact">
+  <h2>Tell me what you need built.</h2>
+  <p>A site, a tool, or something you can't quite name yet. I'll tell you what it takes and what it costs.</p>
+  <div class="cta"><a class="btn lamp" id="mail" href="#">Email me</a><button class="btn ghost" type="button" id="copy">Copy email</button></div>
+  <p class="addr" id="addr"></p>
+  <div class="links"><a href="https://github.com/avjcodes">GitHub</a><a href="https://www.linkedin.com/in/angel-valle-jr/">LinkedIn</a><a href="https://avjcodes.github.io/games.html">Games, as lowpolysaint</a></div>
+  <div class="fine"><span>Angel Valle Jr.</span><span>Websites, tools, agents and games</span></div>
+</section>
 </main>
 
-<footer class="end" id="contact">
-  <p class="end__q">Have something in mind?</p>
-  <a class="end__mail" href="mailto:theangelvallejr@gmail.com" data-fit>theangelvallejr@gmail.com</a>
-  <p class="end__note">Tell me what you’re trying to build; rough notes are fine. If I’m not the right fit, my first reply will say so.</p>
-  <div class="end__row">
-    <button class="btn btn--paper" type="button" data-copy-email>Copy email</button>
-    <a href="https://github.com/avjcodes">GitHub</a>
-    <a href="https://www.linkedin.com/in/angel-valle-jr/">LinkedIn</a>
-    <a href="games.html">Games, published as lowpolysaint</a>
-  </div>
-  <p class="end__fine">Angel Valle Jr., San Francisco</p>
-</footer>
 
-<script src="assets/runs.js" defer></script>
+<script>
+(() => {
+  // contact: address assembled here so it isn't sitting in the HTML for scrapers
+  const em = ["theangelvallejr", "gmail.com"].join("@");
+  document.getElementById("mail").href = "mailto:" + em;
+  document.getElementById("addr").textContent = em;
+  document.getElementById("copy").addEventListener("click", e => { navigator.clipboard && navigator.clipboard.writeText(em); e.target.textContent = "Copied"; setTimeout(() => e.target.textContent = "Copy email", 1600); });
+
+  // running line
+  const words = ["Open for client work", "Websites", "Tools", "Agents", "Games", "Everything here runs"];
+  const tape = document.getElementById("tape");
+  tape.innerHTML = Array(8).fill(words.map(w => `<span>${w}</span>`).join("")).join("");
+
+  // One entry per build, one place each on the wall. Eleven builds close the circle.
+  const BUILDS = [
+    {u:"https://avjcodes.github.io/brass-pelican.html", f:"pelican",     t:"The Brass Pelican",  k:"Bar and live music site"},
+    {u:"https://avjcodes.github.io/truheat/", f:"truheat",     t:"TruHeat",            k:"Boiler service, client site"},
+    {u:"https://avjcodes.github.io/countersign/", f:"countersign", t:"Countersign",        k:"Agent that drafts quotes"},
+    {u:"https://avjcodes.github.io/fogline-cycles.html", f:"fogline",     t:"Fogline Cycles",     k:"Bike repair shop site"},
+    {u:"https://avjcodes.github.io/nightshift-supply/", f:"nightshift",  t:"Night Shift Supply", k:"Clothing drop site"},
+    {u:"https://avjcodes.github.io/meridian-article.html", f:"longshore",   t:"Longshore",          k:"Feature article and newsletter"},
+    {u:"https://avjcodes.github.io/ninthhill-dashboard.html", f:"ninthhill",   t:"Ninth Hill",         k:"Monday report dashboard"},
+    {u:"https://avjcodes.github.io/halfwatt/", f:"halfwatt",    t:"Halfwatt",           k:"Agent experiment"},
+    {u:"https://avjcodes.github.io/site-doctor.html", f:"site-doctor", t:"Site Doctor",        k:"Agent that tests websites"},
+    {u:"https://avjcodes.github.io/kestrel-assistant.html", f:"kestrel",     t:"Kestrel",            k:"Tenant desk assistant"},
+    {u:"https://github.com/avjcodes/proofloop", f:"proofloop",   t:"Proofloop",          k:"Code tool"},
+  ];
+  const SLOTS = BUILDS.length, STEP = 360 / SLOTS, R = 1281, CAM = 720;
+  const ring = document.getElementById("ring"), wall = document.getElementById("wall"), under = document.getElementById("under");
+  const cards = [];
+  for (let i = 0; i < SLOTS; i++) {
+    const b = BUILDS[i];
+    const el = document.createElement("div");
+    el.className = "card";
+    el.style.transform = `rotateY(${i * STEP}deg) translateZ(${-R}px)`;
+    const img = new Image(); img.src = `assets/cards/${b.f}.webp`; img.alt = `${b.t}: ${b.k}`; img.draggable = false;
+    el.appendChild(img); ring.appendChild(el);
+    cards.push({el, b, a: i * STEP});
+  }
+
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const DRIFT = still ? 0 : 360 / 170;            // degrees per second
+  let angle = -STEP * 0.5, vel = 0, dragging = false, lastX = 0, lastT = performance.now(), shown = "";
+
+  function fit() {
+    const k = Math.min(1.3, Math.max(0.62, innerWidth / 1440));
+    wall.style.setProperty("--k", k.toFixed(3));
+  }
+  function render() {
+    ring.style.transform = `translateZ(${CAM}px) rotateY(${angle}deg)`;
+    let best = null, bestD = 1e9;
+    for (const c of cards) {
+      let rel = ((c.a + angle) % 360 + 540) % 360 - 180;     // where this card sits, 0 = straight ahead
+      const d = Math.abs(rel);
+      if (d > 78) { c.el.style.visibility = "hidden"; continue; }
+      c.el.style.visibility = "visible";
+      const lit = 0.38 + 0.62 * Math.exp(-(rel / 38) * (rel / 38));   // light falls off away from the lamp
+      c.el.style.filter = `brightness(${lit.toFixed(3)}) saturate(${(0.55 + 0.45 * lit).toFixed(3)})`;
+      if (d < bestD) { bestD = d; best = c; }
+    }
+    if (best && best.b.t !== shown) {
+      shown = best.b.t;
+      under.innerHTML = `<i>●</i><b>${best.b.t}</b> &nbsp;·&nbsp; ${best.b.k}`;
+      under.href = best.b.u; under.target = "_blank"; under.rel = "noopener";
+    }
+  }
+
+  // the two big lines slide toward each other as they come into view
+  const say = document.getElementById("say"), lines = say.querySelectorAll("p");
+  function slide() {
+    if (still) return;
+    const r = say.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, 1 - (r.top - innerHeight * 0.15) / (innerHeight * 0.85)));
+    const off = (1 - p) * 9;
+    lines[0].style.transform = `translateX(${-off}vw)`;
+    lines[1].style.transform = `translateX(${off}vw)`;
+  }
+
+  function tick(now) {
+    const dt = Math.min(0.1, (now - lastT) / 1000); lastT = now;
+    if (target !== null && !dragging) {
+      let d = ((target - angle) % 360 + 540) % 360 - 180;
+      angle += d * Math.min(1, dt * 7);
+      if (Math.abs(d) < 0.2) target = null;
+    } else if (!dragging) { angle -= (DRIFT * dt); angle += vel * dt; vel *= Math.pow(0.04, dt); }
+    render(); requestAnimationFrame(tick);
+  }
+  let downX = 0, moved = 0, target = null;
+  wall.addEventListener("pointerdown", e => { dragging = true; lastX = downX = e.clientX; moved = 0; vel = 0; wall.setPointerCapture(e.pointerId); });
+  wall.addEventListener("pointermove", e => {
+    if (!dragging) return;
+    const dx = e.clientX - lastX; lastX = e.clientX; moved = Math.max(moved, Math.abs(e.clientX - downX));
+    const deg = dx * 0.08 / (parseFloat(wall.style.getPropertyValue("--k")) || 1); angle += deg; vel = deg * 60;
+  });
+  const drop = e => {
+    dragging = false;
+    if (e.type !== "pointerup" || moved > 6) return;
+    const hit = cards.find(c => { const r = c.el.getBoundingClientRect(); return c.el.style.visibility !== "hidden" && e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom && Math.abs(((c.a + angle) % 360 + 540) % 360 - 180) < STEP / 2; });
+    if (hit) { window.open(hit.b.u, "_blank", "noopener"); return; }
+    const side = cards.filter(c => c.el.style.visibility !== "hidden").find(c => { const r = c.el.getBoundingClientRect(); return e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom; });
+    if (side) target = -side.a;
+  };
+  wall.addEventListener("pointerup", drop); wall.addEventListener("pointercancel", drop);
+  wall.addEventListener("keydown", e => {
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+      e.preventDefault();
+      const cur = Math.round(-angle / STEP);
+      target = -(cur + (e.key === "ArrowRight" ? 1 : -1)) * STEP;
+    }
+  });
+  addEventListener("resize", fit);
+  addEventListener("scroll", slide, {passive:true});
+  fit(); render(); slide(); requestAnimationFrame(tick);
+  window.__wall = { set(a){ angle = a; render(); }, get(){ return angle; } };   // for checking a frame by hand
+})();
+</script>
 </body>
 </html>
