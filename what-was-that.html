@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Was That? · Angel Valle Jr.</title>
+<meta name="description" content="What Was That? is a meeting recorder for client calls. No bot joins your call. It records both sides as two tracks and writes the transcript on your own PC.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avjcodes.github.io/what-was-that.html">
+<meta property="og:title" content="What Was That? · For the part of the call you missed">
+<meta property="og:description" content="A meeting recorder that keeps your calls on your own PC. No bot joins the call.">
+<meta property="og:image" content="https://avjcodes.github.io/assets/apps/og-wwt.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/apps/wwt-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/apps/app.css">
+<style>
+/* the recording strip: both sides of the call, a playhead that follows the scroll, and the four stamps */
+.rec{position:sticky;top:0;z-index:6;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:20px;height:68px;margin:0 calc(-1 * var(--gutter));padding:0 var(--gutter);background:var(--room);border-bottom:1px solid var(--rule)}
+.rec .live{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.rec .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lamp);box-shadow:0 0 0 3px rgba(233,173,90,.2)}
+.rec .clock{min-width:3.4em;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.wave{position:relative;height:40px}
+.wave svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.wave .me{fill:rgba(233,173,90,.32)}.wave .them{fill:rgba(239,235,225,.2)}
+.wave .lit .me{fill:var(--lamp)}.wave .lit .them{fill:#d9d3c5}
+.st{position:absolute;top:-8px;bottom:-8px;left:calc(var(--at) * 100%);width:2px;margin-left:-1px;background:rgba(239,235,225,.22)}
+.st.on{background:var(--lamp)}
+.ph{position:absolute;top:-12px;bottom:-12px;left:0;width:2px;margin-left:-1px;background:var(--paper);box-shadow:0 0 10px rgba(239,235,225,.6);will-change:transform}
+.ph::before{content:"";position:absolute;top:0;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--paper)}
+.rec .who{display:flex;flex-direction:column;font-size:12.5px;line-height:1.35;font-weight:700;letter-spacing:.06em}
+.rec .who b{color:var(--lamp)}.rec .who i{font-style:normal;color:#d9d3c5}
+.mk{display:block;height:0}
+@media (min-width:861px){
+  .wwt .sheet{top:calc(68px + 4vh)}
+  .wwt .sheets{--h:min(calc(88vh - 68px),640px)}
+}
+@media (max-width:860px){
+  .rec{grid-template-columns:auto minmax(0,1fr) auto;gap:14px;height:56px}
+  .rec .live{display:none}
+  .rec .clock{font-size:18px}
+  .wave{height:32px}
+}
+</style>
+</head>
+<body class="wwt">
+<a class="skip" href="#main">Skip to content</a>
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<header class="top">
+  <a class="name" href="./"><b>Angel Valle Jr.</b><span>, developer</span></a>
+  <nav class="tab" aria-label="Main"><a href="./#work" aria-current="true">Work</a><a href="./#games">Games</a><a href="lab.html">Lab</a></nav>
+  <div class="side"><a href="https://github.com/avjcodes">GitHub</a><a class="pill" href="#contact">Get in touch</a></div>
+</header>
+
+<main id="main">
+<section class="head">
+  <nav class="apps rise" style="--i:0" aria-label="Apps">
+    <span class="lbl">Apps</span>
+    <a href="postflo.html"><img src="assets/apps/postflo-mark.svg" alt="" width="28" height="28">PostFlo</a>
+    <a href="what-was-that.html" aria-current="page"><img src="assets/apps/wwt-icon.svg" alt="" width="28" height="28">What Was That?</a>
+    <a href="proofloop.html"><img src="assets/apps/proofloop-mark.webp" alt="" width="28" height="28">Proofloop</a>
+  </nav>
+
+  <div class="intro">
+    <p class="by rise" style="--i:1">Meeting recorder · Windows app</p>
+    <h1 class="rise" style="--i:2">For the part of the call you <em>missed.</em></h1>
+    <p class="lede rise" style="--i:3">A meeting notetaker for people who spend their day on client calls. No bot joins your meeting. It records your mic and the other person as two tracks, and Whisper writes the transcript right on your computer. Your audio never leaves your PC.</p>
+    <div class="cta rise" style="--i:4">
+      <a class="btn lamp" href="#contact">Ask to see it <span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a class="btn ghost down" href="#how">How it works <span class="ar" aria-hidden="true">&darr;</span></a>
+    </div>
+  </div>
+
+  <div class="pair rise" style="--i:3">
+    <figure class="print back" aria-hidden="true"><div class="scr"><img src="assets/apps/wwt-meeting.webp" alt="" width="1560" height="1000"></div></figure>
+    <figure class="print front">
+      <div class="scr"><img src="assets/apps/wwt-recording.webp" alt="What Was That? during a call: both sides drawn at the top, the notes, and Live Assist suggesting an answer" width="1560" height="1000"></div>
+      <figcaption><b>A sample call. The people and businesses are made up</b><i>sample</i></figcaption>
+    </figure>
+  </div>
+  <dl class="menu facts rise" style="--i:5">
+    <div><dt>Runs on</dt><dd>Windows</dd></div>
+    <div><dt>Works with</dt><dd>Meet, Zoom, a phone on speaker</dd></div>
+    <div><dt>Transcripts</dt><dd>Whisper, on your own PC</dd></div>
+    <div><dt>Live Assist</dt><dd>off until you turn it on</dd></div>
+  </dl>
+</section>
+
+<section class="how" id="how" aria-labelledby="how-h">
+  <div class="how-head">
+    <h2 id="how-h">How it works</h2>
+    <p>Four moments from one sample call, stamped the way the app stamps your notes.</p>
+  </div>
+
+  <div class="rec" aria-hidden="true">
+    <span class="live">Recording</span>
+    <span class="clock" id="clock">00:00</span>
+    <div class="wave" id="wave">
+      <svg viewBox="0 0 1000 40" preserveAspectRatio="none">
+        <defs><clipPath id="played"><rect id="playedRect" x="0" y="-10" width="0" height="60"/></clipPath></defs>
+        <g id="dim"></g><g id="lit" class="lit" clip-path="url(#played)"></g>
+        <line x1="0" x2="1000" y1="20" y2="20" stroke="rgba(239,235,225,.18)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <i class="st" style="--at:0"></i><i class="st" style="--at:.5389"></i><i class="st" style="--at:.7444"></i><i class="st" style="--at:1"></i>
+      <i class="ph" id="ph"></i>
+    </div>
+    <span class="who"><b>Me</b><i>Them</i></span>
+  </div>
+
+  <div class="sheets" id="sheets">
+    <span class="mk"></span>
+    <article class="sheet">
+      <div class="pane"><span class="shot"><img src="assets/apps/wwt-record.webp" alt="Recording a call: the timer, both sides drawn at the top, the switches for Me (microphone) and Them (speakers), and the notes" width="1108" height="700" loading="lazy"><span class="ring" style="--x:34.5%;--y:28.1%;--w:61.2%;--hh:7.9%"></span></span></div>
+      <div class="words" data-n="00:00">
+        <h3>Press record</h3>
+        <p>"Me" is your microphone. "Them" is whatever plays through your PC: Meet, Zoom, or a phone on speaker. The strip at the top draws both sides as you talk, and if one side goes quiet, the app tells you in words.</p>
+        <dl class="menu">
+          <div><dt>Ctrl+R</dt><dd>starts and stops</dd></div>
+          <div><dt>If your PC crashes</dt><dd>the audio is saved</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <span class="mk"></span>
+    <article class="sheet">
+      <div class="pane"><span class="shot"><img src="assets/apps/wwt-stamps.webp" alt="A saved meeting: the transcript, and notes stamped at 01:37, 02:14 and 03:00" width="1176" height="502" loading="lazy"><span class="ring" style="--x:56.6%;--y:25%;--w:42.4%;--hh:24%"></span></span></div>
+      <div class="words" data-n="01:37">
+        <h3>Stamp the time</h3>
+        <p>Press Ctrl+Enter in your notes and the line starts with the time. Later, each stamp is a button that takes the transcript straight to what was being said.</p>
+        <dl class="menu">
+          <div><dt>Your notes</dt><dd>saved every few seconds</dd></div>
+          <div><dt>Each meeting</dt><dd>saved as Markdown</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <span class="mk"></span>
+    <article class="sheet">
+      <div class="pane"><span class="shot"><img src="assets/apps/wwt-library.webp" alt="The library of past calls with search, and a map of who spoke when on the open meeting" width="1130" height="462" loading="lazy"><span class="ring" style="--x:33.2%;--y:61%;--w:65.8%;--hh:29.6%"></span></span></div>
+      <div class="words" data-n="02:14">
+        <h3>Find it later</h3>
+        <p>Every call goes into a library you can search: titles, notes and everything anyone said. Each meeting has a map of who spoke when, so you can jump right to the part you missed.</p>
+        <dl class="menu">
+          <div><dt>Search</dt><dd>every word of every call</dd></div>
+          <div><dt>Next call</dt><dd>record without waiting</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <span class="mk"></span>
+    <article class="sheet">
+      <div class="pane"><span class="shot"><img src="assets/apps/wwt-assist.webp" alt="Live Assist: the question they asked, an answer you could give, and questions to ask back" width="460" height="670" loading="lazy"><span class="ring" style="--x:7.8%;--y:39%;--w:84.6%;--hh:29.4%"></span></span></div>
+      <div class="words" data-n="03:00">
+        <h3>Live Assist</h3>
+        <p>When someone asks you a question, Live Assist shows it with an answer you could give and a couple of questions to ask back. It runs on your own Claude subscription and only sends text: the last few minutes of the transcript and your notes. Your audio stays on your PC.</p>
+        <dl class="menu">
+          <div><dt>Fastest</dt><dd>Claude Haiku, 3 to 4 seconds</dd></div>
+          <div><dt>Smarter</dt><dd>Claude Sonnet, a little slower</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="also" aria-labelledby="also-h">
+  <div>
+    <h2 id="also-h">Also in What Was That?</h2>
+    <p>It's named after the thing everyone says at least once per call.</p>
+  </div>
+  <dl class="menu">
+    <div><dt>Headphones</dt><dd>the cleanest "Me" track</dd></div>
+    <div><dt>Echo filter</dt><dd>drops the call's echo</dd></div>
+    <div><dt>Spelling</dt><dd>names and brand words</dd></div>
+    <div><dt>NVIDIA card</dt><dd>faster, and optional</dd></div>
+    <div><dt>Recordings</dt><dd>never uploaded</dd></div>
+    <div><dt>Transcribe again</dt><dd>any saved meeting</dd></div>
+  </dl>
+</section>
+
+<section class="end" id="contact">
+  <h2>Want to see it on a <em>call?</em></h2>
+  <p>What Was That? isn't public yet. Email me and I'll show it to you on a real call, Live Assist and all.</p>
+  <div class="cta"><a class="btn lamp" data-mail="What Was That?" href="#contact">Email me</a><button class="btn ghost" type="button" id="copy">Copy email</button></div>
+  <p class="addr" id="addr"></p>
+  <a class="next" href="proofloop.html"><img src="assets/apps/proofloop-mark.webp" alt="" width="52" height="52"><span><small>Next app</small><b>Proofloop</b></span><span class="ar" aria-hidden="true">&rarr;</span></a>
+  <div class="links"><a href="./#work">All my work</a><a href="https://github.com/avjcodes">GitHub</a><a href="https://www.linkedin.com/in/angel-valle-jr/">LinkedIn</a></div>
+  <div class="fine"><span>Angel Valle Jr.</span><span>What Was That?, meeting recorder</span></div>
+</section>
+</main>
+
+<script src="assets/apps/app.js"></script>
+<script>
+(() => {
+  // Draw both sides of a made-up conversation: Me above the line, Them below, taking turns.
+  let s = 7;
+  const rnd = () => { s = (s + 0x6D2B79F5) | 0; let t = Math.imul(s ^ (s >>> 15), 1 | s); t ^= t + Math.imul(t ^ (t >>> 7), 61 | t); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const N = 150, W = 1000 / N, turns = [[0, .1, 0], [.1, .22, 1], [.22, .37, 0], [.37, .45, 1], [.45, .56, 0], [.56, .66, 1], [.66, .8, 0], [.8, .9, 1], [.9, 1.01, 0]];
+  let me = "", them = "";
+  for (let i = 0; i < N; i++) {
+    const x = i / N, turn = turns.find(t => x >= t[0] && x < t[1]), k = (x - turn[0]) / (turn[1] - turn[0]);
+    const env = Math.sin(Math.PI * Math.min(1, Math.max(0, k))) ** .6, talk = rnd() < .12 ? .06 : (.25 + .75 * rnd()) * env;
+    const a = Math.max(.03, turn[2] === 1 ? talk : .03 * rnd()), b = Math.max(.03, turn[2] === 0 ? talk : .03 * rnd());
+    const bx = (i * W + W * .2).toFixed(2), bw = (W * .6).toFixed(2);
+    me += `M${bx} ${(20 - a * 18).toFixed(2)}h${bw}V20h-${bw}z`;
+    them += `M${bx} 20h${bw}v${(b * 18).toFixed(2)}h-${bw}z`;
+  }
+  const paths = `<path class="me" d="${me}"/><path class="them" d="${them}"/>`;
+  document.getElementById("dim").innerHTML = paths; document.getElementById("lit").innerHTML = paths;
+
+  // The playhead follows the scroll: each step's sheet arriving is its stamp in the call.
+  const T = [0, 97, 134, 180], END = 180;
+  const marks = [...document.querySelectorAll(".mk")], stamps = [...document.querySelectorAll(".st")];
+  const wave = document.getElementById("wave"), ph = document.getElementById("ph"), clock = document.getElementById("clock"), played = document.getElementById("playedRect");
+  const rec = document.querySelector(".rec");
+  let A = [], width = 0, queued = false;
+  function measure() {
+    width = wave.getBoundingClientRect().width;
+    const stick = rec.offsetHeight + (matchMedia("(max-width: 860px)").matches ? 12 : innerHeight * .04);
+    A = marks.map(m => m.getBoundingClientRect().top + scrollY - stick);
+    draw();
+  }
+  function timeAt(y) {
+    if (y <= A[0]) return 0;
+    for (let k = 0; k < A.length - 1; k++) if (y < A[k + 1]) return T[k] + (T[k + 1] - T[k]) * (y - A[k]) / (A[k + 1] - A[k]);
+    return END;
+  }
+  function draw() {
+    queued = false;
+    const t = timeAt(scrollY), p = t / END;
+    ph.style.transform = `translateX(${(p * width).toFixed(1)}px)`;
+    played.setAttribute("width", (p * 1000).toFixed(1));
+    clock.textContent = String(Math.floor(t / 60)).padStart(2, "0") + ":" + String(Math.floor(t % 60)).padStart(2, "0");
+    stamps.forEach((el, k) => el.classList.toggle("on", t >= T[k] - .5));
+  }
+  addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(draw); } }, { passive: true });
+  addEventListener("resize", measure);
+  addEventListener("load", measure);
+  measure();
+})();
+</script>
+</body>
+</html>

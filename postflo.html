@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PostFlo · Angel Valle Jr.</title>
+<meta name="description" content="PostFlo is a social media scheduler for studios that post for their clients. Write a post once, it gets checked for every network, the client approves it from their phone, and it goes out on time.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avjcodes.github.io/postflo.html">
+<meta property="og:title" content="PostFlo · Checked. Approved. Posted.">
+<meta property="og:description" content="A social media scheduler for studios that post for their clients: checked for every network, approved from a phone, posted on time.">
+<meta property="og:image" content="https://avjcodes.github.io/assets/apps/og-postflo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/apps/postflo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/apps/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<header class="top">
+  <a class="name" href="./"><b>Angel Valle Jr.</b><span>, developer</span></a>
+  <nav class="tab" aria-label="Main"><a href="./#work" aria-current="true">Work</a><a href="./#games">Games</a><a href="lab.html">Lab</a></nav>
+  <div class="side"><a href="https://github.com/avjcodes">GitHub</a><a class="pill" href="#contact">Get in touch</a></div>
+</header>
+
+<main id="main">
+<section class="head">
+  <nav class="apps rise" style="--i:0" aria-label="Apps">
+    <span class="lbl">Apps</span>
+    <a href="postflo.html" aria-current="page"><img src="assets/apps/postflo-mark.svg" alt="" width="28" height="28">PostFlo</a>
+    <a href="what-was-that.html"><img src="assets/apps/wwt-icon.svg" alt="" width="28" height="28">What Was That?</a>
+    <a href="proofloop.html"><img src="assets/apps/proofloop-mark.webp" alt="" width="28" height="28">Proofloop</a>
+  </nav>
+
+  <div class="intro">
+    <p class="by rise" style="--i:1">Social media scheduler · Web app</p>
+    <h1 class="rise" style="--i:2">Checked. Approved. <em>Posted.</em></h1>
+    <p class="lede rise" style="--i:3">PostFlo is a social media scheduler for studios that post for their clients. You write a post once, PostFlo checks it for every network while you type, the client approves it from their phone, and it goes out on time.</p>
+    <div class="cta rise" style="--i:4">
+      <a class="btn lamp" href="#contact">Ask to see it <span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a class="btn ghost down" href="#how">How it works <span class="ar" aria-hidden="true">&darr;</span></a>
+    </div>
+  </div>
+
+  <figure class="print rise" style="--i:3">
+    <div class="scr film">
+      <video id="film" muted loop playsinline preload="metadata" poster="assets/apps/postflo-film.jpg" width="1280" height="720"
+        aria-label="PostFlo checking a bakery's post for Instagram, Facebook and X, the client approving it on a phone, and the week's calendar">
+        <source src="assets/apps/postflo-film.mp4" type="video/mp4">
+      </video>
+      <button class="pp" id="pp" type="button">Pause</button>
+    </div>
+    <figcaption><b>The real app, with a made-up bakery and client</b><i>sample</i></figcaption>
+  </figure>
+  <dl class="menu facts rise" style="--i:5">
+    <div><dt>Networks</dt><dd>13</dd></div>
+    <div><dt>Approvals</dt><dd>from the client's phone</dd></div>
+    <div><dt>Runs on</dt><dd>your own server</dd></div>
+    <div><dt>For AI agents</dt><dd>an API, MCP and a CLI</dd></div>
+  </dl>
+</section>
+
+<section class="how" id="how" aria-labelledby="how-h">
+  <div class="how-head">
+    <h2 id="how-h">How it works</h2>
+    <p>One post, start to finish. Every picture is the real app with sample data: the bakery and the client, Maya K., are made up.</p>
+  </div>
+
+  <div class="sheets">
+    <article class="sheet">
+      <div class="pane"><span class="shot cut"><img src="assets/apps/postflo-compose.webp" alt="The composer with one draft going to Instagram, Facebook and X, three photos added, and every network passing" width="928" height="778" loading="lazy"><span class="ring" style="--x:3.4%;--y:17.6%;--w:56%;--hh:12%"></span></span></div>
+      <div class="words" data-n="01">
+        <h3>Write it once</h3>
+        <p>Pick the networks and write one draft. Each network then gets a tab that looks like its own posting screen, so you can tune the X version without touching Instagram's.</p>
+        <dl class="menu">
+          <div><dt>A link on X</dt><dd>counts as 23 characters</dd></div>
+          <div><dt>Instagram</dt><dd>post, Reel or Story</dd></div>
+          <div><dt>Your draft</dt><dd>saved as you type</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="sheet">
+      <div class="pane"><span class="shot cut"><img src="assets/apps/postflo-check.webp" alt="The composer stopping a post: Instagram needs at least one image or video" width="928" height="778" loading="lazy"><span class="ring" style="--x:3.4%;--y:61.6%;--w:93.2%;--hh:24.6%"></span></span></div>
+      <div class="words" data-n="02">
+        <h3>It checks before you schedule</h3>
+        <p>Every network has its own rules for photos, lengths and first comments. PostFlo checks them while you write, so you hear about a post Instagram would refuse while you're still looking at it and can fix it.</p>
+        <dl class="menu">
+          <div><dt>Three hours out</dt><dd>one more check</dd></div>
+          <div><dt>If a send fails</dt><dd>retried, posted once</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="sheet">
+      <div class="pane"><span class="shot cut"><img src="assets/apps/postflo-phone.webp" alt="The approval page on a phone: approved by the client, going out tomorrow at 9:00 AM" width="410" height="806" loading="lazy"><span class="ring" style="--x:7.6%;--y:41.4%;--w:84.8%;--hh:16.6%"></span></span></div>
+      <div class="words" data-n="03">
+        <h3>Your client says yes</h3>
+        <p>When a client wants to sign off first, every post waits for them. They get an email with a link, see the post the way each network will show it, and tap Approve or Send back.</p>
+        <dl class="menu">
+          <div><dt>On their phone</dt><dd>it opens like an app</dd></div>
+          <div><dt>Their sign-in</dt><dd>on their own domain</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <article class="sheet">
+      <div class="pane"><span class="shot cut"><img src="assets/apps/postflo-week.webp" alt="The week's calendar: a row for each account, a column for each day, with posts approved, waiting and published" width="928" height="778" loading="lazy"><span class="ring" style="--x:3.4%;--y:27.6%;--w:93.2%;--hh:18.4%"></span></span></div>
+      <div class="words" data-n="04">
+        <h3>See the whole week</h3>
+        <p>The calendar reads like a TV schedule: one row per account, one column per day. Drag a post to another day, or add it to the queue and it takes the next open slot.</p>
+        <dl class="menu">
+          <div><dt>Plan a week</dt><dd>up to 14 post ideas</dd></div>
+          <div><dt>Every month</dt><dd>a one-page client report</dd></div>
+        </dl>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="also" aria-labelledby="also-h">
+  <div>
+    <h2 id="also-h">Also in PostFlo</h2>
+    <p>It posts to Instagram, Facebook, Google Business Profile, X, LinkedIn, Threads, TikTok, YouTube, Pinterest, Bluesky, Mastodon, Discord and Telegram.</p>
+  </div>
+  <dl class="menu">
+    <div><dt>One inbox</dt><dd>comments and messages</dd></div>
+    <div><dt>Make an image</dt><dd>in the client's brand</dd></div>
+    <div><dt>Captions</dt><dd>in the client's voice</dd></div>
+    <div><dt>Analytics</dt><dd>the best times to post</dd></div>
+    <div><dt>Link in bio</dt><dd>every click counted</dd></div>
+    <div><dt>AI agents</dt><dd>API, MCP and CLI</dd></div>
+    <div><dt>Webhooks</dt><dd>signed, with retries</dd></div>
+    <div><dt>Billing</dt><dd>plans through Stripe</dd></div>
+  </dl>
+</section>
+
+<section class="end" id="contact">
+  <h2>Want to see it <em>run?</em></h2>
+  <p>PostFlo isn't public yet. Email me and I'll walk you through it on a call, from the first draft to the post going live.</p>
+  <div class="cta"><a class="btn lamp" data-mail="PostFlo" href="#contact">Email me</a><button class="btn ghost" type="button" id="copy">Copy email</button></div>
+  <p class="addr" id="addr"></p>
+  <a class="next" href="what-was-that.html"><img src="assets/apps/wwt-icon.svg" alt="" width="52" height="52"><span><small>Next app</small><b>What Was That?</b></span><span class="ar" aria-hidden="true">&rarr;</span></a>
+  <div class="links"><a href="./#work">All my work</a><a href="https://github.com/avjcodes">GitHub</a><a href="https://www.linkedin.com/in/angel-valle-jr/">LinkedIn</a></div>
+  <div class="fine"><span>Angel Valle Jr.</span><span>PostFlo, social media scheduler</span></div>
+</section>
+</main>
+
+<script src="assets/apps/app.js"></script>
+<script>
+(() => {
+  // The film has no sound track, so it plays silent with nothing taken out. It pauses off screen, and Pause is always there.
+  const v = document.getElementById("film"), b = document.getElementById("pp");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let held = still;                      // held = the visitor (or their setting) wants it stopped
+  const show = () => { const p = v.paused; b.textContent = p ? "Play" : "Pause"; b.classList.toggle("paused", p); b.setAttribute("aria-label", (p ? "Play" : "Pause") + " the PostFlo film"); };
+  const go = () => { const p = v.play(); if (p) p.catch(() => {}); };
+  b.addEventListener("click", () => { if (v.paused) { held = false; go(); } else { held = true; v.pause(); } });
+  v.addEventListener("play", show); v.addEventListener("pause", show);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => { if (e.isIntersecting && !held) go(); else if (!e.isIntersecting) v.pause(); }, { threshold: 0.25 }).observe(v);
+  } else if (!held) go();
+  show();
+})();
+</script>
+</body>
+</html>

@@ -118,14 +118,21 @@ h1 em,.say em{font-family:"Sentient",Georgia,serif;font-style:italic;color:var(-
 .words p{margin-top:14px;font-size:clamp(15px,1.06vw,17px);line-height:1.5;color:#3a362f;max-width:34ch}
 /* the builds, listed like a menu: name, dotted leader, what it is */
 .chips{display:flex;flex-direction:column;gap:4px;margin-top:18px;font-size:15px;font-weight:700}
-.chips span{display:flex;align-items:baseline;gap:10px}
-.chips span::before{content:"";order:1;flex:1;border-bottom:2px dotted rgba(19,18,16,.35);transform:translateY(-4px)}
-.chips span::after{order:2;font-family:"Sentient",Georgia,serif;font-style:italic;font-weight:400;color:#5a554b}
+.chips span,.chips a{display:flex;align-items:baseline;gap:10px}
+.chips span::before,.chips a::before{content:"";order:1;flex:1;border-bottom:2px dotted rgba(19,18,16,.35);transform:translateY(-4px)}
+.chips span::after,.chips a::after{order:2;font-family:"Sentient",Georgia,serif;font-style:italic;font-weight:400;color:#5a554b}
+.chips a{min-height:24px}
+@media (pointer:coarse){.chips a{min-height:36px}}
+.chips a b{font-weight:700;text-decoration:underline;text-decoration-color:rgba(19,18,16,.3);text-underline-offset:4px;transition:text-decoration-color .18s var(--ease)}
+.chips a:hover b{text-decoration-color:currentColor}
 .sheet:nth-child(1) .chips span:nth-child(1)::after,.sheet:nth-child(1) .chips span:nth-child(2)::after,.sheet:nth-child(2) .chips span:nth-child(1)::after,.sheet:nth-child(2) .chips span:nth-child(3)::after{content:"sample"}
 .sheet:nth-child(1) .chips span:nth-child(3)::after{content:"client"}
 .sheet:nth-child(2) .chips span:nth-child(2)::after{content:"demo"}
-.sheet:nth-child(3) .chips span:nth-child(1)::after{content:"on Steam"}
-.sheet:nth-child(3) .chips span:nth-child(2)::after,.sheet:nth-child(3) .chips span:nth-child(3)::after{content:"play"}
+.sheet:nth-child(3) .chips a:nth-child(1)::after{content:"web app"}
+.sheet:nth-child(3) .chips a:nth-child(2)::after{content:"Windows app"}
+.sheet:nth-child(3) .chips a:nth-child(3)::after{content:"open source"}
+.sheet:nth-child(4) .chips span:nth-child(1)::after{content:"on Steam"}
+.sheet:nth-child(4) .chips span:nth-child(2)::after,.sheet:nth-child(4) .chips span:nth-child(3)::after{content:"play"}
 .words .btn{align-self:flex-start;margin-top:22px;min-height:44px;font-size:15px}
 
 /* 6. the ask */
@@ -147,6 +154,7 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
   .name span{display:none}
   .sheet{grid-template-columns:1fr;grid-template-rows:38% 1fr;height:min(80vh,640px);top:16px}
   .sheet .pic:last-child{display:none}
+  #apps .words .btn{display:none}
   .sheet > .pic:first-child::after{background:linear-gradient(180deg,rgba(0,0,0,0) 72%,rgba(0,0,0,.34))}
   .words{background:linear-gradient(180deg,rgba(19,18,16,.13),rgba(19,18,16,0) 9%),linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 40%),var(--paper)}
   .under{font-size:12.5px}
@@ -214,6 +222,17 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
     <div class="pic inset"><img src="assets/cards/countersign.webp" alt="Countersign, an agent that drafts quotes" loading="lazy"></div>
   </article>
 
+  <article class="sheet" id="apps">
+    <div class="pic inset"><img src="assets/apps/postflo-week.webp" alt="PostFlo's week calendar, one row for each account" loading="lazy"></div>
+    <div class="words">
+      <h2>Apps</h2>
+      <p>Two apps and an open-source agent tool, each with a page on how it works. The businesses in the pictures are made up.</p>
+      <div class="chips"><a href="postflo.html"><b>PostFlo</b></a><a href="what-was-that.html"><b>What Was That?</b></a><a href="proofloop.html"><b>Proofloop</b></a></div>
+      <a class="btn dark" href="postflo.html">See how they work</a>
+    </div>
+    <div class="pic inset"><img src="assets/apps/wwt-recording.webp" alt="What Was That? during a sample call" loading="lazy"></div>
+  </article>
+
   <article class="sheet" id="games">
     <div class="pic"><img src="assets/03_pocket_adventurer.png" alt="Pocket Adventurer" loading="lazy"></div>
     <div class="words">
@@ -262,7 +281,7 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
     {u:"https://avjcodes.github.io/halfwatt/", f:"halfwatt",    t:"Halfwatt",           k:"Agent experiment"},
     {u:"https://avjcodes.github.io/site-doctor.html", f:"site-doctor", t:"Site Doctor",        k:"Agent that tests websites"},
     {u:"https://avjcodes.github.io/kestrel-assistant.html", f:"kestrel",     t:"Kestrel",            k:"Tenant desk assistant"},
-    {u:"https://github.com/avjcodes/proofloop", f:"proofloop",   t:"Proofloop",          k:"Code tool"},
+    {u:"https://avjcodes.github.io/proofloop.html", f:"proofloop",   t:"Proofloop",          k:"Open-source agent harness"},
   ];
   const SLOTS = BUILDS.length, STEP = 360 / SLOTS, R = 1281, CAM = 720;
   const ring = document.getElementById("ring"), wall = document.getElementById("wall"), under = document.getElementById("under");
