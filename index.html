@@ -99,26 +99,33 @@ h1 em,.say em{font-family:"Sentient",Georgia,serif;font-style:italic;color:var(-
 .say p{will-change:transform}
 .say p + p{text-align:right;margin-top:.08em}
 
-/* 5. stacking sheets with a perforated edge */
-.stack{padding:0 var(--gutter) 6vh}
-.sheet{position:sticky;top:max(24px,9vh);display:grid;grid-template-columns:1.05fr 1fr 1.3fr;height:min(74vh,640px);margin-bottom:14vh;background:var(--room)}
+/* 5. stacking sheets: each one a menu folded in three, lit from above */
+.stack{padding:0 var(--gutter) 6vh;counter-reset:sheet}
+.sheet{position:sticky;top:max(24px,9vh);display:grid;grid-template-columns:1.05fr 1fr 1.3fr;height:min(74vh,640px);margin-bottom:14vh;background:var(--room);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px rgba(239,235,225,.08),0 40px 80px rgba(0,0,0,.55);counter-increment:sheet}
 .sheet:last-child{margin-bottom:0}
-.perf{--t:18px;position:relative;overflow:hidden;
-  -webkit-mask:linear-gradient(#000 0 0) center/calc(100% - var(--t)) calc(100% - var(--t)) no-repeat,radial-gradient(circle calc(var(--t)/3.1),transparent 97%,#000) calc(var(--t)/-2) calc(var(--t)/-2)/var(--t) var(--t) round;
-          mask:linear-gradient(#000 0 0) center/calc(100% - var(--t)) calc(100% - var(--t)) no-repeat,radial-gradient(circle calc(var(--t)/3.1),transparent 97%,#000) calc(var(--t)/-2) calc(var(--t)/-2)/var(--t) var(--t) round}
-.pic{background:var(--lamp)}
-.pic img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.25) brightness(1.08);mix-blend-mode:multiply;transition:filter .5s var(--ease)}
-.pic:hover img{filter:none;mix-blend-mode:normal}
-/* screenshots sit on the lamp colour like a print, instead of filling the panel */
-.pic.inset{display:grid;place-items:center;padding:9%}
-.pic.inset .num{color:var(--lamp-ink);text-shadow:none}
-.pic.inset img{width:100%;height:auto;border-radius:6px;mix-blend-mode:normal;filter:grayscale(1) contrast(1.08);box-shadow:0 18px 40px rgba(35,23,8,.45),0 0 0 1px rgba(35,23,8,.25)}
-.num{position:absolute;left:26px;top:22px;z-index:2;font-size:22px;font-weight:700;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.6)}
-.words{background:var(--paper);color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,2.6vw,44px)}
+.pic{position:relative;overflow:hidden;background:#d9d2c3}
+.pic img{display:block;width:100%;height:100%;object-fit:cover;filter:sepia(.16) saturate(.92) contrast(1.03)}
+.pic::after{content:"";position:absolute;inset:0;pointer-events:none}
+.sheet > .pic:first-child::after{background:linear-gradient(90deg,rgba(0,0,0,0) 72%,rgba(0,0,0,.34))}
+.sheet > .pic:last-child::after{background:linear-gradient(270deg,rgba(0,0,0,0) 72%,rgba(0,0,0,.34))}
+/* screenshots sit on the paper like a print, instead of filling the panel */
+.pic.inset{display:grid;place-items:center;padding:9%;background:#e7e1d4}
+.pic.inset img{width:100%;height:auto;border-radius:6px;filter:none;box-shadow:0 14px 30px rgba(35,23,8,.25),0 0 0 1px rgba(35,23,8,.12)}
+.words{position:relative;color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:clamp(22px,2.6vw,44px);
+  background:linear-gradient(90deg,rgba(19,18,16,.13),rgba(19,18,16,0) 9%,rgba(19,18,16,0) 91%,rgba(19,18,16,.11)),linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 40%),var(--paper)}
+.words::before{content:counter(sheet,decimal-leading-zero);position:absolute;top:20px;right:26px;font-family:"Sentient",Georgia,serif;font-style:italic;font-size:24px;color:#8a5512}
 .words h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.1vw,48px);line-height:1.02;letter-spacing:-.01em}
 .words p{margin-top:14px;font-size:clamp(15px,1.06vw,17px);line-height:1.5;color:#3a362f;max-width:34ch}
-.chips{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:16px;font-size:14px;font-weight:700}
-.chips span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ink);margin-right:7px}
+/* the builds, listed like a menu: name, dotted leader, what it is */
+.chips{display:flex;flex-direction:column;gap:4px;margin-top:18px;font-size:15px;font-weight:700}
+.chips span{display:flex;align-items:baseline;gap:10px}
+.chips span::before{content:"";order:1;flex:1;border-bottom:2px dotted rgba(19,18,16,.35);transform:translateY(-4px)}
+.chips span::after{order:2;font-family:"Sentient",Georgia,serif;font-style:italic;font-weight:400;color:#5a554b}
+.sheet:nth-child(1) .chips span:nth-child(1)::after,.sheet:nth-child(1) .chips span:nth-child(2)::after,.sheet:nth-child(2) .chips span:nth-child(1)::after,.sheet:nth-child(2) .chips span:nth-child(3)::after{content:"sample"}
+.sheet:nth-child(1) .chips span:nth-child(3)::after{content:"client"}
+.sheet:nth-child(2) .chips span:nth-child(2)::after{content:"demo"}
+.sheet:nth-child(3) .chips span:nth-child(1)::after{content:"on Steam"}
+.sheet:nth-child(3) .chips span:nth-child(2)::after,.sheet:nth-child(3) .chips span:nth-child(3)::after{content:"play"}
 .words .btn{align-self:flex-start;margin-top:22px;min-height:44px;font-size:15px}
 
 /* 6. the ask */
@@ -140,12 +147,14 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
   .name span{display:none}
   .sheet{grid-template-columns:1fr;grid-template-rows:38% 1fr;height:min(80vh,640px);top:16px}
   .sheet .pic:last-child{display:none}
+  .sheet > .pic:first-child::after{background:linear-gradient(180deg,rgba(0,0,0,0) 72%,rgba(0,0,0,.34))}
+  .words{background:linear-gradient(180deg,rgba(19,18,16,.13),rgba(19,18,16,0) 9%),linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 40%),var(--paper)}
   .under{font-size:12.5px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .tape div{animation:none}
-  .btn,.tab a,.side a,.pic img{transition:none}
+  .btn,.tab a,.side a{transition:none}
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
 }
 </style>
@@ -184,36 +193,36 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
 
 <section class="stack" id="work">
   <article class="sheet">
-    <div class="perf pic"><span class="num">01</span><img src="assets/photo/bar-backbar.webp" alt="The back bar from the Brass Pelican site" loading="lazy"></div>
-    <div class="perf words">
+    <div class="pic"><img src="assets/photo/bar-backbar.webp" alt="The back bar from the Brass Pelican site" loading="lazy"></div>
+    <div class="words">
       <h2>Websites for your business</h2>
       <p>A site that gets you calls. Built around your real photos and your real work, quick on a phone, and yours when it's done.</p>
       <div class="chips"><span>The Brass Pelican</span><span>Fogline Cycles</span><span>TruHeat</span></div>
       <a class="btn dark" href="https://avjcodes.github.io/brass-pelican.html">See a site</a>
     </div>
-    <div class="perf pic"><img src="assets/photo/fl-bench.webp" alt="The workbench from the Fogline Cycles site" loading="lazy"></div>
+    <div class="pic"><img src="assets/photo/fl-bench.webp" alt="The workbench from the Fogline Cycles site" loading="lazy"></div>
   </article>
 
   <article class="sheet">
-    <div class="perf pic inset"><span class="num">02</span><img src="assets/cards/ninthhill.webp" alt="The Ninth Hill Monday report" loading="lazy"></div>
-    <div class="perf words">
+    <div class="pic inset"><img src="assets/cards/ninthhill.webp" alt="The Ninth Hill Monday report" loading="lazy"></div>
+    <div class="words">
       <h2>Tools and agents</h2>
       <p>Small tools that take a weekly chore off your plate, and agents that check their own work before you ever see it.</p>
       <div class="chips"><span>Countersign</span><span>Site Doctor</span><span>Ninth Hill</span></div>
       <a class="btn dark" href="https://avjcodes.github.io/lab.html">See the tools</a>
     </div>
-    <div class="perf pic inset"><img src="assets/cards/countersign.webp" alt="Countersign, an agent that drafts quotes" loading="lazy"></div>
+    <div class="pic inset"><img src="assets/cards/countersign.webp" alt="Countersign, an agent that drafts quotes" loading="lazy"></div>
   </article>
 
   <article class="sheet" id="games">
-    <div class="perf pic"><span class="num">03</span><img src="assets/03_pocket_adventurer.png" alt="Pocket Adventurer" loading="lazy"></div>
-    <div class="perf words">
+    <div class="pic"><img src="assets/03_pocket_adventurer.png" alt="Pocket Adventurer" loading="lazy"></div>
+    <div class="words">
       <h2>Games</h2>
       <p>I make games too. Open one and play it in your browser, or find Pocket Adventurer on Steam.</p>
       <div class="chips"><span>Pocket Adventurer</span><span>Sleight of Claw</span><span>Just One Drop</span></div>
       <a class="btn dark" href="https://avjcodes.github.io/games.html">Play one</a>
     </div>
-    <div class="perf pic"><img src="assets/04_just_one_drop.jpg" alt="Just One Drop" loading="lazy"></div>
+    <div class="pic"><img src="assets/04_just_one_drop.jpg" alt="Just One Drop" loading="lazy"></div>
   </article>
 </section>
 
