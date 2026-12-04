@@ -131,8 +131,10 @@ h1 em,.say em{font-family:"Sentient",Georgia,serif;font-style:italic;color:var(-
 .sheet:nth-child(3) .chips a:nth-child(1)::after{content:"web app"}
 .sheet:nth-child(3) .chips a:nth-child(2)::after{content:"Windows app"}
 .sheet:nth-child(3) .chips a:nth-child(3)::after{content:"open source"}
-.sheet:nth-child(4) .chips span:nth-child(1)::after{content:"on Steam"}
-.sheet:nth-child(4) .chips span:nth-child(2)::after,.sheet:nth-child(4) .chips span:nth-child(3)::after{content:"play"}
+.sheet:nth-child(4) .chips a:nth-child(1)::after{content:"on Steam"}
+/* the game's cover sits on the paper like a poster print, whole at every width */
+#games .pic.inset img{position:absolute;inset:0;margin:auto;width:auto;height:auto;max-width:82%;max-height:82%}
+#games .words p{text-wrap:pretty}
 .words .btn{align-self:flex-start;margin-top:22px;min-height:44px;font-size:15px}
 
 /* 6. the ask */
@@ -234,14 +236,14 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
   </article>
 
   <article class="sheet" id="games">
-    <div class="pic"><img src="assets/03_pocket_adventurer.png" alt="Pocket Adventurer" loading="lazy"></div>
+    <div class="pic inset"><picture><source media="(max-width:860px)" srcset="assets/games/jod-cover-wide.webp" width="1232" height="706"><img src="assets/games/jod-cover.webp" alt="Just One Drop's cover: a smiling cloud lets one drop fall into the sea" width="600" height="900" loading="lazy"></picture></div>
     <div class="words">
       <h2>Games</h2>
-      <p>I make games too. Open one and play it in your browser, or find Pocket Adventurer on Steam.</p>
-      <div class="chips"><span>Pocket Adventurer</span><span>Sleight of Claw</span><span>Just One Drop</span></div>
-      <a class="btn dark" href="https://avjcodes.github.io/games.html">Play one</a>
+      <p>I make games too. In Just One Drop you click a little cloud and it rains. It's coming to Steam, and you can play it in your browser.</p>
+      <div class="chips"><a href="https://store.steampowered.com/app/5498780/" target="_blank" rel="noopener"><b>Just One Drop</b></a></div>
+      <a class="btn dark" href="https://avjcodes.github.io/games.html">Play it</a>
     </div>
-    <div class="pic"><img src="assets/04_just_one_drop.jpg" alt="Just One Drop" loading="lazy"></div>
+    <div class="pic"><img src="assets/04_just_one_drop.jpg" alt="Just One Drop: a small pink cloud in a sun hat raining petals over a koi pond" loading="lazy"></div>
   </article>
 </section>
 
