@@ -1,0 +1,2316 @@
+{
+ "version": "0.4",
+ "title": "Steep Street Bike Repair, Bernal Heights",
+ "type": "page",
+ "page_settings": {
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "f2a74de",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "8",
+     "right": "20",
+     "bottom": "8",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=manila"
+    },
+    "css_classes": "ss-demobar",
+    "_title": "Demo bar"
+   },
+   "elements": [
+    {
+     "id": "52e6b43",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Demo site by AJ Valle. Steep Street is a made-up shop and the prices are illustrative. <a href=\"https://avjcodes.github.io\">avjcodes.github.io</a></p>",
+      "__globals__": {
+       "typography_typography": "globals/typography?id=secondary",
+       "text_color": "globals/colors?id=primary"
+      }
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "892f902",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_gap": {
+     "column": "24",
+     "row": "24",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "flex_align_items": "center",
+    "flex_justify_content": "space-between",
+    "padding": {
+     "unit": "px",
+     "top": "18",
+     "right": "32",
+     "bottom": "18",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "14",
+     "right": "20",
+     "bottom": "14",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "header",
+    "css_classes": "ss-header",
+    "_title": "Header"
+   },
+   "elements": [
+    {
+     "id": "a6a3a45",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_gap": {
+       "column": "10",
+       "row": "10",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "flex_align_items": "baseline",
+      "css_classes": "ss-wordwrap"
+     },
+     "elements": [
+      {
+       "id": "269e0d3",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Steep Street",
+        "header_size": "div",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=m",
+         "title_color": "globals/colors?id=primary"
+        },
+        "_css_classes": "ss-word"
+       },
+       "elements": []
+      },
+      {
+       "id": "6513270",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Bike repair</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=label",
+         "text_color": "globals/colors?id=secondary"
+        },
+        "_css_classes": "ss-word-sub"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "0c5c7fd",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<nav class=\"ss-nav\" aria-label=\"Main\"><a href=\"#tag\">Prices</a><a href=\"#tuneups\">Tune-ups</a><a href=\"#how\">How it works</a><a href=\"#visit\">Visit</a><a href=\"#faq\">FAQ</a></nav>",
+      "__globals__": {
+       "typography_typography": "globals/typography?id=secondary",
+       "text_color": "globals/colors?id=primary"
+      },
+      "hide_mobile": "hidden-mobile",
+      "hide_tablet": "hidden-tablet"
+     },
+     "elements": []
+    },
+    {
+     "id": "128b2f3",
+     "elType": "widget",
+     "widgetType": "button",
+     "settings": {
+      "text": "Call (415) 555-0142",
+      "link": {
+       "url": "tel:+14155550142",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "background_background": "classic",
+      "button_background_hover_background": "classic",
+      "border_radius": {
+       "unit": "px",
+       "top": "999",
+       "right": "999",
+       "bottom": "999",
+       "left": "999",
+       "isLinked": true
+      },
+      "text_padding": {
+       "unit": "px",
+       "top": "15",
+       "right": "26",
+       "bottom": "15",
+       "left": "26",
+       "isLinked": false
+      },
+      "border_border": "solid",
+      "border_width": {
+       "unit": "px",
+       "top": "2",
+       "right": "2",
+       "bottom": "2",
+       "left": "2",
+       "isLinked": true
+      },
+      "__globals__": {
+       "typography_typography": "globals/typography?id=btn",
+       "button_text_color": "globals/colors?id=primary",
+       "background_color": "globals/colors?id=fog",
+       "hover_color": "globals/colors?id=secondary",
+       "button_background_hover_color": "globals/colors?id=fog",
+       "border_color": "globals/colors?id=primary"
+      },
+      "_css_classes": "ss-headcall",
+      "hide_mobile": "hidden-mobile"
+     },
+     "elements": []
+    },
+    {
+     "id": "d23f082",
+     "elType": "widget",
+     "widgetType": "button",
+     "settings": {
+      "text": "Call",
+      "link": {
+       "url": "tel:+14155550142",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "background_background": "classic",
+      "button_background_hover_background": "classic",
+      "border_radius": {
+       "unit": "px",
+       "top": "999",
+       "right": "999",
+       "bottom": "999",
+       "left": "999",
+       "isLinked": true
+      },
+      "text_padding": {
+       "unit": "px",
+       "top": "15",
+       "right": "26",
+       "bottom": "15",
+       "left": "26",
+       "isLinked": false
+      },
+      "border_border": "solid",
+      "border_width": {
+       "unit": "px",
+       "top": "2",
+       "right": "2",
+       "bottom": "2",
+       "left": "2",
+       "isLinked": true
+      },
+      "__globals__": {
+       "typography_typography": "globals/typography?id=btn",
+       "button_text_color": "globals/colors?id=primary",
+       "background_color": "globals/colors?id=fog",
+       "hover_color": "globals/colors?id=secondary",
+       "button_background_hover_color": "globals/colors?id=fog",
+       "border_color": "globals/colors?id=primary"
+      },
+      "_css_classes": "ss-headcall-m",
+      "hide_desktop": "hidden-desktop",
+      "hide_tablet": "hidden-tablet"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "6f03675",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "column": "48",
+     "row": "48",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "40",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "flex_align_items": "flex-end",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "099950d",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 58,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "5d9dc9f",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Cortland Avenue, Bernal Heights</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=label",
+         "text_color": "globals/colors?id=secondary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "9531985",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Bike repair tuned for the hills you ride.",
+        "header_size": "h1",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=xl",
+         "title_color": "globals/colors?id=primary"
+        },
+        "_css_classes": "ss-h1"
+       },
+       "elements": []
+      },
+      {
+       "id": "0ed9047",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Flats fixed while you wait, $15. Tune-ups $85, back the next day. You get the full price by text before anyone picks up a wrench.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=bodyl",
+         "text_color": "globals/colors?id=text"
+        },
+        "_css_classes": "ss-lede"
+       },
+       "elements": []
+      },
+      {
+       "id": "81e74ef",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "flex_wrap": "wrap"
+       },
+       "elements": [
+        {
+         "id": "e8e25d9",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Build your repair tag",
+          "link": {
+           "url": "#tag",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "background_background": "classic",
+          "button_background_hover_background": "classic",
+          "border_radius": {
+           "unit": "px",
+           "top": "999",
+           "right": "999",
+           "bottom": "999",
+           "left": "999",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "17",
+           "right": "28",
+           "bottom": "17",
+           "left": "28",
+           "isLinked": false
+          },
+          "__globals__": {
+           "typography_typography": "globals/typography?id=btn",
+           "button_text_color": "globals/colors?id=panel",
+           "background_color": "globals/colors?id=secondary",
+           "button_background_hover_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "36f675c",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Open Tuesday to Sunday. Closed Mondays.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=body",
+         "text_color": "globals/colors?id=muted"
+        },
+        "_css_classes": "ss-openline"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "1600a35",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 36,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "css_classes": "ss-herotagcol"
+     },
+     "elements": [
+      {
+       "id": "1818e81",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<a class=\"ss-herotag\" href=\"#tag\" aria-label=\"Build your own repair tag\"><svg class=\"ssr-string\" viewBox=\"0 0 120 90\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M56 98 C50 60,54 10,57 -30 M64 98 C70 60,66 10,63 -30 M56 98 Q60 104 64 98 M57 -30 L50 -38 M63 -30 L70 -36\" fill=\"none\" stroke=\"#8A7A55\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"-30\" r=\"4\" fill=\"#8A7A55\"/></svg><span class=\"ssr-tagshadow\"><span class=\"ssr-tag ss-herotag-tag\"><span class=\"ssr-hole\" aria-hidden=\"true\"></span><span class=\"ssr-head\"><span class=\"ssr-shop\">Steep Street Bike Repair</span><span class=\"ssr-no\">No. 0141</span></span><span class=\"ssr-title\">Repair tag</span><span class=\"ssr-lines ss-herolines\"><span class=\"ssr-line\"><span>Flat tire fix</span><span>$15</span></span><span class=\"ssr-line\"><span>Tune-up</span><span>$85</span></span></span><span class=\"ssr-total\"><span>Total before parts</span><b>$100</b></span><span class=\"ssr-ready\"><span>Ready</span><b>Tomorrow after 2 pm</b></span></span></span></a>",
+        "_css_classes": "ss-herotagw"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "1738f7d",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "48",
+     "row": "48",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "ss-tagsec",
+    "_element_id": "tag",
+    "_title": "Repair tag builder"
+   },
+   "elements": [
+    {
+     "id": "11e20b8",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 64,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "css_classes": "ss-intro"
+     },
+     "elements": [
+      {
+       "id": "6b0d549",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tick what\u2019s wrong. We\u2019ll write the tag.",
+        "header_size": "h2",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=l",
+         "title_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "3d9c172",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"ssr\" data-ssr>\n  <fieldset class=\"ssr-list\">\n    <legend class=\"ssr-legend\">What\u2019s wrong with it?</legend>\n    <div class=\"ssr-items\" data-ssr-items></div>\n    <p class=\"ssr-note\">Prices are labor. Parts are extra, and we text you the full price before we start.</p>\n    <a class=\"ssr-mini\" href=\"#ssr-tag\" data-ssr-mini><span data-ssr-mini-text>Your tag: $45, ready tomorrow</span><b>See tag</b></a>\n  </fieldset>\n  <div class=\"ssr-tagwrap\">\n    <svg class=\"ssr-string\" viewBox=\"0 0 120 90\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M56 98 C50 60,54 10,57 -30 M64 98 C70 60,66 10,63 -30 M56 98 Q60 104 64 98 M57 -30 L50 -38 M63 -30 L70 -36\" fill=\"none\" stroke=\"#8A7A55\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"-30\" r=\"4\" fill=\"#8A7A55\"/></svg>\n    <div class=\"ssr-tagshadow\"><div class=\"ssr-tag\" id=\"ssr-tag\" data-ssr-tag>\n      <span class=\"ssr-hole\" aria-hidden=\"true\"></span>\n      <div class=\"ssr-head\">\n        <span class=\"ssr-shop\">Steep Street Bike Repair</span>\n        <span class=\"ssr-no\">No. 0142</span>\n      </div>\n      <p class=\"ssr-title\">Repair tag</p>\n      <ul class=\"ssr-lines\" data-ssr-lines aria-live=\"polite\"></ul>\n      <div class=\"ssr-total\">\n        <span>Total before parts</span><b data-ssr-total>$0</b>\n      </div>\n      <div class=\"ssr-ready\">\n        <span>Ready</span><b data-ssr-ready>Tick a repair</b>\n      </div>\n    </div></div>\n    <div class=\"ssr-actions\">\n      <a class=\"ssr-send\" data-ssr-send href=\"sms:+14155550142\">Text this tag to the shop</a>\n      <button type=\"button\" class=\"ssr-clear\" data-ssr-clear>Start over</button>\n    </div>\n  </div>\n</div>\n<style>\n.ssr{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start}\n.ssr-list{border:0;margin:0;padding:0;min-width:0}\n.ssr-legend{font:700 13px/1.3 \"Plus Jakarta Sans\",system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#5D625C;margin:0 0 12px;padding:0}\n.ssr-items{display:flex;flex-direction:column;border-top:1px solid #151515}\n.ssr-item{display:grid;grid-template-columns:28px 1fr auto;gap:16px;align-items:center;min-height:64px;padding:12px 4px;border-bottom:1px solid #C9CCC5;cursor:pointer;transition:background-color .14s ease}\n.ssr-item:hover{background:rgba(255,255,255,.55)}\n.ssr-item input{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:0;border:2px solid #151515;border-radius:6px;background:#FFFFFF;display:grid;place-items:center;cursor:pointer;transition:background-color .14s ease}\n.ssr-item input::after{content:\"\";width:11px;height:6px;border-left:2.5px solid #FFFFFF;border-bottom:2.5px solid #FFFFFF;transform:translateY(-2px) rotate(-45deg) scale(0);transition:transform .14s ease}\n.ssr-item input:checked{background:#B3321A;border-color:#B3321A}\n.ssr-item input:checked::after{transform:translateY(-2px) rotate(-45deg) scale(1)}\n.ssr-item input:focus-visible{outline:2px solid #B3321A;outline-offset:3px}\n.ssr-name{display:flex;flex-direction:column;gap:2px;min-width:0}\n.ssr-name b{font:600 17px/1.3 \"Plus Jakarta Sans\",system-ui,sans-serif;color:#151515}\n.ssr-name span{font:400 14px/1.4 \"Plus Jakarta Sans\",system-ui,sans-serif;color:#5D625C}\n.ssr-price{font:700 18px/1 \"Plus Jakarta Sans\",system-ui,sans-serif;color:#151515;font-variant-numeric:tabular-nums;white-space:nowrap}\n.ssr-item.is-included .ssr-price{text-decoration:line-through;color:#5D625C}\n.ssr-note{font:400 14px/1.5 \"Plus Jakarta Sans\",system-ui,sans-serif;color:#5D625C;margin:16px 0 0;max-width:52ch}\n.ssr-tagwrap{position:relative;padding-top:72px}\n.ssr-string{position:absolute;top:0;left:50%;width:120px;height:90px;transform:translateX(-50%);overflow:visible;z-index:1}\n.ssr-tag{position:relative;background:#E9D39B;color:#151515;padding:56px 28px 28px;clip-path:polygon(18% 0,82% 0,100% 12%,100% 100%,0 100%,0 12%);transform-origin:50% 0}\n.ssr-tagshadow{display:block;filter:drop-shadow(0 18px 22px rgba(21,21,21,.2))}\n.ssr-tag{display:block}\n.ssr-tag.is-swing{animation:ssr-swing .6s cubic-bezier(.3,.6,.3,1)}\n@keyframes ssr-swing{0%{transform:rotate(0)}30%{transform:rotate(-2deg)}65%{transform:rotate(1deg)}100%{transform:rotate(0)}}\n.ssr-hole{position:absolute;top:14px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:999px;background:#E6E8E4;box-shadow:0 0 0 5px #8A7A55}\n.ssr-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid #151515;padding-bottom:8px}\n.ssr-shop{font:700 12px/1.2 \"Plus Jakarta Sans\",system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase}\n.ssr-no{font:700 12px/1.2 \"Plus Jakarta Sans\",system-ui,sans-serif;color:#7A2010;font-variant-numeric:tabular-nums;white-space:nowrap}\n.ssr-title{font:800 30px/1.1 \"Bricolage Grotesque\",system-ui,sans-serif;letter-spacing:-.5px;margin:14px 0 6px}\n.ssr-lines{list-style:none;margin:0;padding:0;min-height:200px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 39px,rgba(138,122,85,.4) 39px,rgba(138,122,85,.4) 40px)}\n.ssr-line{display:flex;justify-content:space-between;align-items:baseline;gap:12px;height:40px;line-height:40px;font:600 31px/40px Caveat,\"Segoe Print\",cursive;color:#1F2A4A}\n.ssr-line s{color:#5D625C;font-size:26px}\n.ssr-line em{font-style:normal;font-size:24px;color:#5D625C}\n.ssr-line.is-new{animation:ssr-write .16s ease-out both}\n@keyframes ssr-write{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}\n.ssr-empty{font:600 28px/40px Caveat,\"Segoe Print\",cursive;color:#5D625C}\n.ssr-total,.ssr-ready{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:700 13px/1.3 \"Plus Jakarta Sans\",system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase}\n.ssr-total{border-top:2px solid #151515;margin-top:12px;padding-top:12px}\n.ssr-total b{font:700 44px/1 Caveat,\"Segoe Print\",cursive;letter-spacing:0;text-transform:none;color:#1F2A4A;font-variant-numeric:tabular-nums}\n.ssr-ready{margin-top:10px}\n.ssr-ready b{font:600 30px/1.1 Caveat,\"Segoe Print\",cursive;letter-spacing:0;text-transform:none;color:#B3321A;text-align:right}\n.ssr-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}\n.ssr .ssr-send{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#B3321A;color:#FFFFFF!important;font:600 16px/1 \"Plus Jakarta Sans\",system-ui,sans-serif;text-decoration:none;transition:background-color .14s ease}\n.ssr .ssr-send:hover{background:#151515;color:#FFFFFF!important}\n.ssr .ssr-send[aria-disabled=\"true\"]{background:#5D625C;pointer-events:none}\n.ssr-clear{min-height:48px;padding:0 18px;border:0;border-radius:999px;background:transparent;color:#151515;font:600 15px/1 \"Plus Jakarta Sans\",system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;transition:color .14s ease}\n.ssr .ssr-clear:hover,.ssr .ssr-clear:focus{color:#B3321A;background:transparent}\n.ssr-send:focus-visible,.ssr-clear:focus-visible{outline:2px solid #B3321A;outline-offset:3px}\n@media (max-width:900px){.ssr{grid-template-columns:1fr;gap:16px}.ssr-tagwrap{max-width:420px;width:100%;margin:0 auto}}\n@media (max-width:480px){.ssr-tag{padding:52px 20px 24px}.ssr-item{grid-template-columns:24px 1fr auto;gap:12px}.ssr-name b{font-size:16px}}\n.ssr-mini{display:none}\n@media (min-width:901px){.ssr-tagwrap{position:sticky;top:24px}}\n.ssr .ssr-mini.is-hidden{opacity:0;pointer-events:none;transform:translateY(8px)}\n.ssr .ssr-mini{transition:opacity .16s ease,transform .16s ease}\n@media (max-width:900px){.ssr .ssr-mini{display:flex;position:sticky;bottom:12px;z-index:5;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;min-height:52px;padding:0 20px;border-radius:999px;background:#151515;color:#EDEEEA!important;text-decoration:none;font:600 15px/1.2 \"Plus Jakarta Sans\",system-ui,sans-serif;box-shadow:0 8px 20px rgba(21,21,21,.2)}.ssr .ssr-mini b{color:#E9D39B;white-space:nowrap}.ssr-ready{flex-direction:column;align-items:flex-start;gap:4px}.ssr-ready b{text-align:left}}\n@media (prefers-reduced-motion:reduce){.ssr-tag.is-swing,.ssr-line.is-new{animation:none}.ssr-item,.ssr-item input,.ssr-item input::after,.ssr-send{transition:none}}\n</style>\n<script>\n(function(){\n  var root=document.querySelector('[data-ssr]'); if(!root) return;\n  var S=[\n    {id:'flat',name:'Flat tire fix',note:'While you wait. Tube extra.',price:15,ready:0},\n    {id:'brakes',name:'Brake adjustment',note:'Both brakes, cables and levers',price:25,ready:1},\n    {id:'pads',name:'New brake pads',note:'Fitted and bedded in. Pads extra.',price:30,ready:1},\n    {id:'gears',name:'Gear adjustment',note:'Front and rear shifting',price:25,ready:1},\n    {id:'chain',name:'New chain',note:'Measured and fitted. Chain extra.',price:20,ready:1},\n    {id:'wheel',name:'Wheel true',note:'Per wheel, spokes tensioned',price:30,ready:1},\n    {id:'ebike',name:'E-bike safety check',note:'Brakes, battery mount, wiring, motor',price:65,ready:1},\n    {id:'tune',name:'Tune-up',note:'Brakes, gears, wheels, every bolt, test ride',price:85,ready:1,incl:['brakes','gears','wheel']},\n    {id:'overhaul',name:'Full overhaul',note:'Stripped, cleaned and rebuilt',price:220,ready:3,incl:['brakes','gears','wheel','tune']}\n  ];\n  var READY=['Today, about 30 min','Tomorrow after 2 pm',null,'In 3 days'];\n  if(new Date().getDay()===0){READY[1]='Tuesday after 2 pm';}\n  var list=root.querySelector('[data-ssr-items]'), lines=root.querySelector('[data-ssr-lines]');\n  var tag=root.querySelector('[data-ssr-tag]'), send=root.querySelector('[data-ssr-send]');\n  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;\n  var shown={};\n  S.forEach(function(s){\n    var l=document.createElement('label'); l.className='ssr-item'; l.setAttribute('data-id',s.id);\n    l.innerHTML='<input type=\"checkbox\" value=\"'+s.id+'\"><span class=\"ssr-name\"><b>'+s.name+'</b><span>'+s.note+'</span></span><span class=\"ssr-price\">$'+s.price+'</span>';\n    list.appendChild(l);\n  });\n  function render(){\n    var on={}; list.querySelectorAll('input:checked').forEach(function(i){on[i.value]=true;});\n    var covered={}; S.forEach(function(s){ if(on[s.id]&&s.incl) s.incl.forEach(function(x){covered[x]=s.name;}); });\n    var total=0, ready=-1, picked=[];\n    S.forEach(function(s){\n      var item=list.querySelector('[data-id=\"'+s.id+'\"]'); item.classList.toggle('is-included',!!covered[s.id]);\n      if(!on[s.id]) return;\n      picked.push(s);\n      if(!covered[s.id]){ total+=s.price; ready=Math.max(ready,s.ready); }\n    });\n    var next={}; lines.innerHTML='';\n    if(!picked.length){\n      lines.innerHTML='<li class=\"ssr-empty\">Tick what\u2019s wrong and we\u2019ll write it up.</li>';\n    }\n    picked.forEach(function(s){\n      var li=document.createElement('li'); li.className='ssr-line'+(shown[s.id]||reduce?'':' is-new');\n      li.innerHTML=covered[s.id]?'<span>'+s.name+'</span><em>in '+covered[s.id].toLowerCase()+'</em>':'<span>'+s.name+'</span><span>$'+s.price+'</span>';\n      lines.appendChild(li); next[s.id]=true;\n    });\n    var changed=Object.keys(next).join()!==Object.keys(shown).join();\n    shown=next;\n    root.querySelector('[data-ssr-total]').textContent='$'+total;\n    root.querySelector('[data-ssr-ready]').textContent=picked.length?READY[Math.max(ready,0)]:'Tick a repair';\n    var mini=root.querySelector('[data-ssr-mini-text]');\n    if(mini){mini.textContent=picked.length?('Your tag: $'+total+', ready '+['today',(new Date().getDay()===0?'Tuesday':'tomorrow'),null,'in 3 days'][Math.max(ready,0)]):'Tick a repair to start your tag';}\n    var body='Hi Steep Street, can you look at my bike? '+picked.map(function(s){return s.name;}).join(', ')+'. Tag total $'+total+' before parts.';\n    send.setAttribute('href','sms:+14155550142?body='+encodeURIComponent(body));\n    if(picked.length){send.removeAttribute('aria-disabled');}else{send.setAttribute('aria-disabled','true');}\n    if(changed&&!reduce&&picked.length){tag.classList.remove('is-swing');void tag.offsetWidth;tag.classList.add('is-swing');}\n  }\n  list.addEventListener('change',render);\n  var miniEl=root.querySelector('[data-ssr-mini]');\n  if(miniEl&&'IntersectionObserver' in window){\n    new IntersectionObserver(function(es){es.forEach(function(e){miniEl.classList.toggle('is-hidden',e.intersectionRatio>=0.25);});},{threshold:[0,0.25,0.5]}).observe(tag);\n  }\n  root.querySelector('[data-ssr-clear]').addEventListener('click',function(){\n    list.querySelectorAll('input:checked').forEach(function(i){i.checked=false;}); render();\n  });\n  var pre=list.querySelector('input[value=\"flat\"]'), pre2=list.querySelector('input[value=\"pads\"]');\n  if(pre){pre.checked=true;} if(pre2){pre2.checked=true;}\n  render();\n})();\n</script>\n",
+      "_css_classes": "ss-tagwidget"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "0becd7b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "_element_id": "tuneups",
+    "_title": "Tune-ups"
+   },
+   "elements": [
+    {
+     "id": "6cad4a2",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 64,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "css_classes": "ss-intro"
+     },
+     "elements": [
+      {
+       "id": "8d116ec",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "A tune-up or an overhaul. Both end with a test ride.",
+        "header_size": "h2",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=l",
+         "title_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "3898d19",
+     "elType": "container",
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_gaps": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "css_classes": "ss-tunes",
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "a09f76b",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "__globals__": {
+         "background_color": "globals/colors?id=panel"
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "18",
+         "right": "18",
+         "bottom": "18",
+         "left": "18",
+         "isLinked": true
+        },
+        "css_classes": "ss-tune"
+       },
+       "elements": [
+        {
+         "id": "3926305",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "90c192c",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_gap": {
+             "column": "16",
+             "row": "16",
+             "isLinked": true,
+             "unit": "px"
+            },
+            "flex_align_items": "baseline",
+            "flex_justify_content": "space-between"
+           },
+           "elements": [
+            {
+             "id": "0f21ddb",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "Tune-up",
+              "header_size": "h3",
+              "__globals__": {
+               "typography_typography": "globals/typography?id=m",
+               "title_color": "globals/colors?id=primary"
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "d3ac94a",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p>$85</p>",
+              "__globals__": {
+               "typography_typography": "globals/typography?id=m",
+               "text_color": "globals/colors?id=primary"
+              },
+              "_css_classes": "ss-tuneprice"
+             },
+             "elements": []
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "1fb17c2",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Ready: Next day</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=label",
+             "text_color": "globals/colors?id=secondary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "f28c105",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>For a bike that rides fine but shifts late and stops slow.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "a170b33",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<ul class=\"ss-checklist\"><li>Brakes adjusted, pads checked for hill wear</li><li>Gears indexed front and rear</li><li>Wheels trued and tires set to pressure</li><li>Chain cleaned and measured</li><li>Every bolt checked to torque</li><li>Test ride down the hill outside</li></ul>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "f9ebdac",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "32",
+         "bottom": "32",
+         "left": "32",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "__globals__": {
+         "background_color": "globals/colors?id=panel"
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "18",
+         "right": "18",
+         "bottom": "18",
+         "left": "18",
+         "isLinked": true
+        },
+        "css_classes": "ss-tune"
+       },
+       "elements": [
+        {
+         "id": "658cda1",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "10",
+           "row": "10",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "0fd630f",
+           "elType": "container",
+           "settings": {
+            "content_width": "full",
+            "flex_direction": "row",
+            "flex_gap": {
+             "column": "16",
+             "row": "16",
+             "isLinked": true,
+             "unit": "px"
+            },
+            "flex_align_items": "baseline",
+            "flex_justify_content": "space-between"
+           },
+           "elements": [
+            {
+             "id": "953f48f",
+             "elType": "widget",
+             "widgetType": "heading",
+             "settings": {
+              "title": "Full overhaul",
+              "header_size": "h3",
+              "__globals__": {
+               "typography_typography": "globals/typography?id=m",
+               "title_color": "globals/colors?id=primary"
+              }
+             },
+             "elements": []
+            },
+            {
+             "id": "f29d0da",
+             "elType": "widget",
+             "widgetType": "text-editor",
+             "settings": {
+              "editor": "<p>$220</p>",
+              "__globals__": {
+               "typography_typography": "globals/typography?id=m",
+               "text_color": "globals/colors?id=primary"
+              },
+              "_css_classes": "ss-tuneprice"
+             },
+             "elements": []
+            }
+           ],
+           "isInner": true
+          },
+          {
+           "id": "93bd04c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Ready: 3 days</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=label",
+             "text_color": "globals/colors?id=secondary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "95e60af",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>For a bike that sat in a garage for years, or one you ride every day.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "0cb1e29",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<ul class=\"ss-checklist\"><li>Everything in the tune-up</li><li>Bike stripped to the frame and cleaned</li><li>Bearings cleaned and greased: hubs, headset, bottom bracket</li><li>New cables and housing fitted (parts extra)</li><li>Rebuilt, adjusted and test ridden</li></ul>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "301850c",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "column": "48",
+     "row": "48",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "ss-how ss-2col",
+    "_element_id": "how",
+    "_title": "How it works"
+   },
+   "elements": [
+    {
+     "id": "dbc496c",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 36,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "css_classes": "ss-intro"
+     },
+     "elements": [
+      {
+       "id": "8e81973",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "How a repair works here.",
+        "header_size": "h2",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=l",
+         "title_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "a38fd54",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "border_border": "solid",
+      "border_width": {
+       "unit": "px",
+       "top": "1",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "__globals__": {
+       "border_color": "globals/colors?id=primary"
+      },
+      "css_classes": "ss-steps",
+      "width": {
+       "unit": "%",
+       "size": 58,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "8a6a63e",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "28",
+         "right": "0",
+         "bottom": "28",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=line"
+        },
+        "css_classes": "ss-step"
+       },
+       "elements": [
+        {
+         "id": "2217bea",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>1</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=step",
+           "text_color": "globals/colors?id=secondary"
+          },
+          "_css_classes": "ss-stepn"
+         },
+         "elements": []
+        },
+        {
+         "id": "24ede6a",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "4a23d59",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Bring it in",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=m",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "6b4cb24",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>No appointment. Drop off before 10 am for next-day jobs. We write a tag with you at the counter.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "d0eda82",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "28",
+         "right": "0",
+         "bottom": "28",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=line"
+        },
+        "css_classes": "ss-step"
+       },
+       "elements": [
+        {
+         "id": "1e27a1c",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>2</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=step",
+           "text_color": "globals/colors?id=secondary"
+          },
+          "_css_classes": "ss-stepn"
+         },
+         "elements": []
+        },
+        {
+         "id": "8f6d055",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "9227665",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Say yes to the price",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=m",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "4ef8aa3",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>We check the bike and text you the full price, parts included. Nothing starts until you reply yes.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "923a736",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "28",
+         "right": "0",
+         "bottom": "28",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=line"
+        },
+        "css_classes": "ss-step"
+       },
+       "elements": [
+        {
+         "id": "ae97ba9",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>3</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=step",
+           "text_color": "globals/colors?id=secondary"
+          },
+          "_css_classes": "ss-stepn"
+         },
+         "elements": []
+        },
+        {
+         "id": "94e3bf9",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "8",
+           "row": "8",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "2e44158",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Pick it up",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=m",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "1a61dbe",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>We text you when it's ready. We hold it free for three days, so there's no rush.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "0f4205b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "column": "48",
+     "row": "48",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "flex_align_items": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=primary"
+    },
+    "html_tag": "section",
+    "css_classes": "ss-hills",
+    "flex_wrap": "wrap",
+    "_title": "Hills band"
+   },
+   "elements": [
+    {
+     "id": "8c38fb2",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 56,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "5f55720",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Built for these hills</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=label",
+         "text_color": "globals/colors?id=oninkm"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "18f135d",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Going down a 20% grade, your brakes do most of the work.",
+        "header_size": "h2",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=l",
+         "title_color": "globals/colors?id=onink"
+        },
+        "_css_classes": "ss-hills-h"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "1012f03",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 38,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "b64ce42",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>So every job here starts with the brakes, whatever you brought the bike in for. We check pad wear, cable stretch and rotor true, and we tell you straight if your pads have one more hill in them or not.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=bodyl",
+         "text_color": "globals/colors?id=oninkm"
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "907a70c",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<figure class=\"ss-hill\" aria-label=\"Sketch of the climb from Cortland Avenue up Bernal Hill\"><svg viewBox=\"0 0 1180 140\" preserveAspectRatio=\"none\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M0 128 C120 126 220 124 330 118 S520 100 600 84 C660 72 700 46 760 26 C800 14 840 10 880 12 S1000 30 1060 56 S1140 92 1180 104\" fill=\"none\" stroke=\"#8A7A55\" stroke-width=\"2.5\" stroke-linecap=\"round\" vector-effect=\"non-scaling-stroke\"/><line x1=\"730\" y1=\"40\" x2=\"730\" y2=\"140\" stroke=\"#8A7A55\" stroke-width=\"1\" stroke-dasharray=\"3 5\" vector-effect=\"non-scaling-stroke\"/></svg><figcaption><span class=\"ss-hill-start\">Cortland Ave</span><span class=\"ss-hill-grade\">20% grade</span><span class=\"ss-hill-top\">Bernal Hill</span></figcaption></figure>",
+      "_css_classes": "ss-hillw"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "7403e43",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "column": "48",
+     "row": "48",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "flex_align_items": "flex-start",
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "ss-visit",
+    "_element_id": "visit",
+    "_title": "Visit"
+   },
+   "elements": [
+    {
+     "id": "c6f8771",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 50,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "34b9b5d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "css_classes": "ss-intro"
+       },
+       "elements": [
+        {
+         "id": "9e7769b",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Find us on Cortland Avenue, near Andover Street.",
+          "header_size": "h2",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=l",
+           "title_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7f15052",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>The 24 and 67 Muni buses stop nearby. Lock up out front, or wheel it straight in.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=bodyl",
+         "text_color": "globals/colors?id=text"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "6d76b07",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "flex_wrap": "wrap"
+       },
+       "elements": [
+        {
+         "id": "ae2eb15",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Call (415) 555-0142",
+          "link": {
+           "url": "tel:+14155550142",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "background_background": "classic",
+          "button_background_hover_background": "classic",
+          "border_radius": {
+           "unit": "px",
+           "top": "999",
+           "right": "999",
+           "bottom": "999",
+           "left": "999",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "17",
+           "right": "28",
+           "bottom": "17",
+           "left": "28",
+           "isLinked": false
+          },
+          "__globals__": {
+           "typography_typography": "globals/typography?id=btn",
+           "button_text_color": "globals/colors?id=panel",
+           "background_color": "globals/colors?id=secondary",
+           "button_background_hover_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "881ed16",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Text us a photo",
+          "link": {
+           "url": "sms:+14155550142",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "background_background": "classic",
+          "button_background_hover_background": "classic",
+          "border_radius": {
+           "unit": "px",
+           "top": "999",
+           "right": "999",
+           "bottom": "999",
+           "left": "999",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "15",
+           "right": "26",
+           "bottom": "15",
+           "left": "26",
+           "isLinked": false
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "2",
+           "right": "2",
+           "bottom": "2",
+           "left": "2",
+           "isLinked": true
+          },
+          "__globals__": {
+           "typography_typography": "globals/typography?id=btn",
+           "button_text_color": "globals/colors?id=primary",
+           "background_color": "globals/colors?id=fog",
+           "hover_color": "globals/colors?id=secondary",
+           "button_background_hover_color": "globals/colors?id=fog",
+           "border_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "ec66a78",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "padding": {
+       "unit": "px",
+       "top": "32",
+       "right": "32",
+       "bottom": "32",
+       "left": "32",
+       "isLinked": true
+      },
+      "width": {
+       "unit": "%",
+       "size": 44,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "background_background": "classic",
+      "__globals__": {
+       "background_color": "globals/colors?id=panel"
+      },
+      "border_radius": {
+       "unit": "px",
+       "top": "18",
+       "right": "18",
+       "bottom": "18",
+       "left": "18",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "506bf2e",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Hours</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=label",
+         "text_color": "globals/colors?id=muted"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "7731af1",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<dl class=\"ss-hours ss-hours--big\"><dt>Tue to Fri</dt><dd>8 am to 6 pm</dd><dt>Saturday</dt><dd>9 am to 5 pm</dd><dt>Sunday</dt><dd>10 am to 3 pm</dd><dt>Monday</dt><dd>Closed</dd></dl>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=bodyl",
+         "text_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "95e761d",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Drop off before 10 am for next-day repairs.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=body",
+         "text_color": "globals/colors?id=secondary"
+        },
+        "_css_classes": "ss-cutoff"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "12bd4ac",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "column": "48",
+     "row": "48",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "ss-2col",
+    "_element_id": "faq",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "3f98e27",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 36,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "4cbd87a",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "css_classes": "ss-intro"
+       },
+       "elements": [
+        {
+         "id": "5c90a95",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Before you bring it in.",
+          "header_size": "h2",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=l",
+           "title_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "faecbd3",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 58,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "9be4bcf",
+       "elType": "widget",
+       "widgetType": "nested-accordion",
+       "settings": {
+        "items": [
+         {
+          "item_title": "Do I need an appointment?",
+          "_id": "e00902c"
+         },
+         {
+          "item_title": "Can you fix it today?",
+          "_id": "57ee05c"
+         },
+         {
+          "item_title": "What if the price changes once you start?",
+          "_id": "babced2"
+         },
+         {
+          "item_title": "Do you work on e-bikes?",
+          "_id": "72e6cc3"
+         },
+         {
+          "item_title": "Do you sell bikes?",
+          "_id": "49b64a0"
+         }
+        ],
+        "faq_schema": "yes",
+        "_css_classes": "ss-faq"
+       },
+       "elements": [
+        {
+         "id": "2e05319",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "cb5c742",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>No. Walk in any time we\u2019re open.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "c7a2ea2",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "b2f14c9",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Flats, yes, while you wait. Small adjustments often, if you come early. Everything else is usually the next day.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "14f4733",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "3e7d1bf",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>We text you before doing anything that costs more than the tag. If you say no, we put it back together and you only pay for what you agreed to.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "4cdd205",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "930d6ea",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Yes, on brakes, wheels, drivetrain and safety checks for most brands. We don't open motors or battery packs; we'll tell you where to take those.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "7ebff20",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "8673472",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>No, just repairs, parts and accessories.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ]
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "26e8755",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "flex_justify_content": "space-between",
+    "padding": {
+     "unit": "px",
+     "top": "48",
+     "right": "32",
+     "bottom": "48",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "40",
+     "right": "20",
+     "bottom": "40",
+     "left": "20",
+     "isLinked": false
+    },
+    "border_border": "solid",
+    "border_width": {
+     "unit": "px",
+     "top": "1",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": false
+    },
+    "__globals__": {
+     "border_color": "globals/colors?id=line"
+    },
+    "html_tag": "footer",
+    "_title": "Footer"
+   },
+   "elements": [
+    {
+     "id": "c1d3fcf",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "8",
+       "row": "8",
+       "isLinked": true,
+       "unit": "px"
+      }
+     },
+     "elements": [
+      {
+       "id": "6b0a18e",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_gap": {
+         "column": "10",
+         "row": "10",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "flex_align_items": "baseline"
+       },
+       "elements": [
+        {
+         "id": "1e398f1",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Steep Street",
+          "header_size": "div",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=m",
+           "title_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "ss-word"
+         },
+         "elements": []
+        },
+        {
+         "id": "830e07b",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Bike repair</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "2a3af4d",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Cortland Ave, Bernal Heights, San Francisco. <a href=\"tel:+14155550142\">(415) 555-0142</a></p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=body",
+         "text_color": "globals/colors?id=muted"
+        },
+        "_css_classes": "ss-foot"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "5790f82",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Demo site designed and built in WordPress and Elementor by AJ Valle, <a href=\"https://avjcodes.github.io\">avjcodes.github.io</a>. Steep Street is a made-up shop; prices are illustrative and the phone number is a fictional 555 number.</p>",
+      "__globals__": {
+       "typography_typography": "globals/typography?id=body",
+       "text_color": "globals/colors?id=muted"
+      },
+      "_css_classes": "ss-credit"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ]
+}

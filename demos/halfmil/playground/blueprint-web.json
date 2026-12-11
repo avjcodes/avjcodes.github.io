@@ -1,0 +1,74 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "login": true,
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "elementor"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "wordpress.org/themes",
+        "slug": "hello-elementor"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "permalink_structure": "/%postname%/",
+        "elementor_onboarded": true
+      }
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/wp-content/mu-plugins"
+    },
+    {
+      "step": "mkdir",
+      "path": "/wordpress/_build"
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/mu-plugins/demo-head.php",
+      "data": {
+        "resource": "url",
+        "url": "https://avjcodes.github.io/demos/halfmil/playground/demo-head.php"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/_build/site.json",
+      "data": {
+        "resource": "url",
+        "url": "https://avjcodes.github.io/demos/halfmil/playground/site.json"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/_import.php",
+      "data": {
+        "resource": "url",
+        "url": "https://avjcodes.github.io/demos/halfmil/playground/_import.php"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php $_GET['k'] = 'local-build'; require '/wordpress/_import.php'; unlink('/wordpress/_import.php');"
+    }
+  ]
+}

@@ -1,0 +1,3571 @@
+{
+ "version": "0.4",
+ "title": "Halfmil: Windows VPS next to your broker",
+ "type": "page",
+ "page_settings": {
+  "hide_title": "yes"
+ },
+ "content": [
+  {
+   "id": "f2a74de",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "10",
+     "right": "20",
+     "bottom": "10",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=primary"
+    },
+    "css_classes": "hm-demobar",
+    "_title": "Demo bar"
+   },
+   "elements": [
+    {
+     "id": "52e6b43",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Demo site by AJ Valle. Halfmil is a made-up company, and every price and latency figure here is illustrative. <a href=\"https://avjcodes.github.io\">avjcodes.github.io</a></p>",
+      "__globals__": {
+       "typography_typography": "globals/typography?id=body",
+       "text_color": "globals/colors?id=ondarkm",
+       "link_color": "globals/colors?id=sigdark"
+      }
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "0c5c7fd",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_gap": {
+     "column": "24",
+     "row": "24",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "flex_align_items": "center",
+    "flex_justify_content": "space-between",
+    "padding": {
+     "unit": "px",
+     "top": "20",
+     "right": "32",
+     "bottom": "20",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "16",
+     "right": "20",
+     "bottom": "16",
+     "left": "20",
+     "isLinked": false
+    },
+    "border_border": "solid",
+    "border_width": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "1",
+     "left": "0",
+     "isLinked": false
+    },
+    "__globals__": {
+     "border_color": "globals/colors?id=rule"
+    },
+    "html_tag": "header",
+    "css_classes": "hm-header",
+    "_title": "Header"
+   },
+   "elements": [
+    {
+     "id": "269e0d3",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "halfmil<span class=\"hm-mark\">.5ms</span>",
+      "header_size": "div",
+      "__globals__": {
+       "typography_typography": "globals/typography?id=m",
+       "title_color": "globals/colors?id=primary"
+      },
+      "_css_classes": "hm-word"
+     },
+     "elements": []
+    },
+    {
+     "id": "6513270",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<nav class=\"hm-nav\" aria-label=\"Main\"><a href=\"#latency\">Latency</a><a href=\"#plans\">Plans</a><a href=\"#specs\">Specs</a><a href=\"#locations\">Locations</a><a href=\"#faq\">FAQ</a></nav>",
+      "__globals__": {
+       "typography_typography": "globals/typography?id=secondary",
+       "text_color": "globals/colors?id=primary"
+      },
+      "_css_classes": "hm-navw"
+     },
+     "elements": []
+    },
+    {
+     "id": "a6a3a45",
+     "elType": "widget",
+     "widgetType": "button",
+     "settings": {
+      "text": "Plans from $29",
+      "link": {
+       "url": "#plans",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "background_background": "classic",
+      "button_background_hover_background": "classic",
+      "border_radius": {
+       "unit": "px",
+       "top": "3",
+       "right": "3",
+       "bottom": "3",
+       "left": "3",
+       "isLinked": true
+      },
+      "text_padding": {
+       "unit": "px",
+       "top": "15",
+       "right": "23",
+       "bottom": "15",
+       "left": "23",
+       "isLinked": false
+      },
+      "border_border": "solid",
+      "border_width": {
+       "unit": "px",
+       "top": "1",
+       "right": "1",
+       "bottom": "1",
+       "left": "1",
+       "isLinked": true
+      },
+      "__globals__": {
+       "typography_typography": "globals/typography?id=btn",
+       "button_text_color": "globals/colors?id=primary",
+       "background_color": "globals/colors?id=paper",
+       "hover_color": "globals/colors?id=secondary",
+       "button_background_hover_color": "globals/colors?id=paper",
+       "border_color": "globals/colors?id=primary"
+      },
+      "_css_classes": "hm-headcta",
+      "hide_mobile": "hidden-mobile"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "a09f76b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "64",
+     "row": "64",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "56",
+     "right": "20",
+     "bottom": "56",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "_title": "Hero"
+   },
+   "elements": [
+    {
+     "id": "6f03675",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "32",
+       "row": "32",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "flex_align_items": "flex-end",
+      "flex_justify_content": "space-between",
+      "css_classes": "hm-herorow"
+     },
+     "elements": [
+      {
+       "id": "1600a35",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "width": {
+         "unit": "%",
+         "size": 60,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "css_classes": "hm-hero-copy"
+       },
+       "elements": [
+        {
+         "id": "9531985",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Windows VPS for MT4, MT5, cTrader and NinjaTrader</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=muted"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "0ed9047",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Put your EA in the same building as your broker.",
+          "header_size": "h1",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=xl",
+           "title_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-h1"
+         },
+         "elements": []
+        },
+        {
+         "id": "e8e25d9",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Halfmil runs Windows VPS inside the data centers where forex and futures brokers keep their trade servers: NY4, LD4, TY3 and three more. Pick your broker's location and see the round trip before you pay.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=bodyl",
+           "text_color": "globals/colors?id=text"
+          },
+          "_css_classes": "hm-lede",
+          "hide_mobile": "hidden-mobile"
+         },
+         "elements": []
+        },
+        {
+         "id": "81e74ef",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<div class=\"hm-mread\"><p class=\"hm-mread-l\">Halfmil NY4 to a broker in NY4</p><p class=\"hm-mread-n\">0.4<span class=\"hm-mread-ms\">ms</span><span class=\"hm-pill\">Same building</span></p></div>",
+          "hide_desktop": "hidden-desktop",
+          "hide_tablet": "hidden-tablet"
+         },
+         "elements": []
+        },
+        {
+         "id": "099950d",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px"
+          },
+          "flex_wrap": "wrap"
+         },
+         "elements": [
+          {
+           "id": "36f675c",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Check my broker's latency",
+            "link": {
+             "url": "#latency",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "background_background": "classic",
+            "button_background_hover_background": "classic",
+            "border_radius": {
+             "unit": "px",
+             "top": "3",
+             "right": "3",
+             "bottom": "3",
+             "left": "3",
+             "isLinked": true
+            },
+            "text_padding": {
+             "unit": "px",
+             "top": "16",
+             "right": "24",
+             "bottom": "16",
+             "left": "24",
+             "isLinked": false
+            },
+            "__globals__": {
+             "typography_typography": "globals/typography?id=btn",
+             "button_text_color": "globals/colors?id=panel",
+             "background_color": "globals/colors?id=secondary",
+             "button_background_hover_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "5d9dc9f",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "12",
+         "row": "12",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "width": {
+         "unit": "%",
+         "size": 36,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "css_classes": "hm-preview",
+        "html_tag": "a",
+        "link": {
+         "url": "#latency",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "hide_mobile": "hidden-mobile"
+       },
+       "elements": [
+        {
+         "id": "128b2f3",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Halfmil NY4 to a broker in NY4</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=muted"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d23f082",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "0.4<span class=\"hm-bigms\">ms</span>",
+          "header_size": "p",
+          "typography_typography": "custom",
+          "typography_font_family": "Archivo",
+          "typography_font_weight": "800",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 176,
+           "sizes": []
+          },
+          "typography_font_size_tablet": {
+           "unit": "px",
+           "size": 120,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": -7,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 0.85,
+           "sizes": []
+          },
+          "__globals__": {
+           "title_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-bigread"
+         },
+         "elements": []
+        },
+        {
+         "id": "892f902",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p><span class=\"hm-pill\">Same building</span></p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=secondary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "1818e81",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Round trip over a cross-connect, illustrative. Try your broker's location below.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=muted"
+          },
+          "_css_classes": "hm-preview-note"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "a170b33",
+     "elType": "container",
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 4,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_gaps": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "css_classes": "hm-facts"
+     },
+     "elements": [
+      {
+       "id": "3d9c172",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "6",
+         "row": "6",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": [
+        {
+         "id": "6b0d549",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Data centers</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=muted"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "11e20b8",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>6 trading hubs</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=data",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "6cad4a2",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "6",
+         "row": "6",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": [
+        {
+         "id": "1738f7d",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Operating system</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=muted"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "8d116ec",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Windows Server&nbsp;2022</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=data",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "90c192c",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "6",
+         "row": "6",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": [
+        {
+         "id": "0f21ddb",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Ready in</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=muted"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "d3ac94a",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>about 10 minutes</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=data",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "3926305",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "6",
+         "row": "6",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": [
+        {
+         "id": "1fb17c2",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Support</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=muted"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "f28c105",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>24/5, market hours</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=data",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "658cda1",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=primary"
+    },
+    "html_tag": "section",
+    "css_classes": "hm-latency",
+    "_element_id": "latency",
+    "_title": "Latency board"
+   },
+   "elements": [
+    {
+     "id": "93bd04c",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 62,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "css_classes": "hm-intro"
+     },
+     "elements": [
+      {
+       "id": "953f48f",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Round trip to your broker</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=label",
+         "text_color": "globals/colors?id=ondarkm"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "f29d0da",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Pick where your broker's server sits.",
+        "header_size": "h2",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=l",
+         "title_color": "globals/colors?id=ondark"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "0fd630f",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Most brokers list their trade server location in their help pages, or support will tell you. Choose it here and every Halfmil site re-sorts by round trip.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=bodyl",
+         "text_color": "globals/colors?id=ondarkm"
+        },
+        "hide_mobile": "hidden-mobile"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "95e60af",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class=\"hmb\" data-hmb>\n  <fieldset class=\"hmb-pick\">\n    <legend class=\"hmb-legend\">Your broker's data center</legend>\n    <div class=\"hmb-opts\">\n      <label><input type=\"radio\" name=\"hmb-broker\" value=\"NY4\" checked><span><b>NY4</b> New York</span></label>\n      <label><input type=\"radio\" name=\"hmb-broker\" value=\"LD4\"><span><b>LD4</b> London</span></label>\n      <label><input type=\"radio\" name=\"hmb-broker\" value=\"FR2\"><span><b>FR2</b> Frankfurt</span></label>\n      <label><input type=\"radio\" name=\"hmb-broker\" value=\"AUR\"><span><b>AUR</b> Chicago</span></label>\n      <label><input type=\"radio\" name=\"hmb-broker\" value=\"TY3\"><span><b>TY3</b> Tokyo</span></label>\n      <label><input type=\"radio\" name=\"hmb-broker\" value=\"SG1\"><span><b>SG1</b> Singapore</span></label>\n    </div>\n  </fieldset>\n  <div class=\"hmb-panel\">\n    <div class=\"hmb-read\" aria-live=\"polite\">\n      <span class=\"hmb-dot\" aria-hidden=\"true\"></span>\n      <span class=\"hmb-ms\"><b data-hmb-best>0.4</b><i>ms</i></span>\n      <span class=\"hmb-from\">round trip from Halfmil <b data-hmb-site>NY4</b> <span class=\"hmb-note\" data-hmb-note>same building</span></span>\n    </div>\n    <ol class=\"hmb-rows\" data-hmb-rows aria-label=\"Round trip from each Halfmil site\"></ol>\n    <p class=\"hmb-foot\">Typical round trip, illustrative. Same-building figures assume a cross-connect inside the facility. Bars use a log scale.</p>\n  </div>\n</div>\n<style>\n.hmb{display:grid;grid-template-columns:1fr;gap:20px;align-items:start;color:#E9EBE6}\n.hmb-pick{border:0;margin:0;padding:0;min-width:0}\n.hmb-legend{font:500 13px/1.4 \"JetBrains Mono\",ui-monospace,monospace;letter-spacing:.2px;color:#9AA3AD;margin:0 0 16px;padding:0}\n.hmb-opts{display:flex;flex-direction:row;gap:8px}\n.hmb-opts label{display:block;cursor:pointer;flex:1 1 0;min-width:0}\n.hmb-opts input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}\n.hmb-opts span{display:flex;align-items:baseline;gap:12px;min-height:48px;box-sizing:border-box;padding:13px 16px;border:1px solid #2C333C;border-radius:8px;background:#12171D;font:400 16px/1.3 Archivo,system-ui,sans-serif;color:#E9EBE6;transition:background-color .14s ease,border-color .14s ease}\n.hmb-opts b{font:500 14px/1.3 \"JetBrains Mono\",ui-monospace,monospace;color:#9AA3AD;min-width:34px;transition:color .14s ease}\n.hmb-opts label:hover span{border-color:#5E6670}\n.hmb-opts input:checked+span{background:#E9EBE6;border-color:#E9EBE6;color:#0D1014}\n.hmb-opts input:checked+span b{color:#C2330E}\n.hmb-opts input:focus-visible+span{outline:2px solid #FF6A3D;outline-offset:3px}\n.hmb-panel{background:#1A1F26;border-radius:8px;padding:28px 28px 20px;min-width:0}\n.hmb-read{display:grid;grid-template-columns:auto auto 1fr;align-items:center;column-gap:14px;padding-bottom:24px;border-bottom:1px solid #2C333C}\n.hmb-dot{width:12px;height:12px;border-radius:999px;background:#FF6A3D;position:relative}\n.hmb-dot::after{content:\"\";position:absolute;inset:0;border-radius:inherit;border:2px solid #FF6A3D;animation:hmb-ping 1.4s ease-out infinite}\n@keyframes hmb-ping{from{transform:scale(1);opacity:.9}to{transform:scale(2.8);opacity:0}}\n.hmb-ms{font:800 88px/.9 Archivo,system-ui,sans-serif;letter-spacing:-3px;color:#FFFFFF;font-variant-numeric:tabular-nums;white-space:nowrap}\n.hmb-ms i{font-style:normal;font:500 18px/1 \"JetBrains Mono\",ui-monospace,monospace;letter-spacing:0;color:#9AA3AD;margin-left:6px}\n.hmb-from{font:400 16px/1.4 Archivo,system-ui,sans-serif;color:#9AA3AD}\n.hmb-from b{font-weight:600;color:#E9EBE6}\n.hmb-note{display:inline-block;margin-left:8px;border:1px solid #FF6A3D;border-radius:999px;padding:4px 10px;font:500 13px/1 \"JetBrains Mono\",ui-monospace,monospace;letter-spacing:.8px;text-transform:uppercase;color:#FF6A3D;vertical-align:2px}\n.hmb-rows{list-style:none;margin:0;padding:8px 0 0;position:relative}\n.hmb-row{display:grid;grid-template-columns:140px 1fr 76px;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid #262C34;will-change:transform}\n.hmb-row:last-child{border-bottom:0}\n.hmb-site{display:flex;flex-direction:column;gap:2px;min-width:0}\n.hmb-site b{font:500 14px/1.2 \"JetBrains Mono\",ui-monospace,monospace;color:#E9EBE6}\n.hmb-site span{font:400 14px/1.2 Archivo,system-ui,sans-serif;color:#9AA3AD;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.hmb-bar{height:6px;background:#262C34;border-radius:999px;overflow:hidden}\n.hmb-bar i{display:block;height:100%;width:100%;background:#5E6670;border-radius:inherit;transform-origin:left center;transition:transform .42s cubic-bezier(.2,.7,.2,1),background-color .2s ease}\n.hmb-val{font:500 15px/1 \"JetBrains Mono\",ui-monospace,monospace;text-align:right;color:#E9EBE6;font-variant-numeric:tabular-nums;white-space:nowrap}\n.hmb-val small{font-size:12px;color:#9AA3AD;margin-left:3px}\n.hmb-row.is-best .hmb-bar i{background:#FF6A3D}\n.hmb-row.is-best .hmb-site b,.hmb-row.is-best .hmb-val{color:#FF6A3D}\n.hmb-foot{font:400 13px/1.5 Archivo,system-ui,sans-serif;color:#9AA3AD;margin:16px 0 0}\n@media (max-width:1024px){.hmb-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}\n@media (max-width:767px){.hmb-opts span{flex-direction:column;align-items:flex-start;gap:2px;padding:9px 10px;min-height:56px;font-size:12px;color:#9AA3AD}.hmb-opts input:checked+span{color:#0D1014}.hmb-opts b{font-size:15px;color:#E9EBE6}.hmb-legend{margin-bottom:10px}}\n@media (max-width:480px){.hmb-panel{padding:20px 16px 16px}.hmb-ms{font-size:56px}.hmb-read{grid-template-columns:auto 1fr;row-gap:10px}.hmb-from{grid-column:1/-1}.hmb-row{grid-template-columns:96px 1fr 64px;gap:12px}}\n@media (prefers-reduced-motion:reduce){.hmb-dot::after{animation:none;display:none}.hmb-bar i,.hmb-opts span,.hmb-opts b{transition:none}.hmb-row{transition:none!important}}\n</style>\n<script>\n(function(){\n  var root=document.querySelector('[data-hmb]'); if(!root) return;\n  var SITES={NY4:'New York',LD4:'London',FR2:'Frankfurt',AUR:'Chicago',TY3:'Tokyo',SG1:'Singapore'};\n  var SAME={NY4:0.4,LD4:0.5,FR2:0.5,AUR:0.6,TY3:0.5,SG1:0.4};\n  var PAIR={'NY4|AUR':14,'NY4|LD4':68,'NY4|FR2':80,'NY4|TY3':155,'NY4|SG1':230,\n            'LD4|FR2':9,'LD4|AUR':80,'LD4|TY3':215,'LD4|SG1':165,\n            'FR2|AUR':92,'FR2|TY3':225,'FR2|SG1':155,\n            'AUR|TY3':140,'AUR|SG1':215,'TY3|SG1':70};\n  function rtt(a,b){return a===b?SAME[a]:(PAIR[a+'|'+b]||PAIR[b+'|'+a]);}\n  function fmt(ms){return ms<10?ms.toFixed(1):String(Math.round(ms));}\n  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;\n  var list=root.querySelector('[data-hmb-rows]'), rows={};\n  Object.keys(SITES).forEach(function(k){\n    var li=document.createElement('li'); li.className='hmb-row';\n    li.innerHTML='<span class=\"hmb-site\"><b>'+k+'</b><span>'+SITES[k]+'</span></span>'+\n      '<span class=\"hmb-bar\" aria-hidden=\"true\"><i></i></span><span class=\"hmb-val\"></span>';\n    rows[k]=li; list.appendChild(li);\n  });\n  var max=Math.log10(251);\n  function render(broker){\n    var order=Object.keys(SITES).map(function(k){return {k:k,ms:rtt(broker,k)};})\n      .sort(function(a,b){return a.ms-b.ms;});\n    var first={}; Object.keys(rows).forEach(function(k){first[k]=rows[k].getBoundingClientRect().top;});\n    order.forEach(function(o,i){\n      var li=rows[o.k]; list.appendChild(li);\n      li.classList.toggle('is-best',i===0);\n      li.querySelector('.hmb-val').innerHTML=fmt(o.ms)+'<small>ms</small>';\n      li.setAttribute('aria-label',o.k+' '+SITES[o.k]+', '+fmt(o.ms)+' milliseconds');\n      var scale=Math.max(0.03,Math.log10(o.ms+1)/max);\n      var bar=li.querySelector('.hmb-bar i');\n      bar.style.transitionDelay=reduce?'0ms':(i*40)+'ms';\n      bar.style.transform='scaleX('+scale.toFixed(3)+')';\n    });\n    if(!reduce){\n      order.forEach(function(o,i){\n        var li=rows[o.k], dy=first[o.k]-li.getBoundingClientRect().top;\n        if(!dy) return;\n        li.style.transition='none'; li.style.transform='translateY('+dy+'px)';\n        requestAnimationFrame(function(){requestAnimationFrame(function(){\n          li.style.transition='transform .42s cubic-bezier(.2,.7,.2,1) '+(i*40)+'ms';\n          li.style.transform='';\n        });});\n      });\n    }\n    var best=order[0];\n    root.querySelector('[data-hmb-best]').textContent=fmt(best.ms);\n    root.querySelector('[data-hmb-site]').textContent=best.k;\n    root.querySelector('[data-hmb-note]').textContent=best.ms<1?'same building':'the nearest site';\n  }\n  root.addEventListener('change',function(e){if(e.target.name==='hmb-broker') render(e.target.value);});\n  var checked=root.querySelector('input[name=\"hmb-broker\"]:checked');\n  render(checked?checked.value:'NY4');\n})();\n</script>\n",
+      "_css_classes": "hm-board-wrap"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "0f4205b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "48",
+     "row": "48",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "_element_id": "plans",
+    "_title": "Plans"
+   },
+   "elements": [
+    {
+     "id": "3898d19",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 62,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "css_classes": "hm-intro"
+     },
+     "elements": [
+      {
+       "id": "0cb1e29",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Priced by how many terminals you run.",
+        "header_size": "h2",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=l",
+         "title_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "f9ebdac",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Every plan: Windows Server 2022, MT4 and MT5 preinstalled, any location, monthly billing, cancel any time.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=bodyl",
+         "text_color": "globals/colors?id=text"
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "18f135d",
+     "elType": "container",
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 3,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_gaps": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "css_classes": "hm-plans",
+      "grid_align_items": "stretch"
+     },
+     "elements": [
+      {
+       "id": "24ede6a",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "28",
+         "row": "28",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "28",
+         "bottom": "32",
+         "left": "28",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "__globals__": {
+         "background_color": "globals/colors?id=panel",
+         "border_color": "globals/colors?id=rule"
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "css_classes": "hm-plan"
+       },
+       "elements": [
+        {
+         "id": "2217bea",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "0becd7b",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Starter",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=m",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "8e81973",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><span class=\"hm-price\">$29</span><span class=\"hm-per\">/month</span></p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=price",
+             "text_color": "globals/colors?id=primary"
+            },
+            "_css_classes": "hm-pricewrap"
+           },
+           "elements": []
+          },
+          {
+           "id": "dbc496c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>For one EA on one account.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "4a23d59",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Up to 2&nbsp;terminals<br>2&nbsp;vCPU, 4&nbsp;GB&nbsp;RAM</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=data",
+           "text_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-keyspec"
+         },
+         "elements": []
+        },
+        {
+         "id": "6b4cb24",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Choose Starter",
+          "link": {
+           "url": "mailto:desk@example.com?subject=Halfmil%20Starter",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "background_background": "classic",
+          "button_background_hover_background": "classic",
+          "border_radius": {
+           "unit": "px",
+           "top": "3",
+           "right": "3",
+           "bottom": "3",
+           "left": "3",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "15",
+           "right": "23",
+           "bottom": "15",
+           "left": "23",
+           "isLinked": false
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "__globals__": {
+           "typography_typography": "globals/typography?id=btn",
+           "button_text_color": "globals/colors?id=primary",
+           "background_color": "globals/colors?id=paper",
+           "hover_color": "globals/colors?id=secondary",
+           "button_background_hover_color": "globals/colors?id=paper",
+           "border_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "ae97ba9",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "28",
+         "row": "28",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "28",
+         "bottom": "32",
+         "left": "28",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "__globals__": {
+         "background_color": "globals/colors?id=primary"
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "css_classes": "hm-plan hm-plan--dark"
+       },
+       "elements": [
+        {
+         "id": "4ef8aa3",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "8a6a63e",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Desk",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=m",
+             "title_color": "globals/colors?id=ondark"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "1e27a1c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><span class=\"hm-price\">$49</span><span class=\"hm-per\">/month</span></p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=price",
+             "text_color": "globals/colors?id=ondark"
+            },
+            "_css_classes": "hm-pricewrap"
+           },
+           "elements": []
+          },
+          {
+           "id": "9227665",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>For a few strategies running side by side.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=ondarkm"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "8f6d055",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Up to 6&nbsp;terminals<br>4&nbsp;vCPU, 8&nbsp;GB&nbsp;RAM</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=data",
+           "text_color": "globals/colors?id=ondark"
+          },
+          "_css_classes": "hm-keyspec"
+         },
+         "elements": []
+        },
+        {
+         "id": "d0eda82",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Choose Desk",
+          "link": {
+           "url": "mailto:desk@example.com?subject=Halfmil%20Desk",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "background_background": "classic",
+          "button_background_hover_background": "classic",
+          "border_radius": {
+           "unit": "px",
+           "top": "3",
+           "right": "3",
+           "bottom": "3",
+           "left": "3",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "16",
+           "right": "24",
+           "bottom": "16",
+           "left": "24",
+           "isLinked": false
+          },
+          "__globals__": {
+           "typography_typography": "globals/typography?id=btn",
+           "button_text_color": "globals/colors?id=primary",
+           "background_color": "globals/colors?id=sigdark",
+           "button_background_hover_color": "globals/colors?id=panel"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "5f55720",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "28",
+         "row": "28",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "32",
+         "right": "28",
+         "bottom": "32",
+         "left": "28",
+         "isLinked": false
+        },
+        "background_background": "classic",
+        "__globals__": {
+         "background_color": "globals/colors?id=panel",
+         "border_color": "globals/colors?id=rule"
+        },
+        "border_radius": {
+         "unit": "px",
+         "top": "14",
+         "right": "14",
+         "bottom": "14",
+         "left": "14",
+         "isLinked": true
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "1",
+         "bottom": "1",
+         "left": "1",
+         "isLinked": true
+        },
+        "css_classes": "hm-plan"
+       },
+       "elements": [
+        {
+         "id": "923a736",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "12",
+           "row": "12",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "2e44158",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Prop",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=m",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "1a61dbe",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p><span class=\"hm-price\">$89</span><span class=\"hm-per\">/month</span></p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=price",
+             "text_color": "globals/colors?id=primary"
+            },
+            "_css_classes": "hm-pricewrap"
+           },
+           "elements": []
+          },
+          {
+           "id": "94e3bf9",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>For prop challenges and many accounts.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "a38fd54",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Unlimited terminals<br>8&nbsp;vCPU, 16&nbsp;GB&nbsp;RAM</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=data",
+           "text_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-keyspec"
+         },
+         "elements": []
+        },
+        {
+         "id": "301850c",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Choose Prop",
+          "link": {
+           "url": "mailto:desk@example.com?subject=Halfmil%20Prop",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "background_background": "classic",
+          "button_background_hover_background": "classic",
+          "border_radius": {
+           "unit": "px",
+           "top": "3",
+           "right": "3",
+           "bottom": "3",
+           "left": "3",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "15",
+           "right": "23",
+           "bottom": "15",
+           "left": "23",
+           "isLinked": false
+          },
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "__globals__": {
+           "typography_typography": "globals/typography?id=btn",
+           "button_text_color": "globals/colors?id=primary",
+           "background_color": "globals/colors?id=paper",
+           "hover_color": "globals/colors?id=secondary",
+           "button_background_hover_color": "globals/colors?id=paper",
+           "border_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "907a70c",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "20",
+       "row": "20",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "css_classes": "hm-compare-block"
+     },
+     "elements": [
+      {
+       "id": "8c38fb2",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Compare every spec",
+        "header_size": "h3",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=m",
+         "title_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "b64ce42",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Swipe the table sideways to see every plan.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=label",
+         "text_color": "globals/colors?id=muted"
+        },
+        "hide_desktop": "hidden-desktop",
+        "hide_tablet": "hidden-tablet"
+       },
+       "elements": []
+      },
+      {
+       "id": "1012f03",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<div class=\"hm-compare-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Plan comparison table\">\n<table class=\"hm-compare\"><thead><tr><th scope=\"col\">Spec</th><th scope=\"col\">Starter</th><th scope=\"col\">Desk</th><th scope=\"col\">Prop</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">vCPU</th><td>2</td><td>4</td><td>8</td></tr>\n<tr><th scope=\"row\">RAM</th><td>4 GB</td><td>8 GB</td><td>16 GB</td></tr>\n<tr><th scope=\"row\">NVMe storage</th><td>60 GB</td><td>120 GB</td><td>240 GB</td></tr>\n<tr><th scope=\"row\">MT4 / MT5 terminals</th><td>2</td><td>6</td><td>Unlimited</td></tr>\n<tr><th scope=\"row\">Daily snapshots</th><td>No</td><td>Yes, 7 kept</td><td>Yes, 14 kept</td></tr>\n<tr><th scope=\"row\">Dedicated IPv4</th><td>No</td><td>Add $3</td><td>Included</td></tr>\n<tr><th scope=\"row\">Free location moves</th><td>1 a month</td><td>1 a month</td><td>Any time</td></tr>\n<tr><th scope=\"row\">Price</th><td>$29/mo</td><td>$49/mo</td><td>$89/mo</td></tr>\n</tbody></table></div>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=data"
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "4cdd205",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hm-specs hm-2col",
+    "_element_id": "specs",
+    "flex_direction_mobile": "column",
+    "_title": "What you get"
+   },
+   "elements": [
+    {
+     "id": "7f15052",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 34,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "css_classes": "hm-sticky"
+     },
+     "elements": [
+      {
+       "id": "34b9b5d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "css_classes": "hm-intro"
+       },
+       "elements": [
+        {
+         "id": "9e7769b",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Set up for trading, not for websites.",
+          "header_size": "h2",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=l",
+           "title_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "930d6ea",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 60,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "border_border": "solid",
+      "border_width": {
+       "unit": "px",
+       "top": "1",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "__globals__": {
+       "border_color": "globals/colors?id=primary"
+      }
+     },
+     "elements": [
+      {
+       "id": "6d76b07",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "0",
+         "bottom": "24",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=rule"
+        },
+        "css_classes": "hm-specrow",
+        "flex_gap_mobile": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px"
+        }
+       },
+       "elements": [
+        {
+         "id": "ae2eb15",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Restart watch</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "881ed16",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>If a terminal closes or freezes, it restarts within a minute and you get an email.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7731af1",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "0",
+         "bottom": "24",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=rule"
+        },
+        "css_classes": "hm-specrow",
+        "flex_gap_mobile": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px"
+        }
+       },
+       "elements": [
+        {
+         "id": "c6f8771",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Update window</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "506bf2e",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Windows updates install on Saturday morning only, never while markets are open.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7403e43",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "0",
+         "bottom": "24",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=rule"
+        },
+        "css_classes": "hm-specrow",
+        "flex_gap_mobile": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px"
+        }
+       },
+       "elements": [
+        {
+         "id": "95e761d",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Snapshots</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "ec66a78",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Daily snapshots on Desk and Prop. Roll back a broken EA install in two clicks.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "3f98e27",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "0",
+         "bottom": "24",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=rule"
+        },
+        "css_classes": "hm-specrow",
+        "flex_gap_mobile": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px"
+        }
+       },
+       "elements": [
+        {
+         "id": "5c90a95",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Remote desktop</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "4cbd87a",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Connect from Windows, Mac, iPhone or Android with any RDP app.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "b2f14c9",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "0",
+         "bottom": "24",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=rule"
+        },
+        "css_classes": "hm-specrow",
+        "flex_gap_mobile": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px"
+        }
+       },
+       "elements": [
+        {
+         "id": "cb5c742",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>DDoS filtering</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "2e05319",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Filtered at the network edge on every plan, at no extra cost.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "14f4733",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "column",
+        "flex_gap": {
+         "column": "24",
+         "row": "24",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "24",
+         "right": "0",
+         "bottom": "24",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=rule"
+        },
+        "css_classes": "hm-specrow",
+        "flex_gap_mobile": {
+         "column": "8",
+         "row": "8",
+         "isLinked": true,
+         "unit": "px"
+        }
+       },
+       "elements": [
+        {
+         "id": "c7a2ea2",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Setup</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=label",
+           "text_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "3e7d1bf",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Your VPS is ready about ten minutes after payment, with the platforms already installed.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "119a72d",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "40",
+     "row": "40",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "_element_id": "locations",
+    "_title": "Locations"
+   },
+   "elements": [
+    {
+     "id": "7ebff20",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "16",
+       "row": "16",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 62,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "css_classes": "hm-intro"
+     },
+     "elements": [
+      {
+       "id": "8673472",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Six sites, all inside trading data centers.",
+        "header_size": "h2",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=l",
+         "title_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "74c9df6",
+     "elType": "container",
+     "settings": {
+      "container_type": "grid",
+      "content_width": "full",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 3,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 2,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_gaps": {
+       "column": "32",
+       "row": "32",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "grid_align_items": "start"
+     },
+     "elements": [
+      {
+       "id": "9be4bcf",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "8",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        },
+        "css_classes": "hm-loccell"
+       },
+       "elements": [
+        {
+         "id": "e00902c",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>NY4</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=price",
+           "text_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-loc-code"
+         },
+         "elements": []
+        },
+        {
+         "id": "72e6cc3",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "4",
+           "row": "4",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "57ee05c",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Secaucus, New Jersey",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=secondary",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "babced2",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Equinix NY4</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=data",
+             "text_color": "globals/colors?id=muted"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "49b64a0",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>The main US hub for FX pricing and broker servers.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          },
+          "_css_classes": "hm-loc-note"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "2a3af4d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "8",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        },
+        "css_classes": "hm-loccell"
+       },
+       "elements": [
+        {
+         "id": "faecbd3",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>LD4</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=price",
+           "text_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-loc-code"
+         },
+         "elements": []
+        },
+        {
+         "id": "830e07b",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "4",
+           "row": "4",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "12bd4ac",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Slough, UK",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=secondary",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "1e398f1",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Equinix LD4</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=data",
+             "text_color": "globals/colors?id=muted"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "6b0a18e",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Where most European FX pricing and many broker servers live.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          },
+          "_css_classes": "hm-loc-note"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "6bf46c6",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "8",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        },
+        "css_classes": "hm-loccell"
+       },
+       "elements": [
+        {
+         "id": "c1d3fcf",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>FR2</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=price",
+           "text_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-loc-code"
+         },
+         "elements": []
+        },
+        {
+         "id": "eeeacbe",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "4",
+           "row": "4",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "5790f82",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Frankfurt, Germany",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=secondary",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "26e8755",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Equinix FR2</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=data",
+             "text_color": "globals/colors?id=muted"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "7d2caf8",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>A key hub for EU brokers and exchanges.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          },
+          "_css_classes": "hm-loc-note"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "8ede0d7",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "8",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        },
+        "css_classes": "hm-loccell"
+       },
+       "elements": [
+        {
+         "id": "0a097c9",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>AUR</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=price",
+           "text_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-loc-code"
+         },
+         "elements": []
+        },
+        {
+         "id": "13deef8",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "4",
+           "row": "4",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "f646e1f",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Aurora, Illinois",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=secondary",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "ab1031d",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>CyrusOne Aurora</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=data",
+             "text_color": "globals/colors?id=muted"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "c3baea9",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Next to the CME Globex matching engine, for futures.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          },
+          "_css_classes": "hm-loc-note"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "5712424",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "8",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        },
+        "css_classes": "hm-loccell"
+       },
+       "elements": [
+        {
+         "id": "92b1d3f",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>TY3</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=price",
+           "text_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-loc-code"
+         },
+         "elements": []
+        },
+        {
+         "id": "d17f9ac",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "4",
+           "row": "4",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "ca02135",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Tokyo, Japan",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=secondary",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "e01f505",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Equinix TY3</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=data",
+             "text_color": "globals/colors?id=muted"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "5051c1c",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>A main hub for Asian FX pricing.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          },
+          "_css_classes": "hm-loc-note"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "cc011cd",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "14",
+         "row": "14",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "padding": {
+         "unit": "px",
+         "top": "20",
+         "right": "0",
+         "bottom": "8",
+         "left": "0",
+         "isLinked": false
+        },
+        "border_border": "solid",
+        "border_width": {
+         "unit": "px",
+         "top": "1",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "__globals__": {
+         "border_color": "globals/colors?id=primary"
+        },
+        "css_classes": "hm-loccell"
+       },
+       "elements": [
+        {
+         "id": "b1fee08",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>SG1</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=price",
+           "text_color": "globals/colors?id=primary"
+          },
+          "_css_classes": "hm-loc-code"
+         },
+         "elements": []
+        },
+        {
+         "id": "7f26144",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+           "column": "4",
+           "row": "4",
+           "isLinked": true,
+           "unit": "px"
+          }
+         },
+         "elements": [
+          {
+           "id": "59a54a7",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Singapore",
+            "header_size": "h3",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=secondary",
+             "title_color": "globals/colors?id=primary"
+            }
+           },
+           "elements": []
+          },
+          {
+           "id": "98289fc",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Equinix SG1</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=data",
+             "text_color": "globals/colors?id=muted"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "9474031",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Southeast Asia's main trading hub.</p>",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=body",
+           "text_color": "globals/colors?id=text"
+          },
+          "_css_classes": "hm-loc-note"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "58d5563",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "64",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hm-2col",
+    "_element_id": "faq",
+    "flex_direction_mobile": "column",
+    "_title": "FAQ"
+   },
+   "elements": [
+    {
+     "id": "f1d69ed",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 34,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "17f5e83",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "column": "16",
+         "row": "16",
+         "isLinked": true,
+         "unit": "px"
+        },
+        "width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "css_classes": "hm-intro"
+       },
+       "elements": [
+        {
+         "id": "d70820f",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Questions traders ask first.",
+          "header_size": "h2",
+          "__globals__": {
+           "typography_typography": "globals/typography?id=l",
+           "title_color": "globals/colors?id=primary"
+          }
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "ab2cd31",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 60,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "e315128",
+       "elType": "widget",
+       "widgetType": "nested-accordion",
+       "settings": {
+        "items": [
+         {
+          "item_title": "Which trading platforms can I run?",
+          "_id": "ae658f3"
+         },
+         {
+          "item_title": "How do I find out where my broker's server is?",
+          "_id": "d269a9a"
+         },
+         {
+          "item_title": "Can I change location later?",
+          "_id": "7215837"
+         },
+         {
+          "item_title": "What happens if a server fails?",
+          "_id": "48db40a"
+         },
+         {
+          "item_title": "Can I use it for anything other than trading?",
+          "_id": "b774eb5"
+         },
+         {
+          "item_title": "How do I pay?",
+          "_id": "62c33a4"
+         }
+        ],
+        "faq_schema": "yes",
+        "_css_classes": "hm-faq"
+       },
+       "elements": [
+        {
+         "id": "795e822",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "451abd8",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>MetaTrader 4 and 5 come preinstalled. cTrader, NinjaTrader 8, TradingView Desktop and most other Windows trading software install normally.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "aa05e11",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "b271594",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Look for the trade server location in your broker's help pages, or ask their support. If you can't find it, send us the broker and server name and we'll look it up before you buy.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "0f88080",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "10a3d6b",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Yes. We move your VPS to another Halfmil site free once a month (any time on Prop). Your files and settings come with it.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "b394fb3",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "bb2d420",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Your VPS restarts on another machine in the same data center, usually within a few minutes, and your terminals start back up on their own.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "a5aa3c8",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "4f426dc",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>It's a full Windows Server, so yes. The plans are sized for trading terminals, though, not for websites or game servers.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "fe3b890",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "padding": {
+           "unit": "px",
+           "top": "8",
+           "right": "0",
+           "bottom": "24",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": [
+          {
+           "id": "93f448b",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Card or PayPal, billed monthly. Cancel from your dashboard any time.</p>",
+            "__globals__": {
+             "typography_typography": "globals/typography?id=body",
+             "text_color": "globals/colors?id=text"
+            }
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ]
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "9c65393",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "padding": {
+     "unit": "px",
+     "top": "32",
+     "right": "32",
+     "bottom": "96",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "24",
+     "right": "20",
+     "bottom": "64",
+     "left": "20",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hm-final hm-2col",
+    "flex_direction_mobile": "column",
+    "_title": "Final call to action"
+   },
+   "elements": [
+    {
+     "id": "f0ce583",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 50,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "05c6af0",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Not sure where your broker is? Ask the desk.",
+        "header_size": "h2",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=l",
+         "title_color": "globals/colors?id=primary"
+        },
+        "_css_classes": "hm-final-h"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "2b0537e",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "24",
+       "row": "24",
+       "isLinked": true,
+       "unit": "px"
+      },
+      "width": {
+       "unit": "%",
+       "size": 44,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      }
+     },
+     "elements": [
+      {
+       "id": "7631a99",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Send your broker and server name. We reply with the location and the round trip from each Halfmil site, usually within an hour while markets are open.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=bodyl",
+         "text_color": "globals/colors?id=text"
+        },
+        "_css_classes": "hm-final-p"
+       },
+       "elements": []
+      },
+      {
+       "id": "5affb22",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Email the desk",
+        "link": {
+         "url": "mailto:desk@example.com",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "background_background": "classic",
+        "button_background_hover_background": "classic",
+        "border_radius": {
+         "unit": "px",
+         "top": "3",
+         "right": "3",
+         "bottom": "3",
+         "left": "3",
+         "isLinked": true
+        },
+        "text_padding": {
+         "unit": "px",
+         "top": "16",
+         "right": "24",
+         "bottom": "16",
+         "left": "24",
+         "isLinked": false
+        },
+        "__globals__": {
+         "typography_typography": "globals/typography?id=btn",
+         "button_text_color": "globals/colors?id=panel",
+         "background_color": "globals/colors?id=secondary",
+         "button_background_hover_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "c4aaeac",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1200,
+     "sizes": []
+    },
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "column": "32",
+     "row": "32",
+     "isLinked": true,
+     "unit": "px"
+    },
+    "flex_justify_content": "space-between",
+    "padding": {
+     "unit": "px",
+     "top": "48",
+     "right": "32",
+     "bottom": "48",
+     "left": "32",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "40",
+     "right": "20",
+     "bottom": "40",
+     "left": "20",
+     "isLinked": false
+    },
+    "border_border": "solid",
+    "border_width": {
+     "unit": "px",
+     "top": "1",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": false
+    },
+    "__globals__": {
+     "border_color": "globals/colors?id=rule"
+    },
+    "html_tag": "footer",
+    "css_classes": "hm-2col hm-footer",
+    "_title": "Footer"
+   },
+   "elements": [
+    {
+     "id": "0f17a30",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+       "column": "8",
+       "row": "8",
+       "isLinked": true,
+       "unit": "px"
+      }
+     },
+     "elements": [
+      {
+       "id": "1df9fd7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "halfmil<span class=\"hm-mark\">.5ms</span>",
+        "header_size": "div",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=m",
+         "title_color": "globals/colors?id=primary"
+        },
+        "_css_classes": "hm-word"
+       },
+       "elements": []
+      },
+      {
+       "id": "7e62aa0",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Windows VPS next to your broker.</p>",
+        "__globals__": {
+         "typography_typography": "globals/typography?id=body",
+         "text_color": "globals/colors?id=muted"
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "37dc76f",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Demo site designed and built in WordPress and Elementor by AJ Valle, <a href=\"https://avjcodes.github.io\">avjcodes.github.io</a>. Halfmil is fictional; prices and latency figures are illustrative.</p>",
+      "__globals__": {
+       "typography_typography": "globals/typography?id=body",
+       "text_color": "globals/colors?id=muted"
+      },
+      "_css_classes": "hm-credit"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ]
+}
