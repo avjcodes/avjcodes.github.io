@@ -63,7 +63,7 @@
       "path": "/wordpress/_import.php",
       "data": {
         "resource": "url",
-        "url": "https://avjcodes.github.io/demos/steepstreet/playground/_import.php"
+        "url": "https://avjcodes.github.io/demos/steepstreet/playground/import.php"
       }
     },
     {
