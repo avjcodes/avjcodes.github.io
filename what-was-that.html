@@ -12,23 +12,24 @@
 <meta property="og:image" content="https://avjcodes.github.io/assets/apps/og-wwt.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/apps/wwt-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/chrome.css">
 <link rel="stylesheet" href="assets/apps/app.css">
 <style>
 /* the recording strip: both sides of the call, a playhead that follows the scroll, and the four stamps */
-.rec{position:sticky;top:0;z-index:6;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:20px;height:68px;margin:0 calc(-1 * var(--gutter));padding:0 var(--gutter);background:var(--room);border-bottom:1px solid var(--rule)}
+.rec{position:sticky;top:0;z-index:6;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:20px;height:68px;margin:0 calc(-1 * var(--gutter));padding:0 var(--gutter);background:rgba(9,18,38,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
 .rec .live{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
-.rec .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lamp);box-shadow:0 0 0 3px rgba(233,173,90,.2)}
+.rec .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lamp);box-shadow:0 0 0 3px rgba(255,154,60,.2)}
 .rec .clock{min-width:3.4em;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.02em}
 .wave{position:relative;height:40px}
 .wave svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.wave .me{fill:rgba(233,173,90,.32)}.wave .them{fill:rgba(239,235,225,.2)}
-.wave .lit .me{fill:var(--lamp)}.wave .lit .them{fill:#d9d3c5}
-.st{position:absolute;top:-8px;bottom:-8px;left:calc(var(--at) * 100%);width:2px;margin-left:-1px;background:rgba(239,235,225,.22)}
+.wave .me{fill:rgba(255,154,60,.34)}.wave .them{fill:rgba(220,232,250,.2)}
+.wave .lit .me{fill:var(--lamp)}.wave .lit .them{fill:#d3dbe8}
+.st{position:absolute;top:-8px;bottom:-8px;left:calc(var(--at) * 100%);width:2px;margin-left:-1px;background:rgba(220,232,250,.24)}
 .st.on{background:var(--lamp)}
-.ph{position:absolute;top:-12px;bottom:-12px;left:0;width:2px;margin-left:-1px;background:var(--paper);box-shadow:0 0 10px rgba(239,235,225,.6);will-change:transform}
-.ph::before{content:"";position:absolute;top:0;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--paper)}
+.ph{position:absolute;top:-12px;bottom:-12px;left:0;width:2px;margin-left:-1px;background:var(--text);box-shadow:0 0 10px rgba(220,232,250,.6);will-change:transform}
+.ph::before{content:"";position:absolute;top:0;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--text)}
 .rec .who{display:flex;flex-direction:column;font-size:12.5px;line-height:1.35;font-weight:700;letter-spacing:.06em}
-.rec .who b{color:var(--lamp)}.rec .who i{font-style:normal;color:#d9d3c5}
+.rec .who b{color:var(--lamp)}.rec .who i{font-style:normal;color:#d3dbe8}
 .mk{display:block;height:0}
 @media (min-width:861px){
   .wwt .sheet{top:calc(68px + 4vh)}
@@ -44,11 +45,15 @@
 </head>
 <body class="wwt">
 <a class="skip" href="#main">Skip to content</a>
-<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+<div class="sky" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
+<div class="strip">
+  <div class="grp"><span>San Francisco</span><span class="cells" id="sfclock" data-n="8" aria-hidden="true"></span></div>
+  <span class="keys"><b>●</b> Open for client work</span>
+</div>
 
 <header class="top">
   <a class="name" href="./"><b>Angel Valle Jr.</b><span>, developer</span></a>
-  <nav class="tab" aria-label="Main"><a href="./#work" aria-current="true">Work</a><a href="./#games">Games</a><a href="lab.html">Lab</a></nav>
+  <nav class="nav" aria-label="Main"><a href="./#work" aria-current="true">Work</a><a href="./#games">Games</a><a href="lab.html">Lab</a></nav>
   <div class="side"><a href="https://github.com/avjcodes">GitHub</a><a class="pill" href="#contact">Get in touch</a></div>
 </header>
 
@@ -188,6 +193,7 @@
 </section>
 </main>
 
+<script src="assets/clock.js"></script>
 <script src="assets/apps/app.js"></script>
 <script>
 (() => {

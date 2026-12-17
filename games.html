@@ -16,130 +16,71 @@
 <meta name="twitter:title" content="Angel Valle Jr. · Apps, tools and games">
 <meta name="twitter:description" content="San Francisco developer. Apps, tools and games. Custom-built, tested and shipped start to finish.">
 <meta name="twitter:image" content="https://avjcodes.github.io/assets/og-card.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%230b0b10%27/%3E%3Ctext x=%2750%27 y=%2768%27 font-size=%2752%27 font-weight=%27700%27 font-family=%27sans-serif%27 text-anchor=%27middle%27 fill=%27%23f0704a%27%3EAV%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23EFEBE1'/%3E%3Ccircle cx='50' cy='50' r='30' fill='%23FF4A1C'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://avjcodes.github.io/">
-<meta name="theme-color" content="#f6f6f8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0b10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0b1730">
 <title>Games · Angel Valle Jr.</title>
-<link rel="preload" href="assets/fonts/ClashDisplay-Semibold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/ClashDisplay-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/chrome.css">
 <script>document.documentElement.classList.add('js');</script>
 <style>
-  /* ================= Fonts ================= */
-  @font-face {
-    font-family: "Clash Display";
-    src: url("assets/fonts/ClashDisplay-Semibold.woff2") format("woff2");
-    font-weight: 600;
-    font-style: normal;
-    font-display: swap;
-  }
-  @font-face {
-    font-family: "Clash Display";
-    src: url("assets/fonts/ClashDisplay-Bold.woff2") format("woff2");
-    font-weight: 700;
-    font-style: normal;
-    font-display: swap;
-  }
+  /* ================= Fonts =================
+     Satoshi, Gambarino, Anybody and VT323 come from assets/chrome.css, shared with the home page's look. */
 
-  /* ================= Design tokens ================= */
+  /* ================= Design tokens: navy and tangerine, as on the home page ================= */
   :root {
-    --bg: #f6f6f8;
-    --bg-deep: #ededf2;
-    --grid-line: rgba(23, 22, 40, 0.045);
-    --surface: rgba(255, 255, 255, 0.72);
-    --surface-2: rgba(255, 255, 255, 0.55);
-    --hairline: rgba(23, 22, 40, 0.10);
-    --hairline-soft: rgba(23, 22, 40, 0.06);
-    --ink: #17161f;
-    --ink-2: #56555f;
-    --ink-3: #6b6a76;
-    --accent-600: #c0362c;
-    --accent-500: #d84a33;
-    --accent-14: rgba(216, 74, 51, 0.14);
-    --accent-09: rgba(216, 74, 51, 0.09);
-    --accent-ring: rgba(216, 74, 51, 0.45);
-    --on-accent: #fff6f2;
+    --bg: #0b1730;
+    --bg-deep: #060d1d;
+    --grid-line: transparent;
+    --surface: rgba(9, 17, 36, 0.74);
+    --surface-2: rgba(9, 17, 36, 0.5);
+    --hairline: rgba(200, 220, 255, 0.14);
+    --hairline-soft: rgba(200, 220, 255, 0.08);
+    --ink: #eef2f8;
+    --ink-2: #c3cddd;
+    --ink-3: #9aa7bd;
+    --accent-600: #ff9a3c;
+    --accent-500: #ff9a3c;
+    --accent-14: rgba(255, 154, 60, 0.18);
+    --accent-09: rgba(255, 154, 60, 0.10);
+    --accent-ring: rgba(255, 154, 60, 0.55);
+    --on-accent: #2b1300;
     --badge-live-bg: var(--accent-600);
     --badge-live-ink: var(--on-accent);
-    --badge-sample-ink: #6b6a76;
-    --games-tint: rgba(192, 54, 44, 0.035);
-    --overlay: rgba(23, 22, 40, 0.34);
-    --palette-bg: #ffffff;
-    --shadow-card: 0 1px 2px rgba(20, 18, 43, 0.04), 0 10px 28px rgba(20, 18, 43, 0.07);
-    --shadow-card-hover: 0 2px 4px rgba(20, 18, 43, 0.05), 0 22px 56px rgba(20, 18, 43, 0.14);
-    --shadow-btn: 0 4px 16px rgba(192, 54, 44, 0.28);
-    --shadow-btn-hover: 0 8px 26px rgba(192, 54, 44, 0.36);
-    --nav-bg: rgba(246, 246, 248, 0.78);
+    --badge-sample-ink: #9aa7bd;
+    --games-tint: rgba(255, 154, 60, 0.035);
+    --overlay: rgba(3, 7, 18, 0.62);
+    --palette-bg: #0f1c38;
+    --shadow-card: 0 1px 2px rgba(2, 6, 20, 0.35), 0 12px 32px rgba(2, 6, 20, 0.35);
+    --shadow-card-hover: 0 2px 4px rgba(2, 6, 20, 0.4), 0 24px 64px rgba(2, 6, 20, 0.55);
+    --shadow-btn: 0 4px 18px rgba(255, 154, 60, 0.22);
+    --shadow-btn-hover: 0 8px 26px rgba(255, 154, 60, 0.32);
     --mono: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace;
-    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    --display: "Clash Display", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    --r-lg: 18px;
-    color-scheme: light dark;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0b0b10;
-      --bg-deep: #07070b;
-      --grid-line: rgba(235, 234, 255, 0.035);
-      --surface: rgba(240, 239, 255, 0.035);
-      --surface-2: rgba(240, 239, 255, 0.025);
-      --hairline: rgba(235, 234, 255, 0.11);
-      --hairline-soft: rgba(235, 234, 255, 0.06);
-      --ink: #ececf1;
-      --ink-2: #a7a6b3;
-      --ink-3: #8f8e9c;
-      --accent-600: #f77f5b;
-      --accent-500: #f0704a;
-      --accent-14: rgba(240, 112, 74, 0.16);
-      --accent-09: rgba(240, 112, 74, 0.10);
-      --accent-ring: rgba(247, 127, 91, 0.55);
-      --on-accent: #1c0d08;
-      --badge-live-bg: var(--accent-600);
-      --badge-live-ink: var(--on-accent);
-      --badge-sample-ink: #8f8e9c;
-      --games-tint: rgba(247, 127, 91, 0.045);
-      --overlay: rgba(0, 0, 0, 0.55);
-      --palette-bg: #15151c;
-      --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 32px rgba(0, 0, 0, 0.35);
-      --shadow-card-hover: 0 2px 4px rgba(0, 0, 0, 0.4), 0 24px 64px rgba(0, 0, 0, 0.55);
-      --shadow-btn: 0 4px 18px rgba(247, 127, 91, 0.25);
-      --shadow-btn-hover: 0 8px 26px rgba(247, 127, 91, 0.35);
-      --nav-bg: rgba(11, 11, 16, 0.72);
-    }
+    --sans: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+    --display: "Gambarino", Georgia, serif;
+    --px: "VT323", ui-monospace, monospace;
+    --r-lg: 12px;
+    color-scheme: dark;
   }
 
   /* ================= Base ================= */
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { overflow-x: hidden; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; background: var(--bg); }
   body {
     font-family: var(--sans);
-    background: linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
-    background-attachment: fixed;
+    font-weight: 500;
+    background: var(--bg);
     color: var(--ink);
     line-height: 1.6;
     min-height: 100vh;
     -webkit-font-smoothing: antialiased;
   }
-  body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    background:
-      linear-gradient(var(--grid-line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-    background-size: 44px 44px;
-    -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 46%);
-    mask-image: linear-gradient(180deg, #000 0%, transparent 46%);
-    z-index: 0;
-  }
   ::selection { background: var(--accent-14); }
   a { color: inherit; }
   :focus-visible {
-    outline: 2px solid var(--accent-ring);
+    outline: 2px solid var(--accent-500);
     outline-offset: 3px;
-    border-radius: 6px;
+    border-radius: 4px;
   }
   .wrap {
     position: relative;
@@ -149,83 +90,33 @@
     padding: 0 20px 96px;
   }
 
-  /* ================= Nav ================= */
-  nav {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    background: var(--nav-bg);
-    border-bottom: 1px solid var(--hairline-soft);
-  }
-  .nav-inner {
-    max-width: 1020px;
-    margin: 0 auto;
-    padding: 16px 20px;
-    display: flex;
-    align-items: center;
-    gap: 20px;
-  }
-  .monogram {
-    font-family: var(--display);
-    font-weight: 600;
-    font-size: 0.95rem;
-    letter-spacing: 0.08em;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    white-space: nowrap;
-    padding: 12px 0; margin: -12px 0;
-}
-  .monogram .short { display: none; }
-  .monogram .dot {
-    width: 9px; height: 9px;
-    border-radius: 3px;
-    background: var(--accent-500);
-    box-shadow: 0 0 10px var(--accent-14);
-  }
-  .nav-links { margin-left: auto; display: flex; align-items: center; gap: 4px; }
-  .nav-links a {
-    text-decoration: none;
-    font-size: 0.82rem;
-    font-weight: 500;
-    color: var(--ink-2);
-    padding: 12px 12px;
-    border-radius: 8px;
-    white-space: nowrap;
-    transition: color 0.15s ease, background 0.15s ease;
-  }
-  .nav-links a:hover { color: var(--ink); background: var(--accent-09); }
+  /* ================= Header: the quick menu button sits with GitHub and Get in touch ================= */
   .palette-btn { display: none; }
   .js .palette-btn {
     display: inline-flex;
     align-items: center;
     gap: 8px;
     font-family: var(--sans);
-    font-size: 0.82rem;
+    font-size: 15px;
     font-weight: 500;
-    color: var(--ink-2);
+    color: var(--ink-3);
     background: none;
     border: 0;
-    padding: 12px 12px;
+    padding: 0 14px;
     min-height: 44px;
-    border-radius: 8px;
     cursor: pointer;
     white-space: nowrap;
-    transition: color 0.15s ease, background 0.15s ease;
+    transition: color 0.18s ease;
   }
-  .js .palette-btn:hover { color: var(--ink); background: var(--accent-09); }
+  .js .palette-btn:hover { color: var(--ink); }
   .palette-btn kbd {
-    font-family: var(--mono);
-    font-size: 0.7rem;
+    font-family: var(--px);
+    font-size: 18px;
     line-height: 1;
-    border: 1px solid var(--hairline);
-    border-radius: 5px;
-    padding: 3px 6px;
-    background: var(--surface-2);
-    color: var(--ink-3);
+    border: 1.5px solid currentColor;
+    border-radius: 3px;
+    padding: 1px 6px 0;
+    opacity: 0.8;
   }
 
   /* ================= Hero ================= */
@@ -1089,7 +980,6 @@
   /* ================= Page transitions (cross-document View Transitions) =================
      Pages fade and settle into each other; the nav stays put; a clicked project card grows into its page. */
   @view-transition { navigation: auto; }
-  nav { view-transition-name: site-nav; }
   ::view-transition-old(root) { animation: vt-out .26s cubic-bezier(.4,0,1,1) both; }
   ::view-transition-new(root) { animation: vt-in .46s cubic-bezier(.2,.8,.2,1) both; }
   ::view-transition-group(card-open) { animation-duration: .5s; animation-timing-function: cubic-bezier(.2,.8,.2,1); }
@@ -1099,25 +989,73 @@
   .sub-h1 { margin-top: 12px; font-family: var(--display); font-size: clamp(2rem, 5vw, 3rem); font-weight: 600; letter-spacing: -.02em; line-height: 1.08; }
   .subpage { padding-top: clamp(40px, 7vw, 72px); }
   .nav-links a[aria-current="page"] { color: var(--ink); background: var(--accent-09); box-shadow: inset 0 -2px 0 var(--accent-500); }
+
+  /* ================= Navy and tangerine, as on the home page =================
+     Headlines in Gambarino, small labels in VT323 pixel type, buttons square with a tangerine fill. */
+  .top { view-transition-name: site-nav; }
+  .sub-h1 { font-family: var(--display); font-weight: 400; font-size: clamp(2.7rem, 6.4vw, 4.6rem); line-height: 1; letter-spacing: -0.012em; }
+  section h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.1rem, 4.6vw, 3.3rem); line-height: 1.02; letter-spacing: -0.01em; }
+  .card h3, .lab-item h3, .game h3, .tier-title { font-family: var(--display); font-weight: 400; letter-spacing: -0.005em; }
+  .card h3 { font-size: 1.6rem; }
+  .lab-item h3 { font-size: 1.4rem; }
+  .tier-title { font-size: 1.5rem; }
+  .game h3 { font-size: 1.55rem; }
+  .game-hero h3 { font-size: 2.2rem; line-height: 1.05; }
+  .game-sub h3 { font-size: 1.35rem; }
+  .section-note, .contact-card .line { color: var(--ink-2); }
+
+  .eyebrow { font-family: var(--px); font-size: 1.35rem; font-weight: 400; letter-spacing: 0.12em; line-height: 1; }
+  .eyebrow::before { background: var(--accent-500); }
+  .ptype, .lab-item .lab-tag, .blk-label { font-family: var(--px); font-size: 1.1rem; font-weight: 400; letter-spacing: 0.1em; }
+  .badge { font-family: var(--px); font-size: 1.05rem; font-weight: 400; letter-spacing: 0.08em; line-height: 1.1; padding: 2px 8px 1px; border-radius: 2px; }
+  .log-date { font-family: var(--px); font-size: 1.2rem; font-weight: 400; letter-spacing: 0.06em; flex-basis: 72px; }
+  .rcpt { font-family: var(--px); font-size: 1.15rem; font-weight: 400; letter-spacing: 0.08em; }
+  .case-details summary { font-family: var(--px); font-size: 1.15rem; font-weight: 400; letter-spacing: 0.1em; }
+  .case-details summary::before { font-family: var(--px); font-size: 1.35rem; }
+  .ba-figure figcaption, .case-shot figcaption { font-family: var(--px); font-size: 1.05rem; letter-spacing: 0.03em; line-height: 1.25; }
+  .game .status { font-family: var(--px); font-size: 1.15rem; font-weight: 400; letter-spacing: 0.08em; }
+  .game .studio { font-family: var(--px); font-size: 1.1rem; letter-spacing: 0.06em; }
+  .wordmark { font-family: var(--px); font-size: 1.25rem; font-weight: 400; letter-spacing: 0.16em; }
+  .palette-title, .palette-foot { font-family: var(--px); font-size: 1.05rem; font-weight: 400; letter-spacing: 0.1em; }
+  .palette-item .dest { font-family: var(--px); font-size: 1.05rem; }
+
+  .btn { border-radius: 2px; min-height: 48px; font-size: 0.98rem; font-weight: 700; transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease; }
+  .btn-solid { box-shadow: none; }
+  .btn-solid:hover { transform: none; box-shadow: none; background: #ffb36b; }
+  .btn-ghost { background: rgba(8, 15, 31, 0.4); border-color: #33456b; }
+  .btn-ghost:hover { transform: none; border-color: var(--ink); }
+  .play-btn, .embed-play { border-radius: 2px; box-shadow: none; transition: background-color 0.15s ease; }
+  .play-btn:hover, .embed-play:hover { transform: none; box-shadow: none; background: #ffb36b; }
+  .embed-play { font: 700 0.95rem var(--sans); }
+  .contact-card { border-radius: 12px; }
+  .game .status a { display: inline-block; padding: 12px 0; margin: -12px 0; }
+
+  @media (max-width: 620px) {
+    .js .palette-btn .pb-txt { display: inline; }
+    .palette-btn kbd { display: none; }
+    .side .gh { display: none; }
+  }
 </style>
 </head>
 <body>
 
-<nav aria-label="Page">
-  <div class="nav-inner">
-    <a class="monogram" href="index.html"><span class="dot" aria-hidden="true"></span><span class="full">ANGEL VALLE JR.</span><span class="short">AVJ</span></a>
-    <div class="nav-links">
-      <a href="index.html#apps" class="nav-cs">Apps</a>
-      <a href="index.html#work">Work</a>
-      <a href="lab.html">Lab</a>
-      <a href="games.html" aria-current="page">Games</a>
-      <a href="#contact">Contact</a>
-      <button type="button" id="palette-open" class="palette-btn" aria-haspopup="dialog" aria-label="Open quick menu">
-        <span class="pb-txt">menu</span><kbd aria-hidden="true">/</kbd>
-      </button>
-    </div>
+<div class="sky" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
+
+<div class="strip">
+  <div class="grp"><span>San Francisco</span><span class="cells" id="sfclock" data-n="8" aria-hidden="true"></span></div>
+  <span class="keys"><b>●</b> Open for client work</span>
+</div>
+
+<header class="top">
+  <a class="name" href="./"><b>Angel Valle Jr.</b><span>, developer</span></a>
+  <nav class="nav" aria-label="Main"><a href="./#work">Work</a><a href="games.html" aria-current="page">Games</a><a href="lab.html">Lab</a></nav>
+  <div class="side">
+    <button type="button" id="palette-open" class="palette-btn" aria-haspopup="dialog" aria-label="Open quick menu">
+      <span class="pb-txt">menu</span><kbd aria-hidden="true">/</kbd>
+    </button>
+    <a class="gh" href="https://github.com/avjcodes">GitHub</a><a class="pill" href="#contact">Get in touch</a>
   </div>
-</nav>
+</header>
 
 <div class="wrap" id="top">
 
@@ -1428,6 +1366,7 @@
   })();
 
 </script>
+<script src="assets/clock.js"></script>
 <script src="assets/vt.js"></script>
 </body>
 </html>

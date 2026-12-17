@@ -1,0 +1,76 @@
+/* The inner pages' frame, as on the home page: the moving navy sky, the San Francisco strip and the header. */
+@font-face{font-family:"Gambarino";src:url("fonts/Gambarino-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Sentient";src:url("fonts/Sentient-Italic.woff2") format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Anybody";src:url("fonts/Anybody-var-latin.woff2") format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"VT323";src:url("fonts/VT323-Regular.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Satoshi";src:url("fonts/Satoshi-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Satoshi";src:url("fonts/Satoshi-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --room:#0b1730;
+  --text:#eef2f8;
+  --mut:#9aa7bd;
+  --rule:#22314f;
+  --lamp:#ff9a3c;
+  --lamp-ink:#2b1300;
+  --px:"VT323",ui-monospace,monospace;
+  --gutter:clamp(20px,4.4vw,64px);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+html{background:var(--room);color-scheme:dark;font-synthesis:style}
+
+/* the sky: deep navy with slow light moving behind everything */
+.sky{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 0%,#12285a 0%,#0b1730 48%,#060d1d 100%)}
+.sky i{position:absolute;border-radius:50%;will-change:transform}
+.sky .g1{width:72vw;height:72vw;left:-14vw;top:-34vw;background:radial-gradient(closest-side,rgba(110,180,255,.30),rgba(110,180,255,0));animation:d1 22s ease-in-out infinite alternate}
+.sky .g2{width:62vw;height:62vw;right:-18vw;top:6vh;background:radial-gradient(closest-side,rgba(52,120,235,.34),rgba(52,120,235,0));animation:d2 28s ease-in-out infinite alternate}
+.sky .g3{width:84vw;height:54vw;left:8vw;bottom:-32vw;background:radial-gradient(closest-side,rgba(140,210,255,.17),rgba(140,210,255,0));animation:d3 34s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(22vw,14vh) scale(1.18)}}
+@keyframes d2{to{transform:translate(-20vw,18vh) scale(.9)}}
+@keyframes d3{to{transform:translate(-12vw,-16vh) scale(1.1)}}
+.strip,main{position:relative;z-index:1}
+
+/* top strip: San Francisco time on flaps */
+.strip{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:7px var(--gutter);border-bottom:1px solid var(--rule);font-family:"Satoshi",ui-sans-serif,system-ui,sans-serif;font-weight:500;font-size:12px;line-height:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.strip .grp{display:flex;align-items:center;gap:10px}
+.strip .cells{font-size:15px}
+.strip .keys{font-family:var(--px);font-size:19px;letter-spacing:.08em}
+.strip .keys b{font-weight:400;color:#7be3a6}
+
+.cells{display:inline-flex;font-family:"Anybody",ui-sans-serif,sans-serif;font-weight:700;font-stretch:78%;line-height:1}
+.f{position:relative;display:inline-block;width:.74em;height:1.2em;margin:0 .035em;perspective:4em;color:var(--text)}
+.f > span{position:absolute;left:0;right:0;height:50%;overflow:hidden;backface-visibility:hidden}
+.f b{display:block;height:1.2em;line-height:1.22em;text-align:center;font-weight:inherit}
+.f .u,.f .ft{top:0;background:linear-gradient(180deg,#1d2a46,#17233c);border-radius:.09em .09em 0 0;transform-origin:50% 100%}
+.f .l,.f .fb{top:50%;background:linear-gradient(180deg,#121c31,#0f182b);border-radius:0 0 .09em .09em;transform-origin:50% 0}
+.f .l b,.f .fb b{margin-top:-.6em}
+.f .ft,.f .fb{z-index:2}
+.f::after{content:"";position:absolute;left:0;right:0;top:calc(50% - .5px);height:1px;background:#050a15;z-index:3}
+
+/* header: name, plain nav with a small arrow, two links */
+.top{position:relative;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px var(--gutter) 0;font-family:"Satoshi",ui-sans-serif,system-ui,sans-serif;font-weight:500;line-height:normal;color:var(--text)}
+.top a{color:inherit;text-decoration:none}
+.name{display:inline-flex;align-items:center;min-height:44px;justify-self:start;font-size:17px}
+.name b{font-weight:700}.name span{color:var(--mut)}
+.nav{display:flex;gap:6px}
+.nav a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 14px 0 22px;font-weight:700;font-size:15px;color:var(--mut);transition:color .18s var(--ease)}
+.nav a::before{content:"\25B6";position:absolute;left:4px;font-size:10px;color:var(--lamp);opacity:0;transition:opacity .12s}
+.nav a:hover,.nav a[aria-current]{color:var(--text)}
+.nav a:hover::before,.nav a:focus-visible::before,.nav a[aria-current]::before{opacity:1}
+.side{display:flex;justify-content:flex-end;align-items:center;gap:8px}
+.side a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:15px;color:var(--mut);transition:color .18s var(--ease)}
+.side a:hover{color:var(--text)}
+.side a.pill{color:#131210;background:var(--text);border-radius:6px;font-weight:700;transition:background-color .18s var(--ease)}
+.side a.pill:hover{background:#fff}
+
+@media (max-width:860px){
+  .top{grid-template-columns:1fr auto}
+  .nav{display:none}
+  .strip .keys{display:none}
+  .name span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .sky .g1,.sky .g2,.sky .g3{animation:none}
+  .nav a,.side a{transition:none}
+}

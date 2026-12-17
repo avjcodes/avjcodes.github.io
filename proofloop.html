@@ -12,6 +12,7 @@
 <meta property="og:image" content="https://avjcodes.github.io/assets/apps/og-proofloop.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/apps/proofloop-mark.webp" type="image/webp">
+<link rel="stylesheet" href="assets/chrome.css">
 <link rel="stylesheet" href="assets/apps/app.css">
 <style>
 /* one real run, drawn on paper: three lanes on a 32-second axis, then the limits it ran inside */
@@ -43,7 +44,7 @@
 .pt.wait{opacity:0;transform:scale(.4);pointer-events:none}
 .pt[data-e="3"]{top:calc(50% - 10px)}.pt[data-e="4"]{top:calc(50% + 10px)}
 .lanes-tip{margin-top:10px;font-size:13px;color:var(--lead)}
-.now{margin-top:16px;padding:12px 14px;border-radius:8px;background:#141210;color:#d8d2c4;font-family:var(--mono);font-size:13px;line-height:1.55;min-height:3.9em}
+.now{margin-top:16px;padding:12px 14px;border-radius:8px;background:#0e1a33;color:#d6deea;font-family:var(--mono);font-size:13px;line-height:1.55;min-height:3.9em}
 .now time{color:var(--lamp);margin-right:10px}
 .limits{margin-top:18px;display:grid;gap:9px;font-size:14px}
 .limits > div{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:center}
@@ -72,11 +73,15 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+<div class="sky" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
+<div class="strip">
+  <div class="grp"><span>San Francisco</span><span class="cells" id="sfclock" data-n="8" aria-hidden="true"></span></div>
+  <span class="keys"><b>●</b> Open for client work</span>
+</div>
 
 <header class="top">
   <a class="name" href="./"><b>Angel Valle Jr.</b><span>, developer</span></a>
-  <nav class="tab" aria-label="Main"><a href="./#work" aria-current="true">Work</a><a href="./#games">Games</a><a href="lab.html">Lab</a></nav>
+  <nav class="nav" aria-label="Main"><a href="./#work" aria-current="true">Work</a><a href="./#games">Games</a><a href="lab.html">Lab</a></nav>
   <div class="side"><a href="https://github.com/avjcodes">GitHub</a><a class="pill" href="#contact">Get in touch</a></div>
 </header>
 
@@ -256,6 +261,7 @@ Average estimated cost  $0.0731</pre></div></div>
 </section>
 </main>
 
+<script src="assets/clock.js"></script>
 <script src="assets/apps/app.js"></script>
 <script>
 (() => {

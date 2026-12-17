@@ -1,4 +1,4 @@
-// Shared by the app pages: the running line, the contact address, and lighting each step as it arrives.
+// Shared by the app pages: the contact address, and lighting each step as it arrives.
 (() => {
   const em = ["theangelvallejr", "gmail.com"].join("@");   // put together here so it isn't sitting in the HTML for scrapers
   document.querySelectorAll("[data-mail]").forEach(a => { a.href = "mailto:" + em + (a.dataset.mail ? "?subject=" + encodeURIComponent(a.dataset.mail) : ""); });
@@ -8,10 +8,6 @@
     if (navigator.clipboard) navigator.clipboard.writeText(em);
     copy.textContent = "Copied"; setTimeout(() => copy.textContent = "Copy email", 1600);
   });
-
-  const words = ["Open for client work", "Websites", "Tools", "Agents", "Games", "Everything here runs"];
-  const tape = document.getElementById("tape");
-  if (tape) tape.innerHTML = Array(8).fill(words.map(w => `<span>${w}</span>`).join("")).join("");
 
   // A sheet counts as arrived once a good part of it is on screen; its lamp ring fades in then.
   const sheets = document.querySelectorAll(".sheet");
