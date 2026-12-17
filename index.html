@@ -9,23 +9,27 @@
 <meta property="og:url" content="https://avjcodes.github.io/">
 <meta property="og:title" content="Angel Valle Jr. · Websites, tools, agents and games">
 <meta property="og:description" content="Developer in San Francisco. Every build on the page is live: turn the wall, pick one and it opens.">
-<meta property="og:image" content="https://avjcodes.github.io/assets/og-wall.jpg">
+<meta property="og:image" content="https://avjcodes.github.io/assets/og-home.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23EFEBE1'/%3E%3Ccircle cx='50' cy='50' r='30' fill='%23FF4A1C'/%3E%3C/svg%3E">
 <style>
 @font-face{font-family:"Gambarino";src:url("assets/fonts/Gambarino-Regular.woff2") format("woff2");font-display:swap}
 @font-face{font-family:"Sentient";src:url("assets/fonts/Sentient-Italic.woff2") format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Anybody";src:url("assets/fonts/Anybody-var-latin.woff2") format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+@font-face{font-family:"VT323";src:url("assets/fonts/VT323-Regular.woff2") format("woff2");font-display:swap}
 @font-face{font-family:"Satoshi";src:url("assets/fonts/Satoshi-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Satoshi";src:url("assets/fonts/Satoshi-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
 
 :root{
-  --room:#0d0b09;            /* the dark room */
-  --paper:#efebe1;           /* warm paper, from the live site */
+  --room:#0b1730;            /* deep navy */
+  --paper:#efebe1;           /* warm paper: the sheets further down */
+  --text:#eef2f8;            /* cool white type on the navy */
   --ink:#131210;
-  --mut:#a9a293;
-  --rule:#3b3832;
-  --lamp:#e9ad5a;            /* the one light in the room */
-  --lamp-ink:#231708;
+  --mut:#9aa7bd;
+  --rule:#22314f;
+  --lamp:#ff9a3c;            /* tangerine, blue's opposite */
+  --lamp-ink:#2b1300;
+  --px:"VT323",ui-monospace,monospace;
   --gutter:clamp(20px,4.4vw,64px);
   --ease:cubic-bezier(.16,1,.3,1);
   --serif:"Gambarino",Georgia,serif;
@@ -33,73 +37,115 @@
 @view-transition{navigation:auto}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--room);color-scheme:dark;overflow-x:clip;scroll-behavior:smooth}
-body{background:var(--room);color:var(--paper);font-family:"Satoshi",ui-sans-serif,system-ui,sans-serif;font-weight:500;-webkit-font-smoothing:antialiased}
+body{background:var(--room);color:var(--text);font-family:"Satoshi",ui-sans-serif,system-ui,sans-serif;font-weight:500;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{max-width:100%}
 :focus-visible{outline:2px solid var(--lamp);outline-offset:4px;border-radius:4px}
 
-/* 1. running line across the top */
-.tape{overflow:hidden;border-bottom:1px solid var(--rule);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
-.tape div{display:inline-flex;animation:tape 46s linear infinite}
-.tape span{padding:9px 0}
-.tape span::after{content:"✦";color:var(--lamp);margin:0 22px}
-@keyframes tape{to{transform:translateX(-50%)}}
+/* 1. the sky: deep navy with slow light moving behind everything */
+.sky{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 0%,#12285a 0%,#0b1730 48%,#060d1d 100%)}
+.sky i{position:absolute;border-radius:50%;will-change:transform}
+.sky .g1{width:72vw;height:72vw;left:-14vw;top:-34vw;background:radial-gradient(closest-side,rgba(110,180,255,.30),rgba(110,180,255,0));animation:d1 22s ease-in-out infinite alternate}
+.sky .g2{width:62vw;height:62vw;right:-18vw;top:6vh;background:radial-gradient(closest-side,rgba(52,120,235,.34),rgba(52,120,235,0));animation:d2 28s ease-in-out infinite alternate}
+.sky .g3{width:84vw;height:54vw;left:8vw;bottom:-32vw;background:radial-gradient(closest-side,rgba(140,210,255,.17),rgba(140,210,255,0));animation:d3 34s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(22vw,14vh) scale(1.18)}}
+@keyframes d2{to{transform:translate(-20vw,18vh) scale(.9)}}
+@keyframes d3{to{transform:translate(-12vw,-16vh) scale(1.1)}}
+.strip,.top,main{position:relative;z-index:1}
 
-/* 2. header with the hanging tab */
-.top{position:relative;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:start;padding:0 var(--gutter)}
-.name{padding-top:20px;font-size:17px}
+/* 2. top strip: San Francisco time on flaps, the wall's keys in pixel type */
+.strip{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:7px var(--gutter);border-bottom:1px solid var(--rule);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.strip .grp{display:flex;align-items:center;gap:10px}
+.strip .cells{font-size:15px}
+.strip .keys{font-family:var(--px);font-size:19px;letter-spacing:.08em}
+.strip .keys b{font-weight:400;color:var(--lamp)}
+
+/* 3. header: name, plain nav with a small arrow, two links */
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px var(--gutter) 0}
+.name{display:inline-flex;align-items:center;min-height:44px;justify-self:start;font-size:17px}
 .name b{font-weight:700}.name span{color:var(--mut)}
-.tab{position:relative;display:flex;gap:4px;background:var(--paper);color:var(--ink);padding:4px 14px 6px;border-radius:0 0 16px 16px}
-.tab::before,.tab::after{content:"";position:absolute;top:0;width:16px;height:16px;background:radial-gradient(circle at 0 100%,transparent 15.5px,var(--paper) 16px)}
-.tab::before{left:-16px}
-.tab::after{right:-16px;transform:scaleX(-1)}
-.tab a{padding:12px 14px;font-weight:700;font-size:15px;border-radius:8px;transition:background-color .18s var(--ease)}
-.tab a:hover{background:rgba(19,18,16,.08)}
-.side{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding-top:10px}
+.nav{display:flex;gap:6px}
+.nav a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 14px 0 22px;font-weight:700;font-size:15px;color:var(--mut);transition:color .18s var(--ease)}
+.nav a::before{content:"\25B6";position:absolute;left:4px;font-size:10px;color:var(--lamp);opacity:0;transition:opacity .12s}
+.nav a:hover{color:var(--text)}
+.nav a:hover::before,.nav a:focus-visible::before{opacity:1}
+.side{display:flex;justify-content:flex-end;align-items:center;gap:8px}
 .side a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:15px;color:var(--mut);transition:color .18s var(--ease)}
-.side a:hover{color:var(--paper)}
-.side a.pill{color:var(--ink);background:var(--paper);border-radius:6px;font-weight:700;transition:background-color .18s var(--ease)}
+.side a:hover{color:var(--text)}
+.side a.pill{color:var(--ink);background:var(--text);border-radius:6px;font-weight:700;transition:background-color .18s var(--ease)}
 .side a.pill:hover{background:#fff}
 
-/* 3. hero */
-.hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:clamp(12px,2.2vh,28px);padding-bottom:clamp(20px,3.6vh,44px);overflow:hidden}
-.hero::before{content:"";position:absolute;left:50%;top:-150px;width:min(1200px,130vw);height:760px;transform:translateX(-50%);pointer-events:none;
-  background:radial-gradient(closest-side,rgba(233,173,90,.20),rgba(233,173,90,.07) 46%,rgba(233,173,90,0) 72%)}
-h1{position:relative;z-index:2;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.6vw,82px);line-height:.98;letter-spacing:-.012em;max-width:13ch;text-wrap:balance}
-h1 em,.say em{font-family:"Sentient",Georgia,serif;font-style:italic;color:var(--lamp);letter-spacing:-.02em}
+/* 4. hero: split-flap title, the wall with the P1 cursor, the card that explains the build */
+.hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:clamp(14px,2.6vh,32px);padding-bottom:clamp(24px,4vh,48px);overflow:hidden}
+.cells{display:inline-flex;font-family:"Anybody",ui-sans-serif,sans-serif;font-weight:700;font-stretch:78%;line-height:1}
+.f{position:relative;display:inline-block;width:.74em;height:1.2em;margin:0 .035em;perspective:4em;color:var(--text)}
+.f > span{position:absolute;left:0;right:0;height:50%;overflow:hidden;backface-visibility:hidden}
+.f b{display:block;height:1.2em;line-height:1.22em;text-align:center;font-weight:inherit}
+.f .u,.f .top{top:0;background:linear-gradient(180deg,#1d2a46,#17233c);border-radius:.09em .09em 0 0;transform-origin:50% 100%}
+.f .l,.f .bot{top:50%;background:linear-gradient(180deg,#121c31,#0f182b);border-radius:0 0 .09em .09em;transform-origin:50% 0}
+.f .l b,.f .bot b{margin-top:-.6em}
+.f .top,.f .bot{z-index:2}
+.f::after{content:"";position:absolute;left:0;right:0;top:calc(50% - .5px);height:1px;background:#050a15;z-index:3}
+.f.hot{color:var(--lamp)}
+h1{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:.12em;font-size:clamp(26px,3.35vw,49px)}
+h1 .cells{filter:drop-shadow(0 .15em .3em rgba(2,6,20,.55))}
+.pick{position:relative;z-index:2;margin-top:clamp(6px,1vh,12px);font-family:var(--px);font-size:22px;letter-spacing:.12em;color:var(--mut)}
+.pick b{font-weight:400;color:var(--text)}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
 
-.wall{position:relative;width:100%;margin-top:clamp(6px,1.4vh,16px);height:calc(var(--k,1)*380px);overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.wall{position:relative;width:100%;margin-top:clamp(6px,1.4vh,16px);height:calc(var(--k,1)*380px);overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
 .wall:active{cursor:grabbing}
 .stage{position:absolute;left:50%;top:50%;width:0;height:0;transform:scale(var(--k,1));perspective:720px}
-.ring{position:absolute;left:0;top:0;transform-style:preserve-3d;transform:translateZ(720px) rotateY(0deg);will-change:transform}
-.card{position:absolute;left:-350px;top:-219px;width:700px;height:438px;border-radius:10px;overflow:hidden;background:#17140f;
-  box-shadow:0 0 0 1px rgba(239,235,225,.10), 0 40px 80px rgba(0,0,0,.55);backface-visibility:hidden}
+.ring{position:absolute;left:0;top:0;transform-style:preserve-3d;will-change:transform}
+.card{position:absolute;left:-350px;top:-219px;width:700px;height:438px;border-radius:10px;overflow:hidden;background:#101a2e;
+  box-shadow:0 0 0 1px rgba(200,220,255,.12),0 16px 34px rgba(2,6,20,.45);backface-visibility:hidden}
 .card img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
-.wall::before,.wall::after{content:"";position:absolute;top:0;bottom:0;width:9%;z-index:2;pointer-events:none}
-.wall::before{left:0;background:linear-gradient(90deg,var(--room),rgba(13,11,9,0))}
-.wall::after{right:0;background:linear-gradient(270deg,var(--room),rgba(13,11,9,0))}
 
-.under{position:relative;z-index:2;margin-top:clamp(6px,1.2vh,14px);min-height:26px;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
-.under{display:inline-block;padding:6px 10px;border-radius:6px;transition:color .18s var(--ease)}
-.under:hover b{text-decoration:underline;text-underline-offset:4px}
-.under b{color:var(--paper);font-weight:700}
-.under::after{content:"\2192";margin-left:10px;color:var(--lamp)}
-.under i{font-style:normal;color:var(--lamp);margin-right:10px}
-.lede{position:relative;z-index:2;margin-top:clamp(8px,1.2vh,14px);font-size:clamp(17px,1.35vw,20px);line-height:1.45;color:#d9d3c5;max-width:74ch;padding:0 var(--gutter)}
+.cur{position:absolute;left:0;top:0;z-index:3;pointer-events:none}
+.cur i{position:absolute;width:26px;height:26px;border:0 solid var(--lamp)}
+.cur i:nth-child(1){left:0;top:0;border-width:4px 0 0 4px}
+.cur i:nth-child(2){right:0;top:0;border-width:4px 4px 0 0}
+.cur i:nth-child(3){left:0;bottom:0;border-width:0 0 4px 4px}
+.cur i:nth-child(4){right:0;bottom:0;border-width:0 4px 4px 0}
+.cur .tag{position:absolute;left:-4px;top:-30px;padding:1px 7px 0;background:var(--lamp);color:var(--lamp-ink);font-family:var(--px);font-size:20px;line-height:1.1}
+.cur.snap{animation:snap .22s steps(3) 1}
+@keyframes snap{from{transform:scale(1.14)}to{transform:scale(1)}}
+.cur .in{position:absolute;inset:0;animation:breathe 1.6s ease-in-out infinite}
+@keyframes breathe{50%{inset:-5px}}
+
+.stats{position:relative;z-index:2;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px 28px;width:min(1020px,calc(100% - 2*var(--gutter)));margin-top:clamp(4px,.8vh,10px);padding:12px 14px 12px 20px;
+  background:rgba(8,15,31,.82);border:2px solid #2b3a5c;text-align:left;
+  clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px)}
+.stats .cells{font-size:19px}
+.rows{display:grid;grid-template-columns:auto minmax(9ch,auto) auto 1fr;gap:0 14px;font-family:var(--px);font-size:21px;line-height:1.15;text-transform:uppercase}
+.rows dt{color:#8a97ae}
+.rows dd{color:var(--text);min-height:1.15em}
+.rows dd.live::before{content:"\25CF ";color:#7be3a6}
+.play{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 20px;background:var(--lamp);color:var(--lamp-ink);font-weight:700;font-size:17px;border-radius:2px;transition:background-color .15s}
+.play:hover{background:#ffb36b}
+.play kbd{font-family:var(--px);font-size:18px;padding:0 6px;border:1.5px solid var(--lamp-ink);border-radius:3px;opacity:.75}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+.lede{position:relative;z-index:2;margin-top:clamp(10px,1.6vh,18px);font-size:clamp(17px,1.35vw,20px);line-height:1.45;color:#d3dbe8;max-width:62ch;padding:0 var(--gutter);text-wrap:balance}
 .cta{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:clamp(12px,1.8vh,20px);padding:0 var(--gutter)}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:700;font-size:16px;border:1px solid var(--rule);transition:background-color .18s var(--ease),color .18s var(--ease),border-color .18s var(--ease)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:2px;font-weight:700;font-size:16px;border:1px solid #33456b;transition:background-color .18s var(--ease),color .18s var(--ease),border-color .18s var(--ease)}
 .btn.lamp{background:var(--lamp);color:var(--lamp-ink);border-color:var(--lamp)}
-.btn.lamp:hover{background:#f2bd72}
-.btn.ghost:hover{border-color:var(--paper)}
+.btn.lamp:hover{background:#ffb36b}
+.btn.ghost{background:rgba(8,15,31,.4)}
+.btn.ghost:hover{border-color:var(--text)}
 .btn.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .btn.dark:hover{background:#2a2722}
+.say em{font-family:"Sentient",Georgia,serif;font-style:italic;color:var(--lamp);letter-spacing:-.02em}
 
-/* 4. the two big lines */
+/* 5. the two big lines */
 .say{position:relative;padding:clamp(70px,13vh,150px) var(--gutter) clamp(30px,6vh,70px);font-family:var(--serif);font-size:clamp(52px,9.4vw,150px);line-height:1;letter-spacing:-.02em;overflow:hidden}
 .say p{will-change:transform}
 .say p + p{text-align:right;margin-top:.08em}
 
-/* 5. stacking sheets: each one a menu folded in three, lit from above */
+/* 6. stacking sheets: each one a menu folded in three, lit from above */
 .stack{padding:0 var(--gutter) 6vh;counter-reset:sheet}
 .sheet{position:sticky;top:max(24px,9vh);display:grid;grid-template-columns:1.05fr 1fr 1.3fr;height:min(74vh,640px);margin-bottom:14vh;background:var(--room);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px rgba(239,235,225,.08),0 40px 80px rgba(0,0,0,.55);counter-increment:sheet}
 .sheet:last-child{margin-bottom:0}
@@ -137,7 +183,7 @@ h1 em,.say em{font-family:"Sentient",Georgia,serif;font-style:italic;color:var(-
 #games .words p{text-wrap:pretty}
 .words .btn{align-self:flex-start;margin-top:22px;min-height:44px;font-size:15px}
 
-/* 6. the ask */
+/* 7. the ask */
 .end{padding:clamp(60px,12vh,130px) var(--gutter) 40px;text-align:center}
 .end h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.6vw,84px);line-height:1;letter-spacing:-.012em}
 .end p{margin:18px auto 0;max-width:44ch;font-size:clamp(17px,1.3vw,20px);line-height:1.45;color:#d9d3c5}
@@ -152,48 +198,74 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
 
 @media (max-width:860px){
   .top{grid-template-columns:1fr auto}
-  .tab{display:none}
+  .nav{display:none}
+  .strip .keys{display:none}
+  .stats{grid-template-columns:1fr;gap:10px}
+  .rows{grid-template-columns:auto 1fr}
+  .play{justify-content:center}
+  .play kbd{display:none}
+  .pick{font-size:19px}
+  .cur i{width:18px;height:18px}
   .name span{display:none}
   .sheet{grid-template-columns:1fr;grid-template-rows:38% 1fr;height:min(80vh,640px);top:16px}
   .sheet .pic:last-child{display:none}
   #apps .words .btn{display:none}
   .sheet > .pic:first-child::after{background:linear-gradient(180deg,rgba(0,0,0,0) 72%,rgba(0,0,0,.34))}
   .words{background:linear-gradient(180deg,rgba(19,18,16,.13),rgba(19,18,16,0) 9%),linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,0) 40%),var(--paper)}
-  .under{font-size:12.5px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .tape div{animation:none}
-  .btn,.tab a,.side a{transition:none}
+  .sky i,.blink,.cur .in,.cur.snap{animation:none}
+  .btn,.nav a,.side a{transition:none}
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
 }
 </style>
 </head>
 <body>
 
-<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+<div class="sky" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
+
+<div class="strip">
+  <div class="grp"><span>San Francisco</span><span class="cells" id="clock" data-n="8" aria-hidden="true"></span></div>
+  <span class="keys"><b>◀ ▶</b> to choose · <b>Enter</b> to open</span>
+</div>
 
 <header class="top">
   <a class="name" href="./"><b>Angel Valle Jr.</b><span>, developer</span></a>
-  <nav class="tab" aria-label="Main"><a href="#work">Work</a><a href="#games">Games</a><a href="https://avjcodes.github.io/lab.html">Lab</a></nav>
+  <nav class="nav" aria-label="Main"><a href="#work">Work</a><a href="#games">Games</a><a href="https://avjcodes.github.io/lab.html">Lab</a></nav>
   <div class="side"><a href="https://github.com/avjcodes">GitHub</a><a class="pill" href="#contact">Get in touch</a></div>
 </header>
 
 <main>
 <section class="hero">
-  <h1>Everything on this page <em>runs.</em></h1>
+  <h1 aria-label="Everything on this page runs.">
+    <span class="cells" id="h1a" data-n="13" aria-hidden="true"></span>
+    <span class="cells" id="h1b" data-n="15" aria-hidden="true"></span>
+  </h1>
+  <p class="pick"><span class="blink">▶</span> <b>Select a build</b></p>
 
-  <div class="wall" id="wall" tabindex="0" aria-label="Wall of live builds. Drag or use the arrow keys to turn it; the lit build opens from the link below.">
+  <div class="wall" id="wall" tabindex="0" aria-label="Wall of live builds. Drag or use the arrow keys to turn it; Enter opens the one in front.">
     <div class="stage"><div class="ring" id="ring"></div></div>
+    <div class="cur" id="cur" aria-hidden="true"><div class="in"><i></i><i></i><i></i><i></i></div><span class="tag">P1</span></div>
   </div>
 
-  <a class="under" id="under" href="#"></a>
+  <div class="stats" aria-live="polite">
+    <span class="cells" id="sName" data-n="18" aria-hidden="true"></span>
+    <span class="sr" id="sRead"></span>
+    <dl class="rows">
+      <dt>Type</dt><dd id="sType"></dd>
+      <dt>For</dt><dd id="sWho"></dd>
+      <dt>Label</dt><dd id="sLabel"></dd>
+      <dt>Status</dt><dd id="sStat" class="live"></dd>
+    </dl>
+    <a class="play" id="play" href="#" target="_blank" rel="noopener">▶ Open it <kbd>Enter</kbd></a>
+  </div>
+
   <p class="lede">These are working builds, not screenshots of ideas. Turn the wall, pick one and it opens.</p>
   <div class="cta">
     <a class="btn lamp" href="#work">For your business</a>
     <a class="btn ghost" href="https://github.com/avjcodes">For hiring managers</a>
   </div>
-
 </section>
 
 <section class="say" id="say" aria-label="I build it. You run it.">
@@ -266,41 +338,123 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
   document.getElementById("addr").textContent = em;
   document.getElementById("copy").addEventListener("click", e => { navigator.clipboard && navigator.clipboard.writeText(em); e.target.textContent = "Copied"; setTimeout(() => e.target.textContent = "Copy email", 1600); });
 
-  // running line
-  const words = ["Open for client work", "Websites", "Tools", "Agents", "Games", "Everything here runs"];
-  const tape = document.getElementById("tape");
-  tape.innerHTML = Array(8).fill(words.map(w => `<span>${w}</span>`).join("")).join("");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+
+  // split-flap letters. Timers decide when a flip is done, so the letter still lands
+  // when the browser isn't drawing frames (a background tab); the transition is only the look.
+  const POOL = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+  function flaps(el) {
+    const n = +el.dataset.n, cells = [];
+    for (let i = 0; i < n; i++) {
+      const c = document.createElement("span"); c.className = "f";
+      c.innerHTML = '<span class="u"><b></b></span><span class="l"><b></b></span>';
+      c._u = c.querySelector(".u b"); c._l = c.querySelector(".l b"); c._ch = " ";
+      el.appendChild(c); cells.push(c);
+    }
+    return cells;
+  }
+  function once(c, nxt, d) {
+    return new Promise(done => {
+      const top = document.createElement("span"); top.className = "top"; top.innerHTML = "<b></b>"; top.firstChild.textContent = c._ch;
+      const bot = document.createElement("span"); bot.className = "bot"; bot.innerHTML = "<b></b>"; bot.firstChild.textContent = nxt;
+      bot.style.transform = "rotateX(90deg)";
+      c._u.textContent = nxt; c.append(top, bot);
+      void c.offsetWidth;
+      top.style.transition = `transform ${d}ms ease-in`;
+      bot.style.transition = `transform ${d}ms ease-out ${d}ms`;
+      top.style.transform = "rotateX(-90deg)"; bot.style.transform = "rotateX(0deg)";
+      setTimeout(() => top.remove(), d);
+      setTimeout(() => { c._l.textContent = nxt; bot.remove(); c._ch = nxt; done(); }, d * 2 + 4);
+    });
+  }
+  async function run(c, spins, d, delay) {
+    c._busy = true;
+    if (delay) await wait(delay);
+    let n = spins;
+    while (c._ch !== c._want) {
+      const nxt = n-- > 0 ? POOL[(Math.random() * POOL.length) | 0] : c._want;
+      if (nxt === c._ch) continue;
+      await once(c, nxt, d);
+    }
+    c._busy = false;
+  }
+  function say(cells, text, o = {}) {
+    const t = text.toUpperCase().padEnd(cells.length).slice(0, cells.length);
+    cells.forEach((c, i) => {
+      const ch = t[i];
+      if (still) { c._u.textContent = c._l.textContent = c._ch = c._want = ch; return; }
+      if (ch === c._ch && !c._busy) return;
+      c._want = ch;
+      if (!c._busy) run(c, ch === " " ? 1 : (o.spins || 3) + ((Math.random() * 3) | 0), o.d || 42, (o.delay || 0) + i * (o.stagger || 22));
+    });
+  }
+
+  // the title clacks in
+  const h1a = flaps(document.getElementById("h1a")), h1b = flaps(document.getElementById("h1b"));
+  h1b.slice(10, 15).forEach(c => c.classList.add("hot"));
+  say(h1a, "EVERYTHING ON", {spins:5, stagger:45, delay:250});
+  say(h1b, "THIS PAGE RUNS.", {spins:5, stagger:45, delay:700});
+
+  // San Francisco time
+  const clock = flaps(document.getElementById("clock"));
+  const fmt = new Intl.DateTimeFormat("en-US", {timeZone:"America/Los_Angeles", hour:"numeric", minute:"2-digit"});
+  const tickClock = () => say(clock, fmt.format(new Date()).padStart(8), {spins:2, stagger:30});
+  tickClock(); setInterval(tickClock, 15000);
 
   // One entry per build, one place each on the wall. Eleven builds close the circle.
   const BUILDS = [
-    {u:"https://avjcodes.github.io/brass-pelican.html", f:"pelican",     t:"The Brass Pelican",  k:"Bar and live music site"},
-    {u:"https://avjcodes.github.io/truheat/", f:"truheat",     t:"TruHeat",            k:"Boiler service, client site"},
-    {u:"https://avjcodes.github.io/countersign/", f:"countersign", t:"Countersign",        k:"Agent that drafts quotes"},
-    {u:"https://avjcodes.github.io/fogline-cycles.html", f:"fogline",     t:"Fogline Cycles",     k:"Bike repair shop site"},
-    {u:"https://avjcodes.github.io/nightshift-supply/", f:"nightshift",  t:"Night Shift Supply", k:"Clothing drop site"},
-    {u:"https://avjcodes.github.io/meridian-article.html", f:"longshore",   t:"Longshore",          k:"Feature article and newsletter"},
-    {u:"https://avjcodes.github.io/ninthhill-dashboard.html", f:"ninthhill",   t:"Ninth Hill",         k:"Monday report dashboard"},
-    {u:"https://avjcodes.github.io/halfwatt/", f:"halfwatt",    t:"Halfwatt",           k:"Agent experiment"},
-    {u:"https://avjcodes.github.io/site-doctor.html", f:"site-doctor", t:"Site Doctor",        k:"Agent that tests websites"},
-    {u:"https://avjcodes.github.io/kestrel-assistant.html", f:"kestrel",     t:"Kestrel",            k:"Tenant desk assistant"},
-    {u:"https://avjcodes.github.io/proofloop.html", f:"proofloop",   t:"Proofloop",          k:"Open-source agent harness"},
+    {u:"https://avjcodes.github.io/brass-pelican.html", f:"pelican", t:"The Brass Pelican", k:"Bar and live music site", type:"Website", who:"A bar with live music", label:"Sample"},
+    {u:"https://avjcodes.github.io/truheat/", f:"truheat", t:"TruHeat", k:"Boiler service, client site", type:"Website", who:"A boiler repair company", label:"Client"},
+    {u:"https://avjcodes.github.io/countersign/", f:"countersign", t:"Countersign", k:"Agent that drafts quotes", type:"Agent", who:"Teams that quote deals", label:"Sample"},
+    {u:"https://avjcodes.github.io/fogline-cycles.html", f:"fogline", t:"Fogline Cycles", k:"Bike repair shop site", type:"Website", who:"A bike repair shop", label:"Sample"},
+    {u:"https://avjcodes.github.io/nightshift-supply/", f:"nightshift", t:"Night Shift Supply", k:"Clothing drop site", type:"Website", who:"A clothing drop", label:"Sample"},
+    {u:"https://avjcodes.github.io/meridian-article.html", f:"longshore", t:"Longshore", k:"Feature article and newsletter", type:"Article", who:"A local paper", label:"Sample"},
+    {u:"https://avjcodes.github.io/ninthhill-dashboard.html", f:"ninthhill", t:"Ninth Hill", k:"Monday report dashboard", type:"Dashboard", who:"A coffee roaster", label:"Sample"},
+    {u:"https://avjcodes.github.io/halfwatt/", f:"halfwatt", t:"Halfwatt", k:"Agent experiment", type:"Agent", who:"Testing two agent designs", label:"Experiment"},
+    {u:"https://avjcodes.github.io/site-doctor.html", f:"site-doctor", t:"Site Doctor", k:"Agent that tests websites", type:"Agent", who:"Testing websites", label:"Demo"},
+    {u:"https://avjcodes.github.io/kestrel-assistant.html", f:"kestrel", t:"Kestrel", k:"Tenant desk assistant", type:"Assistant", who:"A property manager", label:"Sample"},
+    {u:"https://avjcodes.github.io/proofloop.html", f:"proofloop", t:"Proofloop", k:"Open-source agent harness", type:"Open source", who:"Running AI agents with limits", label:"Open source"},
   ];
   const SLOTS = BUILDS.length, STEP = 360 / SLOTS, R = 1281, CAM = 720;
-  const ring = document.getElementById("ring"), wall = document.getElementById("wall"), under = document.getElementById("under");
-  const cards = [];
-  for (let i = 0; i < SLOTS; i++) {
-    const b = BUILDS[i];
+  const ring = document.getElementById("ring"), wall = document.getElementById("wall");
+  const cards = BUILDS.map((b, i) => {
     const el = document.createElement("div");
     el.className = "card";
     el.style.transform = `rotateY(${i * STEP}deg) translateZ(${-R}px)`;
     const img = new Image(); img.src = `assets/cards/${b.f}.webp`; img.alt = `${b.t}: ${b.k}`; img.draggable = false;
     el.appendChild(img); ring.appendChild(el);
-    cards.push({el, b, a: i * STEP});
+    return {el, b, a: i * STEP};
+  });
+
+  // the card under the wall: the name flips, the rest types in
+  const cur = document.getElementById("cur"), play = document.getElementById("play"), read = document.getElementById("sRead");
+  const sName = flaps(document.getElementById("sName"));
+  const F = {type: document.getElementById("sType"), who: document.getElementById("sWho"), label: document.getElementById("sLabel"), stat: document.getElementById("sStat")};
+  let typing = null;
+  function typeIn(pairs) {
+    if (still) { pairs.forEach(([el, t]) => el.textContent = t); return; }
+    const t0 = performance.now();
+    pairs.forEach(([el]) => el.textContent = "");
+    clearTimeout(typing);
+    const step = () => {
+      const n = Math.floor((performance.now() - t0) / 14) - 10;
+      let done = true;
+      pairs.forEach(([el, t], i) => { const k = Math.max(0, Math.min(t.length, n - i * 4)); el.textContent = t.slice(0, k); if (k < t.length) done = false; });
+      if (!done) typing = setTimeout(step, 16);
+    };
+    step();
+  }
+  function showFront(b) {
+    say(sName, b.t, {spins:3, stagger:18});
+    typeIn([[F.type, b.type], [F.who, b.who], [F.label, b.label], [F.stat, "Live"]]);
+    play.href = b.u; read.textContent = `${b.t}. ${b.type} for ${b.who.toLowerCase()}. ${b.label}. Live.`;
+    if (!still) { cur.classList.remove("snap"); void cur.offsetWidth; cur.classList.add("snap"); }
   }
 
-  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const DRIFT = still ? 0 : 360 / 170;            // degrees per second
-  let angle = -STEP * 0.5, vel = 0, dragging = false, lastX = 0, lastT = performance.now(), shown = "";
+  let angle = -3 * STEP, vel = 0, dragging = false, lastX = 0, lastT = performance.now(), target = null, best = null, shown = null;
+  const rel = c => ((c.a + angle) % 360 + 540) % 360 - 180;     // where a card sits, 0 = straight ahead
 
   function fit() {
     const k = Math.min(1.3, Math.max(0.62, innerWidth / 1440));
@@ -308,28 +462,29 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
   }
   function render() {
     ring.style.transform = `translateZ(${CAM}px) rotateY(${angle}deg)`;
-    let best = null, bestD = 1e9;
+    let b = null, bD = 1e9;
     for (const c of cards) {
-      let rel = ((c.a + angle) % 360 + 540) % 360 - 180;     // where this card sits, 0 = straight ahead
-      const d = Math.abs(rel);
+      const r = rel(c), d = Math.abs(r);
       if (d > 78) { c.el.style.visibility = "hidden"; continue; }
       c.el.style.visibility = "visible";
-      const lit = 0.38 + 0.62 * Math.exp(-(rel / 38) * (rel / 38));   // light falls off away from the lamp
+      const lit = 0.38 + 0.62 * Math.exp(-(r / 38) * (r / 38));   // light falls off away from the front
       c.el.style.filter = `brightness(${lit.toFixed(3)}) saturate(${(0.55 + 0.45 * lit).toFixed(3)})`;
-      if (d < bestD) { bestD = d; best = c; }
+      if (d < bD) { bD = d; b = c; }
     }
-    if (best && best.b.t !== shown) {
-      shown = best.b.t;
-      under.innerHTML = `<i>●</i><b>${best.b.t}</b> &nbsp;·&nbsp; ${best.b.k}`;
-      under.href = best.b.u; under.target = "_blank"; under.rel = "noopener";
+    best = b;
+    if (best && best !== shown) { shown = best; showFront(best.b); }
+    if (best) {                                               // the P1 cursor sits on the front build
+      const w = wall.getBoundingClientRect(), r = best.el.getBoundingClientRect(), pad = 12;
+      cur.style.width = (r.width + pad * 2) + "px"; cur.style.height = (r.height + pad * 2) + "px";
+      cur.style.left = (r.left - w.left - pad) + "px"; cur.style.top = (r.top - w.top - pad) + "px";
     }
   }
 
   // the two big lines slide toward each other as they come into view
-  const say = document.getElementById("say"), lines = say.querySelectorAll("p");
+  const sayEl = document.getElementById("say"), lines = sayEl.querySelectorAll("p");
   function slide() {
     if (still) return;
-    const r = say.getBoundingClientRect();
+    const r = sayEl.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, 1 - (r.top - innerHeight * 0.15) / (innerHeight * 0.85)));
     const off = (1 - p) * 9;
     lines[0].style.transform = `translateX(${-off}vw)`;
@@ -339,13 +494,13 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
   function tick(now) {
     const dt = Math.min(0.1, (now - lastT) / 1000); lastT = now;
     if (target !== null && !dragging) {
-      let d = ((target - angle) % 360 + 540) % 360 - 180;
+      const d = ((target - angle) % 360 + 540) % 360 - 180;
       angle += d * Math.min(1, dt * 7);
       if (Math.abs(d) < 0.2) target = null;
-    } else if (!dragging) { angle -= (DRIFT * dt); angle += vel * dt; vel *= Math.pow(0.04, dt); }
+    } else if (!dragging) { angle -= DRIFT * dt; angle += vel * dt; vel *= Math.pow(0.04, dt); }
     render(); requestAnimationFrame(tick);
   }
-  let downX = 0, moved = 0, target = null;
+  let downX = 0, moved = 0;
   wall.addEventListener("pointerdown", e => { dragging = true; lastX = downX = e.clientX; moved = 0; vel = 0; wall.setPointerCapture(e.pointerId); });
   wall.addEventListener("pointermove", e => {
     if (!dragging) return;
@@ -353,9 +508,10 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
     const deg = dx * 0.08 / (parseFloat(wall.style.getPropertyValue("--k")) || 1); angle += deg; vel = deg * 60;
   });
   const drop = e => {
+    if (!dragging) return;
     dragging = false;
     if (e.type !== "pointerup" || moved > 6) return;
-    const hit = cards.find(c => { const r = c.el.getBoundingClientRect(); return c.el.style.visibility !== "hidden" && e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom && Math.abs(((c.a + angle) % 360 + 540) % 360 - 180) < STEP / 2; });
+    const hit = cards.find(c => { const r = c.el.getBoundingClientRect(); return c.el.style.visibility !== "hidden" && e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom && Math.abs(rel(c)) < STEP / 2; });
     if (hit) { window.open(hit.b.u, "_blank", "noopener"); return; }
     const side = cards.filter(c => c.el.style.visibility !== "hidden").find(c => { const r = c.el.getBoundingClientRect(); return e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom; });
     if (side) target = -side.a;
@@ -364,9 +520,9 @@ button.btn{font:inherit;font-weight:700;font-size:16px;background:transparent;co
   wall.addEventListener("keydown", e => {
     if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
       e.preventDefault();
-      const cur = Math.round(-angle / STEP);
-      target = -(cur + (e.key === "ArrowRight" ? 1 : -1)) * STEP;
-    }
+      const n = Math.round(-angle / STEP);
+      target = -(n + (e.key === "ArrowRight" ? 1 : -1)) * STEP;
+    } else if (e.key === "Enter" && best) { window.open(best.b.u, "_blank", "noopener"); }
   });
   addEventListener("resize", fit);
   addEventListener("scroll", slide, {passive:true});
